@@ -13,16 +13,16 @@ const store={
 const PROVIDERS=[
  {id:'deepseek',name:'DeepSeek',base:'https://api.deepseek.com',model:'deepseek-flash',
   keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}}},
- {id:'aliyun',name:'阿里云百炼（通义千问）',base:'https://dashscope.aliyuncs.com/compatible-mode/v1',model:'qwen-flash',
-  keys:'https://bailian.console.aliyun.com/cn-beijing/model/settings/api-key',extra:{enable_thinking:false}},
- {id:'siliconflow',name:'硅基流动',base:'https://api.siliconflow.cn/v1',model:'Qwen/Qwen3.5-35B-A3B',
-  keys:'https://cloud.siliconflow.cn/account/ak',extra:{enable_thinking:false}}
+ // OpenAI 最便宜的是推理模型：长度上限的参数名不同，不接受自定义温度，推理强度要显式设成 none。
+ {id:'openai',name:'OpenAI',base:'https://api.openai.com/v1',model:'gpt-6-luna',
+  keys:'https://platform.openai.com/api-keys',extra:{reasoning_effort:'none'},
+  adapt(body){if('max_tokens' in body){body.max_completion_tokens=body.max_tokens;delete body.max_tokens}delete body.temperature;return body}}
 ];
 const find=id=>PROVIDERS.find(p=>p.id===id)||PROVIDERS[0];
 function config(id=store.get('llm-provider')){
  const p=find(id);
  // llm-base-override 只给维护者本地调试用，界面上不提供。
- return {provider:p.id,name:p.name,model:p.model,extra:p.extra,keys:p.keys,
+ return {provider:p.id,name:p.name,model:p.model,extra:p.extra,keys:p.keys,adapt:p.adapt||(body=>body),
   base:(store.get('llm-base-override')||p.base).replace(/\/+$/,''),key:store.get('llm-key-'+p.id)||''};
 }
 function explain(status,detail){
@@ -39,10 +39,10 @@ async function chat(messages,options={},use=config()){
   response=await fetch(use.base+'/chat/completions',{
    method:'POST',
    headers:{'Content-Type':'application/json',Authorization:'Bearer '+use.key},
-   body:JSON.stringify({model:use.model,messages,...options,...use.extra})
+   body:JSON.stringify(use.adapt({model:use.model,messages,...options,...use.extra}))
   });
  }catch{
-  throw new Error('连不上模型服务，请检查网络后再试。');
+  throw new Error('连不上模型服务。请检查网络能不能访问这一家；个别服务在密钥无效时也会这样提示。');
  }
  if(!response.ok)throw new Error(explain(response.status,await response.text()));
  const reply=await response.json();
