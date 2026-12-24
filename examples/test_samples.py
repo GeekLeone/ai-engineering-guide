@@ -16,6 +16,7 @@ import chM1 as m1
 import chM2 as m2
 import chM3 as m3
 import chM4 as m4
+import chM5 as m5
 import numpy as np
 import ch09 as a
 import ch14 as w
@@ -465,6 +466,45 @@ class Vision(unittest.TestCase):
         fake = {"items": [{"name": "", "quantity": 2, "unit_price": 272, "amount": 544}], "total": 544}
         self.assertEqual(m4.check(fake), [])
         self.assertFalse(m4.same(fake, m4.RECEIPT))
+
+
+class Diffusion(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        noise = np.random.RandomState(0)
+        points, labels = m5.make_data(4000, noise)
+        cls.model = m5.Model(width=256)
+        cls.error = cls.model.train(points, labels, noise)
+        cls.start = np.random.RandomState(7).randn(300, 2)
+
+    def on_ring(self, points):
+        return float((np.abs(np.linalg.norm(points, axis=1) - m5.RADIUS) < 0.3).mean())
+
+    def test_noise_destroys_the_data(self):
+        points, labels = m5.make_data(2000, np.random.RandomState(1))
+        ring = points[labels == 2]
+        early, _ = m5.add_noise(ring, np.zeros(len(ring), dtype=int), np.random.RandomState(2))
+        late, _ = m5.add_noise(ring, np.full(len(ring), m5.T - 1), np.random.RandomState(2))
+        self.assertGreater(self.on_ring(early), 0.95)
+        self.assertLess(self.on_ring(late), 0.4)
+
+    def test_training_beats_guessing_zero(self):
+        self.assertLess(self.error, 0.6)
+
+    def test_same_seed_same_result(self):
+        a = m5.sample(self.model, self.start[:5], 2, steps=10)
+        b = m5.sample(self.model, self.start[:5], 2, steps=10)
+        self.assertTrue(np.array_equal(a, b))
+
+    def test_more_steps_and_prompt_help(self):
+        one, many = (self.on_ring(m5.sample(self.model, self.start, 2, steps=s)) for s in (1, 20))
+        unguided = self.on_ring(m5.sample(self.model, self.start, 2, steps=20, guidance=0))
+        self.assertGreater(many, one + 0.3)
+        self.assertGreater(many, unguided + 0.2)
+
+    def test_too_much_guidance_hits_the_limit(self):
+        pushed = m5.sample(self.model, self.start, 2, steps=20, guidance=20)
+        self.assertGreater((np.abs(pushed).max(axis=1) > m5.LIMIT - 0.01).mean(), 0.5)
 
 
 class Loop(unittest.TestCase):
