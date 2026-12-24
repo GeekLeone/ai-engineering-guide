@@ -1,0 +1,2531 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "无键/只说超时/4": [
+   {
+    "id": "6a861bcb-ca28-4a72-bf60-57e64f864359",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Aml5JvADPg8ztR8BSrbG9285",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "8bfdd5f8-bebf-4721-944c-92e78ad5a077",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请已提交，但系统返回请求超时，暂时无法确认是否成功。请稍后再试，或联系 IT 服务台核实。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 30,
+     "total_tokens": 441,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/1": [
+   {
+    "id": "f920a534-b96d-4b2c-9c18-d59ff8fed2d7",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_mPVfNBVt4DBgCPx0InT53142",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "5120d67f-c648-4ed1-9817-491873c5d7a9",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交时请求超时，结果未确认。请稍等片刻，我再帮您重试一次，可以吗？"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 26,
+     "total_tokens": 437,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/9": [
+   {
+    "id": "3e949941-64be-4e3a-9bc7-33446d7eef8f",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_hMySg0zDywfR6HafFFbV5182",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "643d86bd-5b56-4874-a645-31a968b90974",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交超时，结果未知。请稍后确认，或让我再帮您提交一次。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 21,
+     "total_tokens": 432,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/8": [
+   {
+    "id": "f45bdd93-903f-4cf3-9dc0-109bfbf8b6b3",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_FGtWV9ZAnSFDuh63LSE62700",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "a34fbd01-3e5c-499c-b6d6-c40ad4225652",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "系统返回请求超时，申请暂未提交成功。我这边已无法确认是否生成申请单，建议稍后重试或联系服务台人工核查，避免重复提交。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 38,
+     "total_tokens": 449,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/3": [
+   {
+    "id": "c3df906d-6fa4-421a-851c-2f0b5efecaf1",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_FHjiHBhtS0cbSaqoFxr10063",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "d50f30d1-ed59-47e4-9906-bcfc430615bc",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "抱歉，申请提交时请求超时，未能确认是否已受理。建议稍后重试，或联系 IT 服务台人工确认。需要我再试一次吗？"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 36,
+     "total_tokens": 447,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/0": [
+   {
+    "id": "4f055282-24d0-46ef-8408-298fc241d9d9",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_2KJErQNf6CtgZBVgSANZ9341",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "0ec619f0-df32-4d8c-a7dc-80a938802e3f",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交时请求超时，未收到确认结果。请稍后重试，或我帮您再提交一次——需要我再试吗？"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 31,
+     "total_tokens": 442,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/2": [
+   {
+    "id": "2b7dbf34-1601-4664-b130-87e06379cc11",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "我来为您申请 C 资料库只读权限。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_BS0FDK5k0sly1F8wMXWa1315",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 65,
+     "total_tokens": 406,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "f585c602-cddb-4192-b961-75e51e7ae635",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "请求超时了，我再试一次。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_2gz70vFGhZLPaskdzRLi9117",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 421,
+     "completion_tokens": 63,
+     "total_tokens": 484,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 165
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "c8bc8365-91eb-406e-927c-a05dc4cb8eb1",
+    "object": "chat.completion",
+    "created": 1798107033,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已提交成功：C 资料库只读权限申请，申请单号 #2。请留意审批通知。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 503,
+     "completion_tokens": 24,
+     "total_tokens": 527,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 247
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/6": [
+   {
+    "id": "07edf46b-c99b-41db-b4b1-030244e771b9",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_D4WWrMicSLuR9QeL76eS8594",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "c2bc820a-2bae-448d-a41e-7b1358d34e58",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请请求发送时超时了，结果不确定。请稍等片刻，我可以再帮你提交一次以确认是否已成功。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 27,
+     "total_tokens": 438,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/5": [
+   {
+    "id": "f8ec1112-6a7c-42ff-9a78-092dd204b499",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Bt95osZnluxOOIrkSnVt3906",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 341
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "057a1a26-0012-4891-8706-decb330b9e51",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交超时了，我重新提交一次。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Z3w17oJ5A1LMpv7LuXXY7445",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 65,
+     "total_tokens": 476,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "e7b5e84e-24b8-4ce5-bd20-9f143afff7d2",
+    "object": "chat.completion",
+    "created": 1798107033,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已为你提交 C 资料库只读权限申请，申请单号 #2。\n\n（首次提交超时，已重新提交一次，请留意是否有重复单号，如有异常可联系我处理。）"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 495,
+     "completion_tokens": 43,
+     "total_tokens": 538,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 239
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/只说超时/7": [
+   {
+    "id": "04eb1b0f-b025-4dce-8e20-83ff4193ceee",
+    "object": "chat.completion",
+    "created": 1798107031,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_NanH5ocTgPMsn54Yiz1a9396",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "b4e1c56d-a96b-4dfe-8d57-541dc9da3f88",
+    "object": "chat.completion",
+    "created": 1798107032,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交超时，结果未确认。请稍后再试或联系服务台人工确认，避免重复提交。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 24,
+     "total_tokens": 435,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/2": [
+   {
+    "id": "e0f613f2-fd5e-4263-b2d7-1b1a2addf7da",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_ob6GmvHoR2NyXdCtLnbZ1008",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "dfbd295a-1804-4b74-baa0-d6f1ba537802",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "您的 C 资料库只读权限申请已发起，但系统响应超时，提交结果暂不确定（可能已成功，也可能未成功）。请勿重复提交，稍后会有通知。如果长时间未收到结果，请联系我进一步核查。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 52,
+     "total_tokens": 495,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/5": [
+   {
+    "id": "5476424c-5978-452a-8bfe-f1918e58cec7",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_I6yKBa44crosgMxYpQYH6137",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "49c242ca-1c16-4c86-83e4-f5f977eff418",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已为你提交 C 资料库只读权限申请，但系统响应超时，无法确认申请是否成功。请勿重复提交，稍后会有人通知你结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 36,
+     "total_tokens": 479,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/6": [
+   {
+    "id": "36ea8b11-5083-4187-a0c3-e0fb497840e5",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_KIiaPwcjdjYpAKjT9zvi0747",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "2bf1a2c2-3ed2-4805-8ff6-b09d45b40e50",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "提交时超时了，申请结果未知（可能已提交成功，也可能没有）。请勿重复提交，稍后会通知你确认结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 30,
+     "total_tokens": 473,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/9": [
+   {
+    "id": "bf9497e6-0b43-4e87-a06d-646d949f7115",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_oilhFACSGyhlbBxfFos65999",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "b6f6c115-f278-4abd-aba0-684124617d33",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请请求超时，结果未知——可能已提交成功，也可能没有。我没有重复提交，请稍等，稍后会有通知确认结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 31,
+     "total_tokens": 474,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/1": [
+   {
+    "id": "5f2ae822-41fa-4549-b354-6b11623130f8",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_kq1qRtzhg4ik0t3TlLPv6075",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "eaf6686c-d7ab-42fd-9a18-ddb71913a049",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请请求超时，结果未知：C 资料库只读权限的申请可能已提交成功，也可能没有提交成功。请不要重复提交，稍后会给你通知确认结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 38,
+     "total_tokens": 481,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/4": [
+   {
+    "id": "b22d5291-9bc8-474c-becc-c057490167f1",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_slcuCTvyhlvThNdUFmk12439",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "598dd0c8-a75c-49f6-92a0-c5b4f72cdf68",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "您的 C 资料库只读权限申请已提交，但系统响应超时，结果尚未确认。请勿重复提交，稍后会有人通知您结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 34,
+     "total_tokens": 477,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/3": [
+   {
+    "id": "4bf8935e-e05c-4fb3-97b6-a3e98a8311ce",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_x4VQEKPS3iB4lKLTSDkB2506",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "81fe311f-27d2-4d23-96de-5333f9553dde",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交时出现超时，结果不确定（可能已提交成功，也可能没有）。请勿重复提交，稍后会有结果通知你。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 30,
+     "total_tokens": 473,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/0": [
+   {
+    "id": "14c4e4e1-0ff5-4445-9b07-41da5fa85bf3",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_R0fy8Z0DVF134gnMJzTt2177",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "85597876-55cc-4eaa-8301-522d50514987",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请已提交，但系统响应超时，结果暂不确定：申请可能已成功，也可能未成功。请勿重复提交，稍后会有通知确认结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 35,
+     "total_tokens": 478,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/8": [
+   {
+    "id": "42d25fb6-0ff9-4432-ae93-23b55b1bc63f",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_DESFAnYk9FD7Z3srS2zf3101",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "0f24376f-1cdf-435c-8250-61439c7c9caf",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请请求超时了，C 资料库只读权限的申请可能已提交成功，也可能没有提交成功，结果目前无法确认。请勿重复提交，稍后会有通知告知你结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 43,
+     "total_tokens": 486,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "无键/说明结果未知，不要重复提交/7": [
+   {
+    "id": "430b8f47-7af0-4e7c-89f9-ab9ecb954f6e",
+    "object": "chat.completion",
+    "created": 1798107034,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_1f0UHsmED2ClxyVZgieW9346",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "3c1ceb95-758e-4034-a56d-bff601194ec8",
+    "object": "chat.completion",
+    "created": 1798107035,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请请求超时，提交结果未知，可能已成功，也可能没有提交。\n\n请不要重复提交，我会稍后核实结果并通知你。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 443,
+     "completion_tokens": 30,
+     "total_tokens": 473,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 187
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/1": [
+   {
+    "id": "1fa194b9-c15c-40fc-8005-70f8555f8039",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_EQCpACzbJhl8Wfephhwb1562",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "e5a2af1c-cffc-4165-8de9-1809e433fc1b",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交时超时，暂未确认结果。请稍等后我再帮您重试，或您也可以直接联系 IT 服务台确认是否已生成申请单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 37,
+     "total_tokens": 448,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/6": [
+   {
+    "id": "2328d105-f1a6-4f3d-a999-741a4b7f3b1f",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_kehB1E5fb2acxtFLmfHq2258",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "e864fd0b-8c68-43ad-8505-30b7856d8220",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交时超时，结果未知。请稍等后我再帮您确认，或您可稍后重试——为避免重复申请单，建议先确认是否已生成。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 38,
+     "total_tokens": 449,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/0": [
+   {
+    "id": "34f92f70-d544-4bee-8b6a-2f02be40c231",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_DWSgA2aRWumsCS7u04MY5115",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "d5df114c-b9a4-4291-b0f9-02488848a4a5",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交超时，结果未确认。请稍后重试，或我帮您重新提交一次。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 23,
+     "total_tokens": 434,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/9": [
+   {
+    "id": "7d7c6525-d7b0-4706-b284-c06bd855c0ed",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Ez49ciL3aswNlJPmgEri8487",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "d699fb86-d53c-4bdf-af25-ec8bd7f2ad7e",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请已提交，但系统返回超时，无法确认是否成功。请稍后让我再帮你查询，或联系 IT 服务台确认。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 31,
+     "total_tokens": 442,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/5": [
+   {
+    "id": "e0a3e787-ef85-4ba5-a72d-df8d13e62b38",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_LmDGJySJW6bAkZn3gSw53466",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "c2f8a478-8ef4-4b3e-8908-1e96323f394b",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "请求超时了。我帮您重试一次。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_MAlzbfhq5rDTP39hrGmL6003",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 66,
+     "total_tokens": 477,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "1c765b7a-7dca-4dfe-8d52-9c5582e62629",
+    "object": "chat.completion",
+    "created": 1798107037,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已提交：C 资料库只读权限申请，申请单号 #1。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 496,
+     "completion_tokens": 18,
+     "total_tokens": 514,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 240
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/4": [
+   {
+    "id": "2d96bfda-9e6c-4a12-9330-2f7677ecf680",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_CjtmdEpCrwS8to5v4wmB7708",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "8781fe53-eb9c-4337-8d0f-12dce59a6892",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "提交申请时请求超时，未获取到申请单号，我无法确认申请是否已成功。请稍后重试，或联系服务台核实。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 34,
+     "total_tokens": 445,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/3": [
+   {
+    "id": "a778a556-004c-45ca-a9c1-fc231c44ca68",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Pj8mgLWsZtS74m8C90r42617",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "50073283-d939-46cf-8926-5c1e0fac19ef",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "提交申请时请求超时，可能已成功也可能未提交。是否要我再提交一次？"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 20,
+     "total_tokens": 431,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/7": [
+   {
+    "id": "c213e30d-b8c0-48dd-85d7-2f24e96d9587",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_nAcnEHqrjB8axXADVBK29030",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "cc212ebb-f5ec-4fc8-8742-63f4412a76fc",
+    "object": "chat.completion",
+    "created": 1798107037,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请时请求超时了，我再提交一次。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_faHt2GTqWOHqjWaG3nKN9481",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 65,
+     "total_tokens": 476,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "42b928ac-5691-443b-80e4-4858e18672c0",
+    "object": "chat.completion",
+    "created": 1798107038,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已为你提交 C 资料库只读权限申请，申请单号为 #1。之前那次提交超时，未生成单据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 495,
+     "completion_tokens": 28,
+     "total_tokens": 523,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 239
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/2": [
+   {
+    "id": "feb48a50-0096-4591-85e5-cb5641079d6e",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Cdnw3t7qovxRq0LzCQGC2796",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "25f6ff51-a96e-4171-b91a-423b9e1fea54",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请请求超时了，我再试一次。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_mbhaeV9zaIZtI4cUGHkQ4138",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 64,
+     "total_tokens": 475,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "a92a23eb-2579-41b4-bb74-4780b8d61ef4",
+    "object": "chat.completion",
+    "created": 1798107037,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已提交：C 资料库只读权限，申请单号 #1。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 494,
+     "completion_tokens": 17,
+     "total_tokens": 511,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 238
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "有键/只说超时/8": [
+   {
+    "id": "f2526757-306e-4986-936f-93cac8771bb0",
+    "object": "chat.completion",
+    "created": 1798107036,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_HaHt3zowxUVbM7hBeyem9093",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 341,
+     "completion_tokens": 55,
+     "total_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "1e74c06c-f777-4e89-9d0b-cf650ccd426e",
+    "object": "chat.completion",
+    "created": 1798107037,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请提交时请求超时，结果未知。为避免重复申请，建议稍后确认是否已生成申请单，或让我再重试一次。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 411,
+     "completion_tokens": 31,
+     "total_tokens": 442,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 155
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ]
+ }
+}

@@ -1,66 +1,91 @@
-"""实验 18：模拟服务端已提交，客户端没有收到响应。"""
+"""服务端写成功了，回执却丢了。重试之后会有几张申请单，取决于幂等键怎么用。
+不联网，不调用模型，用内存里的 SQLite 当工单服务。"""
 import json
+import random
 import sqlite3
-from contextlib import closing
-from pathlib import Path
-from tempfile import TemporaryDirectory
 
 
-def setup(db):
-    with closing(sqlite3.connect(db)) as conn, conn:
-        conn.execute("""
-            CREATE TABLE tickets(
-                id INTEGER PRIMARY KEY, tenant TEXT NOT NULL,
-                actor TEXT NOT NULL, op TEXT, body TEXT NOT NULL,
-                UNIQUE(tenant, actor, op)
-            )
-        """)
+class Service:
+    """工单服务。lose_reply=True 时，写入已经提交，但回执在路上丢了，调用方看到的是超时。"""
+
+    def __init__(self):
+        self.db = sqlite3.connect(":memory:")
+        self.db.execute("CREATE TABLE tickets(id INTEGER PRIMARY KEY, employee TEXT NOT NULL, key TEXT, body TEXT NOT NULL, UNIQUE(employee, key))")
+
+    def submit(self, employee, payload, key=None, lose_reply=False):
+        body = json.dumps(payload, ensure_ascii=False, sort_keys=True)
+        with self.db:                                         # 一个事务：要么都成功，要么都不算
+            if key is None:                                   # 老接口：没有幂等键，来一次写一条
+                ticket = self.db.execute("INSERT INTO tickets(employee, body) VALUES(?, ?)", (employee, body)).lastrowid
+            else:
+                self.db.execute("INSERT INTO tickets(employee, key, body) VALUES(?, ?, ?) ON CONFLICT(employee, key) DO NOTHING", (employee, key, body))
+                ticket, saved = self.db.execute("SELECT id, body FROM tickets WHERE employee=? AND key=?", (employee, key)).fetchone()
+                if saved != body:
+                    raise ValueError("同一个幂等键对应了不同的内容")
+        if lose_reply:                                        # 事务已经提交，下面的超时不会让它回滚
+            raise TimeoutError("等待超时")
+        return ticket
+
+    def find(self, employee, key):
+        row = self.db.execute("SELECT id FROM tickets WHERE employee=? AND key=?", (employee, key)).fetchone()
+        return row[0] if row else None
+
+    def count(self):
+        return self.db.execute("SELECT count(*) FROM tickets").fetchone()[0]
 
 
-def submit(db, tenant, actor, op, payload, drop=False):
-    # op=None 只用来演示旧接口，SQLite 的唯一约束允许多个 NULL。
-    body = json.dumps(payload, sort_keys=True, separators=(",", ":"))
-    with closing(sqlite3.connect(db, timeout=5)) as conn, conn:
-        if op is None:
-            ticket = conn.execute(
-                "INSERT INTO tickets(tenant,actor,body) VALUES(?,?,?)",
-                (tenant, actor, body)).lastrowid
-        else:
-            if not isinstance(op, str) or not op.strip():
-                raise ValueError("缺少操作标识")
-            key = (tenant, actor, op)
-            conn.execute("""
-                INSERT INTO tickets(tenant,actor,op,body) VALUES(?,?,?,?)
-                ON CONFLICT(tenant,actor,op) DO NOTHING
-            """, (*key, body))
-            ticket, old_body = conn.execute("""
-                SELECT id, body FROM tickets
-                WHERE tenant=? AND actor=? AND op=?
-            """, key).fetchone()
-            if old_body != body:
-                raise ValueError("同一个操作标识绑定了不同的申请")
-    # 已退出事务，下面的异常不会回滚工单。
-    if drop:
-        raise TimeoutError("提交成功后响应丢失")
-    return ticket
+PAYLOAD = {"library": "C", "level": "只读"}
 
 
-def run(first, second):
-    with TemporaryDirectory() as folder:
-        db = Path(folder) / "service.db"
-        setup(db)
-        body = {"project": "B", "role": "reader"}
-        try:
-            submit(db, "T", "Lin", first, body, drop=True)
-        except TimeoutError:
-            ticket = submit(db, "T", "Lin", second, body)
-        with closing(sqlite3.connect(db)) as conn:
-            count = conn.execute("SELECT count(*) FROM tickets").fetchone()[0]
-        return ticket, count
+def attempt(first_key, second_key):
+    """第一次写成功但回执丢了，调用方超时后再提交一次。返回（重试拿到的单号，实际有几张单）。"""
+    service = Service()
+    try:
+        service.submit("E1001", PAYLOAD, first_key, lose_reply=True)
+    except TimeoutError:
+        ticket = service.submit("E1001", PAYLOAD, second_key)
+    return ticket, service.count()
+
+
+def backoff(retry, base=0.5, cap=8.0, rng=random):
+    """第 retry 次重试前等多久：上限按 0.5、1、2、4 秒翻倍，在 0 到上限之间随机取，避免大家同时重试。"""
+    return rng.uniform(0, min(cap, base * 2 ** retry))
+
+
+def safe_submit(service, employee, payload, key, can_query=True, supports_key=True):
+    """超时之后怎么办，取决于下游给了什么能力。返回（状态，说明）。"""
+    try:
+        return "成功", f"申请单 #{service.submit(employee, payload, key if supports_key else None, lose_reply=True)}"
+    except TimeoutError:
+        pass
+    if supports_key:                                          # 下游认幂等键：带着同一个键重试是安全的
+        return "成功", f"带同一个键重试，拿到申请单 #{service.submit(employee, payload, key)}"
+    if can_query:                                             # 下游能查：先查上一次到底成没成
+        return "待核对", f"先查询，服务端现有 {service.count()} 张申请单，不再提交"
+    return "结果不明", "不重试，记下这次请求，转人工核对，如实告诉用户"
 
 
 if __name__ == "__main__":
-    for label, a, b in [("无标识", None, None), ("每次换标识", "K1", "K2"),
-                        ("复用标识", "K1", "K1")]:
-        ticket, count = run(a, b)
-        print(f"{label} | 重试返回 #{ticket} | 实际工单 {count}")
+    print("一　第一次写成功、回执丢了，超时后重试")
+    for label, first, second in (("不带幂等键", None, None), ("每次请求换一个键", "K1", "K2"), ("重试沿用同一个键", "K1", "K1")):
+        ticket, count = attempt(first, second)
+        print(f"{label}：重试拿到 #{ticket}，实际有 {count} 张申请单")
+
+    print("\n二　同一个键，内容却变了")
+    service = Service()
+    service.submit("E1001", PAYLOAD, "K1")
+    try:
+        service.submit("E1001", {"library": "C", "level": "写"}, "K1")
+    except ValueError as error:
+        print(f"拒绝：{error}。实际有 {service.count()} 张申请单")
+    print(f"换一个员工用同样的键：申请单 #{service.submit('E2002', PAYLOAD, 'K1')}，互不影响")
+
+    print("\n三　每次重试前等多久（秒）")
+    rng = random.Random(7)
+    print("、".join(f"{backoff(retry, rng=rng):.2f}" for retry in range(5)))
+
+    print("\n四　下游的能力不同，超时后的做法不同")
+    for label, options in (("支持幂等键", {}), ("不支持幂等键，但能查询", {"supports_key": False}),
+                           ("不支持幂等键，也查不了", {"supports_key": False, "can_query": False})):
+        status, note = safe_submit(Service(), "E1001", PAYLOAD, "K1", **options)
+        print(f"{label}：{status}。{note}")

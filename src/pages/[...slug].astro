@@ -10,7 +10,7 @@ const online=(id)=>'https://colab.research.google.com/github/GeekLeone/ai-engine
 // 下一篇只在同一组里找：主线接主线，补课稿接补课稿。
 const after=lesson&&lessons[lessons.indexOf(lesson)+1];
 const next=after&&(after.id[0]==='P')===(lesson.id[0]==='P')?after:null;
-const labels={courses:'主线 18 章，每章从一个问题讲起。标着“新稿”的章节是按新写法写的，标着“旧稿”的之后会逐章重写；其余章节可以展开看要讲什么。',questions:'面试里问得最多的题，和线上最常出的故障。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于补课稿。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
+const labels={courses:'主线 18 章，每章从一个问题讲起。标着“新稿”的章节已经写好；其余章节可以展开看要讲什么。',questions:'面试里问得最多的题，和线上最常出的故障。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于补课稿。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
 ---
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>

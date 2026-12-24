@@ -13,36 +13,38 @@ import ch14 as w
 
 
 class Writes(unittest.TestCase):
-    def setUp(self):
-        folder = TemporaryDirectory()
-        self.addCleanup(folder.cleanup)
-        self.db = Path(folder.name) / "t.db"
-        w.setup(self.db)
-
-    def post(self, body, tenant="T", actor="Lin"):
-        return w.submit(self.db, tenant, actor, "K", body)
-
     def test_lost_reply(self):
-        self.assertEqual(w.run("K", "K"), (1, 1))
-        self.assertEqual(w.run(None, None), (2, 2))
-        self.assertEqual(w.run("K", "X"), (2, 2))
-
-    def test_race(self):
-        with ThreadPoolExecutor(max_workers=8) as p:
-            results = list(p.map(self.post, [{"project": "B"}] * 24))
-        self.assertEqual(set(results), {1})
+        self.assertEqual(w.attempt("K", "K"), (1, 1))
+        self.assertEqual(w.attempt(None, None), (2, 2))
+        self.assertEqual(w.attempt("K", "X"), (2, 2))
 
     def test_conflict(self):
-        self.post({"project": "B"})
+        service = w.Service()
+        service.submit("E1001", {"library": "C", "level": "只读"}, "K")
         with self.assertRaises(ValueError):
-            self.post({"project": "C"})
+            service.submit("E1001", {"library": "C", "level": "写"}, "K")
+        self.assertEqual(service.count(), 1)
 
-    def test_scope(self):
-        self.assertEqual(len({self.post({}), self.post({}, "U"),
-                              self.post({}, actor="Hao")}), 3)
+    def test_scope_and_order(self):
+        service = w.Service()
+        first = service.submit("E1001", {"b": 2, "a": 1}, "K")
+        self.assertEqual(service.submit("E1001", {"a": 1, "b": 2}, "K"), first)
+        self.assertNotEqual(service.submit("E2002", {"a": 1, "b": 2}, "K"), first)
+        self.assertEqual(service.find("E1001", "K"), first)
+        self.assertIsNone(service.find("E1001", "没用过的键"))
 
-    def test_order(self):
-        self.assertEqual(self.post({"b": 2, "a": 1}), self.post({"a": 1, "b": 2}))
+    def test_backoff_is_bounded(self):
+        waits = [w.backoff(retry) for retry in range(10) for _ in range(20)]
+        self.assertTrue(all(0 <= wait <= 8 for wait in waits))
+        self.assertTrue(all(w.backoff(0) <= 0.5 for _ in range(20)))
+
+    def test_unknown_result_is_not_retried(self):
+        service = w.Service()
+        status, _ = w.safe_submit(service, "E1001", w.PAYLOAD, "K", can_query=False, supports_key=False)
+        self.assertEqual((status, service.count()), ("结果不明", 1))
+        service = w.Service()
+        self.assertEqual(w.safe_submit(service, "E1001", w.PAYLOAD, "K")[0], "成功")
+        self.assertEqual(service.count(), 1)
 
 
 class Grounding(unittest.TestCase):
