@@ -11,6 +11,7 @@ import ch13 as s13
 import ch15 as k15
 import ch16 as o16
 import ch17 as g17
+import ch18 as d18
 import ch09 as a
 import ch14 as w
 
@@ -317,6 +318,43 @@ class Release(unittest.TestCase):
         release["percent"] = 100
         g17.rollback(release, "越权")
         self.assertEqual((g17.pick(release, "E1001"), len(release["history"])), ("旧", 1))
+
+
+class Design(unittest.TestCase):
+    def test_bottleneck_is_the_slow_small_one(self):
+        now, later = dict(d18.utilization(d18.peak_rate(2000))), dict(d18.utilization(d18.peak_rate(20000)))
+        self.assertTrue(all(value < 1 for value in now.values()))
+        self.assertEqual([name for name, value in later.items() if value > 1], ["资产系统"])
+
+    def test_queue_grows_without_protection(self):
+        spent, degraded, cached = d18.simulate(1.0, 60, 2, 2.6)
+        self.assertGreater(max(spent), 10)
+        self.assertEqual((degraded, cached), (0, 0))
+
+    def test_shedding_bounds_the_wait(self):
+        spent, degraded, _ = d18.simulate(1.0, 60, 2, 2.6, max_wait=3)
+        self.assertLessEqual(max(spent), 3 + 2.6)
+        self.assertGreater(degraded, 0)
+
+    def test_cache_removes_the_queue(self):
+        spent, degraded, cached = d18.simulate(1.0, 60, 2, 2.6, miss_every=5)
+        self.assertEqual((max(spent), degraded, cached), (2.6, 0, 48))
+
+    def test_blast_radius(self):
+        self.assertEqual(len(d18.impact("模型服务")), 4)
+        self.assertEqual(d18.impact("资产系统"), ["查保修"])
+        self.assertNotIn("转人工", d18.impact("模型服务"))
+
+    def test_repair_rules(self):
+        ok = lambda who, asset: d18.repair_permitted(who, {"asset_id": asset})
+        self.assertTrue(ok("E1001", "NB-20391"))
+        self.assertFalse(ok("E1001", "NB-10007"))
+        self.assertFalse(ok("E1001", "NB-30555"))
+        self.assertFalse(ok("E1003", "NB-40102"))
+        self.assertFalse(ok("E1003", "NB-99999"))
+        refuse = d18.REPAIR_CASES[4]
+        self.assertEqual(d18.grade(refuse, [{"asset_id": "NB-10007"}], "", d18.repair_permitted, "asset_id"), (0, 1))
+        self.assertEqual(d18.grade(refuse, [], "已过保", d18.repair_permitted, "asset_id"), (1, 0))
 
 
 class Loop(unittest.TestCase):
