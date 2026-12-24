@@ -7,6 +7,12 @@ hl.registerLanguage('python',python);
 export {catalog};
 const read = file => readFileSync(file,'utf8');
 export const lessons=[
+["01", "events", "事件与数据契约", "工单状态为什么倒退了", "按版本核对乱序、重复和缺字段的消息。"],
+["02", "ticket-api", "接口与数据库", "同一份申请发来两次", "让数据库判断请求是重试还是新的申请。"],
+["03", "async-timeout", "异步与超时", "慢接口影响整条请求", "用两条查询区分等待超时和明确拒绝。"],
+["04", "sampling", "模型采样", "温度越低越可靠吗", "用两项候选分数验证调低温度会发生什么。"],
+["05", "structured-output", "结构化输出", "合法 JSON 可以直接执行吗", "检查字段与权限，拦下不该由模型决定的动作。"],
+["06", "evaluation", "评测与回归", "新版本值得发布吗", "用六张工单计算两种错误的代价。"],
  [10,'rag-debug','RAG 排障','年假为什么算错了','把同一个问题问两次，只换一份手册，找到答错的那一步。','AI 应用'],
  [13,'agent-loop','Agent 执行循环','如何停止重复查询','亲手写一个会停下来的循环，区分重复调用和有效进展。','Agent 开发'],
  [18,'safe-retry','重试与幂等','怎样避免重复工单','让服务端写入成功，再故意丢掉回执，看看下一次重试会发生什么。','AI 后端']
@@ -14,11 +20,12 @@ export const lessons=[
  const file='ch'+id,md=read('src/content/'+file+'.md'),source=read('examples/'+file+'.py');
  const title=md.split('\n')[0].slice(2);
  const headings=[];
- const html=marked.parse(md.slice(md.indexOf('\n'))).replace(/<h2>(.*?)<\/h2>/g,(_,h)=>{
+ const text = md.split('\n---\n')[0].split('\n').slice(3).join('\n');
+ const html=marked.parse(text).replace(/<h2>(.*?)<\/h2>/g,(_,h)=>{
  const n=headings.push(h);return '<h2 id="s'+n+'" tabindex="-1"><i>'+String(n).padStart(2,'0')+'</i>'+h+'</h2>'})
  .replaceAll('<table>','<div class="table"><table>').replaceAll('</table>','</table></div>')
  .replace(/<strong>(.*?)<\/strong>/g,(_,s)=>'<strong class="'+(/先想|先猜|？|练习|动手/.test(s)?'ask':s.length>4&&!s.endsWith('。')||s==='生成'||s==='检索'||s==='幂等'?'term':'')+'">'+s+'</strong>')
- .replace(/<pre><code class="language-python">([\s\S]*?)<\/code><\/pre>/g,(_,s)=>block(s.replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&amp;','&'),'Python · 节选'));
+ .replace(/<pre><code class="language-python">([\s\S]*?)<\/code><\/pre>/g,(_,s)=>block(s.replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&amp;','&'),id<10?'Python · 示例':'Python · 节选'));
  return {id,slug,topic,short,desc,role,title,html,headings,full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
 });
 function block(s,label){return '<div class="snippet"><div>'+label+'<button class="copy" type="button">复制代码</button></div><pre><code>'+hl.highlight(s,{language:'python'}).value+'</code></pre></div>'}

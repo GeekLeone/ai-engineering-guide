@@ -1,35 +1,54 @@
 # AI 工程实战
 
-面向中文开发者的 Python 实践读本。第一版共 8 个静态页面，包含课程目录、3 条岗位路线、13 个面试与排障问题、3 篇试读和本地实验。
+**[开始第一课 → 工单已经批准，为什么又变成“待审批”？](src/content/ch01.md)**
 
-## 本地启动
+这是一本写给想转入 AI 应用开发、准备面试或正在排查线上问题的中文读本。每一课从一个故障开始。先猜原因，再看代码和运行结果，最后试着回答面试官的追问。
 
-使用 Node.js 24 与 npm，Python 推荐 3.12。先在项目根目录执行以下命令。
+**点开标题就能学。** 所有例子都附有实际输出，练习可以直接展开答案。无需下载仓库、安装 Python 或申请 API Key。
 
-```sh
-npm ci
-npm run build
-python -m http.server 8000 --directory dist
-```
+## 从你手上的问题开始
 
-打开 http://localhost:8000/ 。阅读页使用平铺的相对路径，可以在项目子路径或解压后打开。预览请使用静态构建产物。开发时运行 npm run dev，若开发服务器未重写 .html 链接，请使用构建预览。
+| 我想解决的问题 | 推荐阅读 |
+|---|---|
+| 刚接触 AI，想知道模型为什么会答错 | [模型怎么选词](src/content/ch04.md) → [找到错误发生在哪一环](src/content/ch10.md) |
+| 准备 Agent 面试，想讲清工具调用和可靠性 | [校验模型输出](src/content/ch05.md) → [停止失控循环](src/content/ch13.md) → [避免重复操作](src/content/ch18.md) |
+| 做过后端，想把工程经验迁移到 AI | [并发与超时](src/content/ch03.md) → [结果未知时如何重试](src/content/ch18.md) → [评估新版本](src/content/ch06.md) |
 
-## 本地实验
+## 按顺序学习
 
-```sh
-cd examples
-python -m unittest -v
-python ch10.py
-python ch13.py
-python ch18.py
-```
+### 第一单元　把一个请求处理好
 
-不要求 API Key。实验分别使用模拟制度、确定性决策和临时 SQLite 数据库。网页提供下载和源码查看，未嵌入 Python 解释器。
+1. [工单已经批准，为什么又变成“待审批”？](src/content/ch01.md)　乱序、重复与数据校验
+2. [同一份申请发来两次，数据库该存几行？](src/content/ch02.md)　接口契约、事务和唯一约束
+3. [查权限太慢，能不能先把别的结果给用户？](src/content/ch03.md)　异步、超时与失败处理
 
-## 如何维护
+### 第二单元　把模型接入业务
 
-- src/content/catalog.json 是课程台账。src/content/ch*.md 保存正文。配套 Python 文件在 examples，构建时从这些文件提取完整源码。
-- src/book.js 保存三篇文章的稳定路径、面试索引、故障索引与岗位路线。修改二级标题顺序时同步检查问题跳转。
-- src/pages/[...slug].astro 生成 8 个页面。public 中的样式和脚本供全站共享。labs.mjs 在构建前生成下载包。
-- docs 保存课程设计、编写规范及规划历史，部分功能属于后续目标。public/cover.webp 为 AI 生成的原创教学插画。
-- 发布前在项目子路径检查深链接和下载。GitHub Pages 只需发布 dist 里面的文件，确保入口是 index.html。源项目无需作为静态内容发布。
+4. [答案错了，把温度调低就行吗？](src/content/ch04.md)　从下一步预测理解采样
+5. [模型返回了合法 JSON，为什么还不能照做？](src/content/ch05.md)　结构化输出与业务规则
+6. [新版本答对了更多题，为什么还不能上线？](src/content/ch06.md)　回归测试和错误代价
+
+### 专题　从真实工作里常见的问题练起
+
+- [第 10 章 · 年假明明有 10 天，AI 为什么只说 5 天？](src/content/ch10.md)　RAG 排障
+- [第 13 章 · AI 反复查同一份文件，怎么让它停下来？](src/content/ch13.md)　Agent 执行循环
+- [第 18 章 · 接口超时了，为什么用户收到了两张工单？](src/content/ch18.md)　重试与幂等
+
+## 先试一道面试题
+
+系统日志显示“已检索到最新版员工手册”。用户还是收到了旧答案。你下一步看哪里？
+
+<details>
+<summary>展开看排查顺序</summary>
+
+先看真正发给模型的消息。检索结果里有最新版，拼接上下文时仍可能把它删掉。再核对模型原始回复和用户看到的内容。如果原始回复正确，优先查缓存和展示。若模型确实读到了错误材料，保持问题与指令不变，只替换成正确条款再试。
+
+[用四组对照结果验证你的判断](src/content/ch10.md)
+
+</details>
+
+## 想改一行代码看看？
+
+每章都附有可选的在线实验。[从第一课的笔记本开始](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/ch01.ipynb)，在 Google Colab 里按运行键即可修改和执行。运行可能需要登录 Google。也可以[直接在 GitHub 看已保存的输出](notebooks/ch01.ipynb)。
+
+全部案例使用虚构数据，模型行为用可复现的规则或模拟结果演示。当前开放 9 篇，编号空缺的章节仍在编写。
