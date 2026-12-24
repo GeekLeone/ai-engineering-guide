@@ -1,0 +1,1 @@
+{"name":"ai-engineering-guide","private":true,"type":"module","scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview","prebuild":"node labs.mjs","predev":"node labs.mjs"},"dependencies":{"astro":"^5.18.2","fflate":"^0.8.4","highlight.js":"^11.13.0","marked":"^15.0.12"}}
