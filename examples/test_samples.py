@@ -12,6 +12,8 @@ import ch15 as k15
 import ch16 as o16
 import ch17 as g17
 import ch18 as d18
+import chM1 as m1
+import numpy as np
 import ch09 as a
 import ch14 as w
 
@@ -355,6 +357,34 @@ class Design(unittest.TestCase):
         refuse = d18.REPAIR_CASES[4]
         self.assertEqual(d18.grade(refuse, [{"asset_id": "NB-10007"}], "", d18.repair_permitted, "asset_id"), (0, 1))
         self.assertEqual(d18.grade(refuse, [], "已过保", d18.repair_permitted, "asset_id"), (1, 0))
+
+
+class Attention(unittest.TestCase):
+    def test_rows_sum_to_one_and_pronoun_finds_animals(self):
+        tokens = ["小猫", "追", "老鼠", "，", "它", "饿", "了"]
+        weights, out = m1.attention(m1.embed(tokens), m1.HEAD1["WQ"], m1.HEAD1["WK"], m1.WV)
+        self.assertTrue(np.allclose(weights.sum(axis=1), 1))
+        self.assertAlmostEqual(weights[4, 0], weights[4, 2])
+        self.assertGreater(weights[4, 0], 10 * weights[4, 1])
+        self.assertEqual(out.shape, (7, 6))
+
+    def test_mask_hides_the_future(self):
+        X = m1.embed(["小猫", "追", "它"])
+        weights, _ = m1.attention(X, m1.HEAD1["WQ"], m1.HEAD1["WK"], m1.WV, mask=np.tril(np.ones((3, 3), dtype=bool)))
+        self.assertTrue(np.allclose(np.triu(weights, 1), 0))
+        self.assertAlmostEqual(weights[0, 0], 1)
+
+    def test_order_is_invisible_without_position(self):
+        noise = np.random.RandomState(1)
+        W = [noise.randn(6, 6) for _ in range(3)]
+        a = m1.attention(m1.embed(["小猫", "追", "皮球"]), *W)[1]
+        b = m1.attention(m1.embed(["皮球", "追", "小猫"]), *W)[1]
+        self.assertTrue(np.allclose(a[1], b[1]))
+        self.assertTrue(np.allclose(a[0], b[2]))
+
+    def test_gpt2_small_size(self):
+        per_layer = sum(m1.layer_parameters(768))
+        self.assertEqual(12 * per_layer + 50257 * 768 + 1024 * 768 + 2 * 768, 124439808)
 
 
 class Loop(unittest.TestCase):
