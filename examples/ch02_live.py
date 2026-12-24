@@ -1,7 +1,7 @@
 """在真实模型上重做第 02 章的实验。
 
-有密钥：调用模型，并把原始响应存进 rec04.json。
-没密钥：读 rec04.json，把上次录到的响应原样回放。
+有密钥：调用模型，并把原始响应存进 rec02.json。
+没密钥：读 rec02.json，把上次录到的响应原样回放。
 
     LLM_API_KEY   你的密钥。只放在环境变量里，不要写进代码。
     LLM_BASE_URL  默认 https://api.deepseek.com ，换成任何兼容 OpenAI 接口的服务都行。
@@ -18,13 +18,13 @@ from pathlib import Path
 KEY = os.environ.get("LLM_API_KEY") or os.environ.get("DEEPSEEK_API_KEY")
 BASE = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com").rstrip("/")
 MODEL = os.environ.get("LLM_MODEL", "deepseek-flash")
-RECORD = Path(__file__).with_name("rec04.json")
+RECORD = Path(__file__).with_name("rec02.json")
 
 if KEY:
     tape = {"model": MODEL, "base_url": BASE, "calls": []}
 else:
     if not RECORD.exists():
-        sys.exit("没有找到 rec04.json。请先设置 LLM_API_KEY 再运行，录一份响应。")
+        sys.exit("没有找到 rec02.json。请先设置 LLM_API_KEY 再运行，录一份响应。")
     tape = json.loads(RECORD.read_text(encoding="utf8"))
     print(f"没有密钥，回放 {tape['model']} 的录制响应\n")
 position = 0

@@ -1,6 +1,6 @@
 # 工单已经批准，为什么又变成“待审批”？
 
-[课程首页](../../README.md) · [查看已运行的实验](../../notebooks/ch01.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/ch01.ipynb)
+[课程首页](../../README.md) · [查看已运行的实验](../../notebooks/chP4.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/chP4.ipynb)
 
 周一早上，林然向公司申请了 B 组资料库的访问权限。主管刚刚点了批准，她收到了一封通知。可她打开 AI 助手问进度，助手却告诉她“还在等主管审批”。
 
@@ -83,4 +83,4 @@ B 只有编号，取 version 时触发 KeyError，表示键缺失。传入负数
 
 ---
 
-[上一篇 · P3](chP3.md)　·　[回到目录](../../README.md)　·　[下一篇 · 02](ch02.md)
+[上一篇 · P3](chP3.md)　·　[回到目录](../../README.md)　·　[下一篇 · P5](chP5.md)

@@ -1,68 +1,32 @@
-import math
-import random
+# 同一组工单，两个版本只改一条规则。
+common = "没给项目则补问；同时出现申请和进度时，"
+prompts = {"v1": common + "优先申请", "v2": common + "优先查询"}
+samples = [
+    ("查 B 申请进度", "查询"), ("B 申请进度如何", "查询"),
+    ("不查进度，直接申请 B", "申请"), ("申请 B", "申请"),
+    ("查 B", "查询"), ("帮我申请", "补问"),
+]
 
+def simulate(prompt, text):
+    if "B" not in text:
+        return "补问"
+    if "申请" in text and "进度" in text:
+        return "查询" if "优先查询" in prompt else "申请"
+    return "申请" if "申请" in text else "查询"
 
-def probabilities(scores, temperature):
-    """把一组分数变成一组概率。"""
-    if temperature == 0:
-        # 温度为 0 没法做除法。约定这时只选分数最高的那一个。
-        top = scores.index(max(scores))
-        return [1.0 if i == top else 0.0 for i in range(len(scores))]
-    # 先减去最高分再取指数，结果不变，但不会因为数字太大而溢出。
-    peak = max(scores)
-    weights = [math.exp((s - peak) / temperature) for s in scores]
-    total = sum(weights)
-    return [w / total for w in weights]
+def evaluate(infer):
+    previous = None
+    for version, prompt in prompts.items():
+        rounds = [[infer(prompt, text) for text, _ in samples] for _ in range(3)]
+        scores = [sum(got == want for got, (_,want) in zip(row,samples)) for row in rounds]
+        print(version, "三轮答对数", scores)
+        if previous:
+            for i,(text,want) in enumerate(samples):
+                before = sum(r[i] == want for r in previous)
+                now = sum(r[i] == want for r in rounds)
+                if before != now:
+                    print("退化" if now < before else "改善", i+1, text, before, "→", now)
+        previous = rounds
 
-
-# 一个只会说一句话的玩具模型。左边是刚写下的 token，右边是下一个 token 的候选和分数。
-# 只有“有”后面出现了两个候选，其余位置都只有一条路。
-NEXT = {
-    "<开始>": {"你": 0},
-    "你": {"有": 0},
-    "有": {"5": 3, "10": 2},
-    "5": {"天": 0},
-    "10": {"天": 0},
-    "天": {"年假": 0},
-    "年假": {"。": 0},
-    "。": {"<结束>": 0},
-}
-
-
-def pick(candidates, probs, rng):
-    """按概率抽一个候选。"""
-    r = rng.random()
-    for candidate, p in zip(candidates, probs):
-        r -= p
-        if r < 0:
-            return candidate
-    return candidates[-1]
-
-
-def generate(temperature, rng):
-    """从 <开始> 写到 <结束>，每次只往后接一个 token。"""
-    tokens = ["<开始>"]
-    while tokens[-1] != "<结束>":
-        candidates = NEXT[tokens[-1]]
-        probs = probabilities(list(candidates.values()), temperature)
-        tokens.append(pick(list(candidates), probs, rng))
-    return "".join(tokens[1:-1])
-
-
-if __name__ == "__main__":
-    print("算出来的概率")
-    for t in [2, 1, 0.5, 0]:
-        five, ten = probabilities([3, 2], t)
-        print(f"温度 {t:<3} | 5 天 {five:6.1%} | 10 天 {ten:6.1%}")
-
-    print()
-    print("每种温度各生成 1000 次")
-    for t in [2, 1, 0.5, 0]:
-        rng = random.Random(2026)
-        counts = {}
-        for _ in range(1000):
-            sentence = generate(t, rng)
-            counts[sentence] = counts.get(sentence, 0) + 1
-        five = counts.get("你有5天年假。", 0)
-        ten = counts.get("你有10天年假。", 0)
-        print(f"温度 {t:<3} | 你有5天年假。 {five:4} 次 | 你有10天年假。 {ten:4} 次")
+print("数据 tickets-v1 | 模型 mock-v1 | 评分 exact-v1")
+evaluate(simulate)

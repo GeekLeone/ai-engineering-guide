@@ -19,9 +19,9 @@ python -m http.server 8000 --directory dist
 ```sh
 cd examples
 python -m unittest -v
-python ch10.py
-python ch13.py
-python ch18.py
+python ch07.py
+python ch09.py
+python ch14.py
 ```
 
 不要求 API Key。实验分别使用模拟制度、确定性决策和临时 SQLite 数据库。网页提供下载和源码查看，未嵌入 Python 解释器。
