@@ -15,14 +15,17 @@ let material=0,temperature=1,busy=false,problem='',candidates=null,counts=null,p
 const messages=()=>[{role:'system',content:RULE},{role:'user',content:MATERIALS[material].text+QUESTION}];
 const percent=p=>p>=0.9995?(p>0.99999?'接近 100%':(p*100).toFixed(2)+'%'):p>=0.001?(p*100).toFixed(1)+'%':p>=0.000001?'约百万分之 '+Math.round(p*1e6):'不到百万分之一';
 
+// 模型不支持这个实验要用的参数时，告诉读者怎么办。
+const explain=error=>error.unsupported?error.message+'这个实验做不了。请在“模型设置”里换成 DeepSeek，或者直接看上面录好的结果。':error.message;
+
 async function look(){
  busy=true;problem='';candidates=null;render();
  try{
-  const reply=await window.llm.request(messages(),{temperature:1,max_tokens:8,logprobs:true,top_logprobs:5});
+  const reply=await window.llm.request(messages(),{temperature:1,max_tokens:8,logprobs:true,top_logprobs:5,exact:true});
   const top=reply.choices?.[0]?.logprobs?.content?.[0]?.top_logprobs;
   if(!top?.length)throw new Error('这家的模型没有返回候选概率。');
   candidates={material,list:top.map(item=>[item.token,Math.exp(item.logprob)])};
- }catch(error){problem=error.message}
+ }catch(error){problem=explain(error)}
  busy=false;render();
 }
 async function sample(){
@@ -34,14 +37,14 @@ async function sample(){
   while(cursor<TIMES&&!failed){
    cursor++;
    try{
-    const answer=(await window.llm.chat(messages(),{temperature:used.temperature,max_tokens:8})).trim()||'（空）';
+    const answer=(await window.llm.chat(messages(),{temperature:used.temperature,max_tokens:8,exact:true})).trim()||'（空）';
     tally[answer]=(tally[answer]||0)+1;
    }catch(error){failed=error}
    progress++;render();
   }
  };
  await Promise.all([1,2,3,4].map(worker));
- if(failed&&!Object.keys(tally).length)problem=failed.message;
+ if(failed&&(failed.unsupported||!Object.keys(tally).length))problem=explain(failed);
  else counts={...used,list:Object.entries(tally).sort((a,b)=>b[1]-a[1]),short:failed?'有几次请求失败了，下面只统计了成功的。':''};
  busy=false;render();
 }
@@ -63,11 +66,6 @@ function render(){
  if(!config.key){
   out.push(el('p','','配置好模型密钥，就能在页面里把实验二、三、四现场跑一遍，不用装任何东西。'));
   const go=el('button','btn','配置模型');go.type='button';go.onclick=window.llm.open;out.push(go);
-  box.replaceChildren(...out);return;
- }
- if(!config.sampling){
-  out.push(el('p','','这个实验要调温度、要看候选的概率。你现在用的 '+config.model+' 是推理模型，这两样都不支持。请在“模型设置”里换成 DeepSeek，或者直接看上面录好的结果。'));
-  const go=el('button','btn','模型设置');go.type='button';go.onclick=window.llm.open;out.push(go);
   box.replaceChildren(...out);return;
  }
  out.push(el('p','','请求从你的浏览器直接发给 '+config.name+'，用的是你自己的密钥。看一次候选发 1 个请求，问 '+TIMES+' 次发 '+TIMES+' 个，每个都只有几十个 token。'));

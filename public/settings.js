@@ -8,16 +8,17 @@ const store={
  set(k,v){try{localStorage.setItem(k,v)}catch{}},
  del(k){try{localStorage.removeItem(k)}catch{}}
 };
-// sampling 表示这家的模型能调温度、能返回候选概率，页内的采样实验要用到。
+// sampling 表示这家的模型确认能调温度、能返回候选概率。没确认的，采样实验照样发请求，被拒时再提示。
 // 每家固定用它最便宜的对话模型，读者不用自己选。型号和价格会变，核对日期见 docs/development.md。
 // extra 是这家需要额外带上的参数，用来关掉思考模式：出选择题用不着，开着又慢又贵。
 const PROVIDERS=[
  {id:'deepseek',name:'DeepSeek',base:'https://api.deepseek.com',model:'deepseek-flash',
   keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}},sampling:true},
- // OpenAI 最便宜的是推理模型：长度上限的参数名不同，不接受自定义温度，推理强度要显式设成 none。
+ // OpenAI 最便宜的是推理模型：长度上限的参数名不同，推理强度要显式设成 none。
+ // 文档没说它接不接受自定义温度和 logprobs，所以照常发，被拒时由 send 处理。
  {id:'openai',name:'OpenAI',base:'https://api.openai.com/v1',model:'gpt-6-luna',
   keys:'https://platform.openai.com/api-keys',extra:{reasoning_effort:'none'},
-  adapt(body){if('max_tokens' in body){body.max_completion_tokens=body.max_tokens;delete body.max_tokens}delete body.temperature;return body}}
+  adapt(body){if('max_tokens' in body){body.max_completion_tokens=body.max_tokens;delete body.max_tokens}return body}}
 ];
 const find=id=>PROVIDERS.find(p=>p.id===id)||PROVIDERS[0];
 function config(id=store.get('llm-provider')){
@@ -33,21 +34,34 @@ function explain(status,detail){
  return '模型服务返回错误 '+status+'。'+detail.slice(0,160);
 }
 // 发一次请求，返回接口给的整份响应。出错时抛出一句读者看得懂的话。
-async function send(messages,options,use,signal){
+// 有的模型不接受自定义温度。options.exact 为真表示温度不能丢（采样实验）；否则被拒后去掉温度再发一次。
+async function send(messages,{exact,...options},use,signal){
  if(!use.key)throw new Error('还没有配置模型密钥。');
- let response;
- try{
-  response=await fetch(use.base+'/chat/completions',{
-   method:'POST',signal,
-   headers:{'Content-Type':'application/json',Authorization:'Bearer '+use.key},
-   body:JSON.stringify(use.adapt({model:use.model,messages,...options,...use.extra}))
-  });
- }catch(error){
-  if(error.name==='AbortError')throw error;
-  throw new Error('连不上模型服务。请检查网络能不能访问这一家；个别服务在密钥无效时也会这样提示。');
+ const post=async body=>{
+  try{
+   return await fetch(use.base+'/chat/completions',{
+    method:'POST',signal,
+    headers:{'Content-Type':'application/json',Authorization:'Bearer '+use.key},
+    body:JSON.stringify(body)
+   });
+  }catch(error){
+   if(error.name==='AbortError')throw error;
+   throw new Error('连不上模型服务。请检查网络能不能访问这一家；个别服务在密钥无效时也会这样提示。');
+  }
+ };
+ const body=use.adapt({model:use.model,messages,...options,...use.extra});
+ let response=await post(body);
+ if(response.ok)return response;
+ let detail=await response.text();
+ if(response.status===400&&'temperature' in body&&/temperature/i.test(detail)){
+  if(exact)throw Object.assign(new Error(use.model+' 不接受自定义温度。'),{unsupported:true});
+  delete body.temperature;
+  response=await post(body);
+  if(response.ok)return response;
+  detail=await response.text();
  }
- if(!response.ok)throw new Error(explain(response.status,await response.text()));
- return response;
+ if(response.status===400&&/logprobs/i.test(detail))throw Object.assign(new Error(use.model+' 不返回候选概率。'),{unsupported:true});
+ throw new Error(explain(response.status,detail));
 }
 async function request(messages,options={},use=config()){
  return (await send(messages,options,use)).json();
