@@ -25,7 +25,7 @@ document.addEventListener('keydown',e=>{
 if($('#filter')){
  const apply=()=>{
  const term=$('#filter').value.trim().toLowerCase();
- for(const item of all('.entry'))item.hidden=!item.textContent.toLowerCase().includes(term)||($('#available')?.checked&&item.dataset.ready!=='yes')||!!($('#kind')?.value&&item.dataset.kind!==$('#kind').value);
+ for(const item of all('.entry'))item.hidden=!item.textContent.toLowerCase().includes(term)||!!($('#kind')?.value&&item.dataset.kind!==$('#kind').value);
  for(const group of all('.unit'))group.hidden=!group.querySelector('.entry:not([hidden])');
  $('#empty').hidden=!!$('.entry:not([hidden])')
  };

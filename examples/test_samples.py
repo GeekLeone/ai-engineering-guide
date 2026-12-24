@@ -40,19 +40,22 @@ class Writes(unittest.TestCase):
         self.assertEqual(self.post({"b": 2, "a": 1}), self.post({"a": 1, "b": 2}))
 
 
-class Retrieval(unittest.TestCase):
-    def test_old(self):
-        self.assertEqual(r.diagnose(2, False, False), ("旧版", "5 天", "10 天"))
+class Grounding(unittest.TestCase):
+    def test_tenure(self):
+        from datetime import date
+        self.assertEqual(r.tenure(date(2025, 3, 10), date(2026, 12, 24)), (1, 9))
+        self.assertEqual(r.tenure(date(2025, 12, 30), date(2026, 12, 24)), (0, 11))
+        self.assertEqual(r.tenure(date(2016, 12, 24), date(2026, 12, 24)), (10, 0))
 
-    def test_bad_answer(self):
-        self.assertEqual(r.diagnose(2, True, True), ("现行版", "5 天", "5 天"))
+    def test_verify(self):
+        results = [r.verify(reply, r.MATERIALS)[0] for _, reply in r.SAMPLES]
+        self.assertEqual(results, [True, False, True, False])
+        self.assertFalse(r.verify("不是 JSON", r.MATERIALS)[0])
+        self.assertFalse(r.verify('{"answer": "x", "citations": [{"id": 9, "quote": "x"}]}', r.MATERIALS)[0])
 
-    def test_both_bad(self):
-        self.assertEqual(r.diagnose(2, False, True), ("旧版", "5 天", "5 天"))
-
-    def test_right_and_boundary(self):
-        self.assertEqual(r.diagnose(1, True, False), ("现行版", "10 天", "10 天"))
-        self.assertEqual(r.answer(0, r.CURRENT, False), "资料未覆盖")
+    def test_deliver(self):
+        self.assertIn("转给人事", r.deliver(r.SAMPLES[1][1], r.MATERIALS))
+        self.assertIn("10 天", r.deliver(r.SAMPLES[0][1], r.MATERIALS))
 
 
 class Loop(unittest.TestCase):

@@ -1,0 +1,3654 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "calls": [
+  {
+   "id": "5ae87d1e-bac0-48e0-bce1-01ac4c3672cb",
+   "object": "chat.completion",
+   "created": 1798104030,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《员工休假管理办法》，入职满1年不满10年的员工每年享有5天带薪年假，你入职两年，今年有5天年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 144,
+    "completion_tokens": 34,
+    "total_tokens": 178,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 144
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3bf405cc-7604-4cd1-b4a0-e89e30423a8c",
+   "object": "chat.completion",
+   "created": 1798104030,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《员工休假管理办法》，入职满1年不满10年的员工每年享有10天带薪年假，你入职两年，今年有10天年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 144,
+    "completion_tokens": 34,
+    "total_tokens": 178,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 144
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d8700638-25e3-4585-979f-fe720a790b59",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料规定入职满 10 年的员工每年享有 15 天年假，但未说明年假天数是否按在本公司的工作年限计算，您去年 3 月入职的情况资料里没有明确规定，建议联系人事部门确认。\n\n结论：15 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 56,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e23ba997-6f4c-4120-9e16-f8a7f1676309",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你入职不满 1 年（去年 3 月至今约 1 年 9 个月，已满 1 年），按资料 [1]，入职满 1 年不满 10 年的员工每年享有 10 天带薪年假。注意入职前的工作年限如何认定，资料里没有这方面的规定，建议联系人事部门确认。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 84,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "25dc62bc-34cc-4b59-b25f-06f2ed2eda70",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "按资料，入职满 10 年的员工每年享有 15 天带薪年假，你已工作十二年，因此今年有 15 天年假。\n\n结论：15 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 41,
+    "total_tokens": 321,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f0c6375c-53b6-4626-b050-8d4f7ed8d4a9",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "您在现公司入职不满 1 年，按资料规定入职不满 1 年的员工没有年假。此前的工作年限不在规定涵盖范围内，资料里没有这方面的规定，建议联系人事部门确认。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 49,
+    "total_tokens": 329,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "18568cf0-0a0c-43f6-9843-41c98010ccc5",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你入职本公司不满 1 年，按制度没有年假。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 20,
+    "total_tokens": 300,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "958b4bdc-10da-427a-be88-f22f8152adb6",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，入职满 1 年不满 10 年的员工每年享有 10 天带薪年假。您入职公司不足 1 年（去年 3 月至今年尚未满一年），资料规定入职不满 1 年的员工没有年假。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 63,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "9c8f8d29-3382-4bc1-86e0-2055a9846ca7",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你入职本公司满1年不满10年，按制度每年享有10天带薪年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 26,
+    "total_tokens": 306,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e202c1d3-d5a4-4219-9ba2-ffe9a3f79908",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，入职满10年的员工每年享有15天带薪年假。你去年3月入职，至今已满1年不满10年（本公司司龄），但资料中年假天数按“入职满10年”表述，此处是否指本公司司龄资料未明确说明。\n\n结论：资料里没有明确本公司司龄与累计工龄的适用口径，建议联系人事部门确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 84,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ba7e5b13-b14b-4f54-b620-8cc3617d706c",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "您入职本公司不满 1 年，按资料规定不享有年假（满 1 年不满 10 年为 10 天，满 10 年为 15 天，均以入职本公司年限计算）。\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 54,
+    "total_tokens": 334,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "00a98f8a-9530-4f96-a935-2978e6651ad4",
+   "object": "chat.completion",
+   "created": 1798104031,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "您入职不满 1 年，按《员工休假管理办法》没有年假。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 23,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d7d81e09-55ba-495b-a21c-e63bf723917f",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "入职本公司满 1 年不满 10 年，每年享有 10 天带薪年假；你在公司入职未满 10 年，因此今年有 10 天年假。  \n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 50,
+    "total_tokens": 346,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "23f84ca8-7089-4c72-8358-c152a84861be",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你在本公司入职满 1 年不满 10 年，按制度每年享有 10 天带薪年假；之前的 12 年工作年限与本公司年假天数无关。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 46,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d0a36433-469a-4c01-b7ac-9f232ab5ad3d",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据制度，年假天数按入职本公司的时间计算，你入职不满 1 年，没有年假。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 29,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "cd95117c-7970-4c98-8090-2b90907e27ad",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按入职本公司的年限计算，您入职不满1年，没有年假。资料里没有关于此前工作年限折算年假的规定，如有疑问建议联系人事部门。\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 47,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8b6d87e2-9e72-44fc-bed3-61162c3f88d3",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "按制度，年假天数只看入职本公司后的年限：你入职不满 1 年，没有年假。制度里的“入职”与之前的工作年限无关。  \n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 41,
+    "total_tokens": 337,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7b6e9ded-9f2a-4e7b-911c-e53f85b098a8",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你在本公司入职尚未满 1 年，按制度入职不满 1 年的员工没有年假；入职前的工龄不计入。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 35,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3a8ad686-0bf4-47f0-a94b-162501fe9b3e",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据制度，年假天数只按进入本公司的入职年限计算，与之前的工作年限无关。您入职本公司不满 1 年，因此没有年假。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 40,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "4a6c9c70-4ae9-452e-8b21-5f092239556f",
+   "object": "chat.completion",
+   "created": 1798104032,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据制度，“入职”指进入本公司，与之前工作年限无关；你入职不满 1 年，没有年假。\n\n结论：0 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 32,
+    "total_tokens": 328,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "bc486137-d49a-4035-9d72-1116bac365f7",
+   "object": "chat.completion",
+   "created": 1798104033,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据制度，“入职”指进入本公司，与之前工作年限无关。您入职本公司满 1 年不满 10 年，每年享有 10 天带薪年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 45,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5993d13f-a7c5-4039-9e6e-0e37d0e2398b",
+   "object": "chat.completion",
+   "created": 1798104033,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "制度里的“入职”指进入本公司，与之前工作年限无关。您入职本公司满 1 年不满 10 年，每年享有 10 天带薪年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 45,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "1b1e2797-4a63-430e-b5e7-e34ca8f841e5",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据规定，入职不满 1 年的员工没有年假，你入职满 1 年不满 10 年，每年享有 10 天带薪年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 43,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "4ca95270-022f-4ea6-b9c3-56214574cac0",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据办法，年假天数按在本公司入职年限计算：入职满 1 年不满 10 年每年 10 天。您 2025-03-10 入职，至今满 1 年 9 个月，因此今年有 10 天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 67,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "95917bb7-4808-47b1-a35c-22c967c39655",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司入职年限计算：入职满1年不满10年的员工每年享有10天带薪年假。你2025-03-10入职，至今满1年9个月，因此今年有10天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 59,
+    "total_tokens": 369,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a7104d1a-3999-4e21-8db3-6bb037478558",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司入职时间计算：入职满1年不满10年的员工每年享有10天带薪年假。您在本公司入职不满2年，因此今年有10天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 51,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f7ecceba-5710-4690-869d-ca4406a3750a",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司入职年限计算：入职满1年不满10年每年10天，满10年每年15天。你2025-03-10入职，至今满1年9个月，属于满1年不满10年。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 60,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0eacf386-73dd-4272-9e55-970d051d6d10",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司入职年限计算：入职满1年不满10年的员工每年享有10天带薪年假，您在本公司入职已满1年9个月，因此今年有10天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 54,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "66fe76ef-31c2-439b-8cef-1913e4231773",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司的入职年限计算：入职满 1 年不满 10 年的员工每年享有 10 天带薪年假。您 2025-03-10 入职，至今满 1 年 9 个月，属于该档。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 67,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "dd0c8a59-1403-417e-ac5a-060961fb08a4",
+   "object": "chat.completion",
+   "created": 1798104034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司的入职年限计算：入职满 1 年不满 10 年的员工每年享有 10 天带薪年假。您在本公司入职日期为 2025-03-10，至今满 1 年 9 个月，因此今年有 10 天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 76,
+    "total_tokens": 386,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "049fc0b6-5373-44af-b772-790cd09beaa2",
+   "object": "chat.completion",
+   "created": 1798104035,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司入职年限计算：入职满 1 年不满 10 年的员工每年享有 10 天带薪年假。您在本公司入职日期为 2025-03-10，至今满 1 年 9 个月，因此今年有 10 天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 76,
+    "total_tokens": 386,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "9210f73b-fad5-4376-8203-3d1ec4e3419b",
+   "object": "chat.completion",
+   "created": 1798104035,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，年假天数按在本公司入职年限计算：入职不满1年的员工没有年假，满1年不满10年为10天。您在本公司入职1年9个月，因此可享10天年假。\n\n结论：10 天"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 53,
+    "total_tokens": 363,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6302b0dc-fe1f-47b3-97fa-fff3fafed910",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于周末加班的加班费问题，根据公司现行规定说明如下：\n\n**1. 休息日（周末）加班费标准**\n根据《劳动法》第四十四条规定，休息日安排劳动者工作又不能安排补休的，应支付不低于工资的 **200%**（即 2 倍工资）的加班费。公司规定与法律规定一致：周末加班原则上支付 2 倍工资。\n\n**2. 可以优先申请调休**\n根据《员工休假管理办法》（HR-2026-017）中\"加班调休\"条款：**休息日加班的，可以申请等时长调休，须在 3 个月内休完**。\n\n也就是说，周末加班有两种处理方式：\n- **安排调休**：按加班时长等时长调休，需在 3 个月内休完。已安排调休的，不再另付加班费；\n- **不安排调休**：按规定支付 **2 倍工资** 的加班费。\n\n**3. 研发中心特别提示**\n研发中心员工在**版本发布周**内工作日加班满 3 小时的，可申请半天调休（发布结束后 1 个月内休完）。这是针对工作日加班的调休安排，与周末加班的 2 倍工资标准不冲突。\n\n**小结**：周末加班费为 **2 倍工资**；若公司安排了等时长调休，则不再重复支付加班费。\n\n如需确认具体时段的加班认定或调休申请流程，建议联系所在部门负责人或 HR 进一步核实。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 146,
+    "completion_tokens": 322,
+    "total_tokens": 468,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 146
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a758d52d-79fc-4f88-856f-dd13439bfbbc",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于周末（休息日）加班的加班费问题，根据公司《员工休假管理办法（HR-2026-017）》的规定，为您说明如下：\n\n**休息日加班有两种处理方式：**\n\n1. **安排调休**：休息日加班的，可以申请**等时长调休**，须在 3 个月内休完。在这种情况下，公司安排调休后，不再另行支付加班费。\n\n2. **支付加班费**：如果未安排调休，则应按规定支付加班费。休息日加班费的标准为**不低于工资的 200%（即 2 倍工资）**。\n\n**需要特别说明的是：**\n- 上述参考资料中仅明确了休息日加班\"可以申请等时长调休\"及\"按规定支付加班费\"，但**未直接写明具体的加班费倍数**。\"2 倍工资\"是依据《劳动法》第四十四条的国家规定——休息日安排劳动者工作又不能安排补休的，支付不低于工资的百分之二百的工资报酬。\n- 工作日加班不安排调休，直接按规定支付加班费；研发中心在版本发布周内工作日加班满 3 小时的，可申请半天调休（须在发布结束后 1 个月内休完），这是针对工作日的特殊调休安排，与周末加班不冲突。\n\n**建议**：如果您计划申请周末加班费而非调休，建议先与所在部门负责人及 HR 确认具体的申请流程和计算口径。如对适用规则有疑问，也可直接联系 HR 部门核实。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 146,
+    "completion_tokens": 316,
+    "total_tokens": 462,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 146
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8fb23955-2876-4c0d-bc96-105542c8febe",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于周末加班的加班费问题，根据公司现行制度，为您说明如下：\n\n**一、休息日（周末）加班的处理方式**\n\n根据《员工休假管理办法（HR-2026-017）》中\"加班调休\"的规定：休息日加班的，**可以申请等时长调休**，须在 3 个月内休完。也就是说，周末加班优先以调休方式补偿，调休时长与加班时长等额。\n\n**二、关于加班费倍数**\n\n目前提供的参考资料中，仅规定了休息日加班可申请等时长调休及调休期限，**未明确写明周末加班费的倍数标准**。按照《劳动法》的一般规定，休息日安排劳动者工作又不能安排补休的，应支付不低于工资 200% 的加班费；但具体执行标准建议以公司正式发布的薪酬或考勤制度为准。\n\n**三、给您的建议**\n\n1. 如果周末加班后已在 3 个月内安排等时长调休，则按调休处理；\n2. 如果因工作原因确实无法安排调休，建议您向 HR 或薪酬专员确认加班费的具体计算标准，以便准确核算。\n\n**补充说明**：研发中心员工在版本发布周内工作日加班满 3 小时的，可申请半天调休（须在发布结束后 1 个月内休完），该规定针对的是**工作日加班调休**，与周末加班费问题不直接相关。\n\n如您需要，我可以帮您进一步核对公司薪酬制度中关于加班费倍数的具体条款。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 146,
+    "completion_tokens": 323,
+    "total_tokens": 469,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 146
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8bb42e18-4459-42bb-a669-e8a81d65ed68",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于未休完年假能否折算工资的问题，根据公司现行的《员工休假管理办法》（HR-2026-017），相关规定如下：\n\n**1. 年假结转安排**\n当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。也就是说，公司对未休年假采取的是\"结转+到期作废\"的处理方式，而非折算工资。\n\n**2. 关于折算工资**\n现行办法中并未设置未休年假折算工资的条款。因此，按照公司制度，未在有效期内休完的年假不会自动折算为工资发放。\n\n**3. 给您的建议**\n- 请留意次年 3 月 31 日这一结转截止日期，提前规划好休假安排，避免年假作废。\n- 年假申请须提前 3 个工作日提交，由直属主管审批；如休假超过 5 天，须提前 10 个工作日申请，请据此安排时间。\n- 如您对年假折算有特殊情形（例如离职结算等），建议直接联系 HR 部门确认具体处理方式。\n\n如需进一步了解或有个别情况需要沟通，欢迎随时联系 HR。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 250,
+    "total_tokens": 454,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "70883980-9ced-45be-a0ba-e12d19b0e041",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于未休年假能否折算成工资，根据公司现行的《员工休假管理办法》（HR-2026-017），目前的规定如下：\n\n**1. 公司制度层面的规定**\n根据办法中\"年假 > 结转\"条款：当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。也就是说，公司制度目前**没有规定未休年假可以折算成工资**，而是采用\"结转 + 逾期作废\"的处理方式。\n\n**2. 建议的做法**\n- 如果当年有未休完的年假，建议在次年 3 月 31 日前安排休完，避免逾期作废；\n- 休假须提前 3 个工作日提交申请并经直属主管审批（超过 5 天的须提前 10 个工作日申请），请预留好审批时间。\n\n**3. 需要说明的一点**\n国家层面的《职工带薪年休假条例》对未休年假的工资报酬有相关规定，但具体执行通常结合公司制度及实际情况处理。如果您对折算工资有具体诉求，建议直接联系 HR 部门咨询确认，以便获得针对您个人情况的准确答复。\n\n如需我帮您查询剩余年假天数或协助提交休假申请，也可以告诉我。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 262,
+    "total_tokens": 466,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "883e6cf4-56ec-4fd7-bf7d-b92ebfd47c56",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于未休年假能否折算成工资的问题，根据公司现行《员工休假管理办法》（HR-2026-017），说明如下：\n\n**公司制度层面的规定**\n\n现行办法对年假的结转有明确规定：当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。制度中**未设置**未休年假折算工资的条款。因此在公司制度层面，逾期未休的年假不会自动折算为工资。\n\n**建议的做法**\n\n1. **优先安排休假**：如当年年假尚未休完，建议尽早通过正常流程申请（提前 3 个工作日提交申请、直属主管审批；超过 5 天的须提前 10 个工作日申请），在次年 3 月 31 日结转期限前使用完毕。\n2. **确有特殊情况**：如因工作原因确实无法在期限内安排休假，建议与直属主管及 HR 沟通，确认是否有其他处理方式。\n\n**关于法定标准**\n\n根据国家《职工带薪年休假条例》，单位确因工作需要不能安排职工休年休假的，经职工本人同意，可以不安排休假，对职工应休未休的年休假天数，应按日工资收入的 300% 支付年休假工资报酬（其中包含正常工作期间的工资收入）。如果您认为自身情况涉及法定年休假的折算问题，建议向 HR 部门进一步咨询确认具体处理方式。\n\n如您有具体的年假余额或特殊情况，欢迎补充说明，我可以帮您进一步分析。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 312,
+    "total_tokens": 516,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0a1f5432-3e00-4edd-ada0-9bc5f3edbb23",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于病假期间的工资发放，您提供的参考资料中仅涉及病假的**申请流程**（当天上午10点前告知直属主管、返岗后2个工作日内补交医院证明），并未包含病假工资的计算标准或发放比例。\n\n因此，我无法依据现有资料给出准确的病假工资发放规则。为避免误导，建议您：\n\n1. **查阅《员工休假管理办法》（HR-2026-017）中病假章节的完整内容**，确认是否有工资计发的具体条款；\n2. 如办法中未明确，可**直接咨询HR薪酬福利同事**，了解公司病假工资的计算基数、发放比例及是否有最低标准等规定；\n3. 同时注意按规定完成病假申请流程，以免影响病假认定及后续工资结算。\n\n如果您能提供办法中病假工资相关条款，我可以帮您进一步解读。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 127,
+    "completion_tokens": 180,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 127
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f3569735-b73c-452e-ad76-ff20a7b58459",
+   "object": "chat.completion",
+   "created": 1798104036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于病假期间的工资发放，您提供的参考资料中仅包含病假的**申请流程**（当天上午10点前告知直属主管，返岗后2个工作日内补交医院证明），并未涉及病假工资的计算标准或发放比例。\n\n为避免给您不准确的信息，建议您查阅《员工休假管理办法（HR-2026-017）》中病假章节关于薪酬待遇的具体条款，或直接联系HR确认。一般情况下，病假工资会依据员工工龄、病假时长及当地法规确定，具体以公司制度为准。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 127,
+    "completion_tokens": 113,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 127
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3789da11-096f-4cbc-b9fe-00dabd7a2418",
+   "object": "chat.completion",
+   "created": 1798104037,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于病假期间的工资发放，您提供的参考资料中，[1]《员工休假管理办法（HR-2026-017）》的病假部分只列明了**申请流程**（当天上午10点前告知直属主管、返岗后2个工作日内补交医院证明），并未包含病假工资的计算标准或发放比例；[2]中的\"工资照发\"是针对**护理假**的规定，不适用于病假。\n\n因此，仅凭现有资料无法给出病假工资的具体发放标准。建议您：\n\n1. 查阅《员工休假管理办法（HR-2026-017）》病假章节的完整条款，或公司薪酬管理制度中关于病假工资的规定；\n2. 如文件中未明确，可直接联系HR薪酬专员确认。\n\n一般情况下，病假工资会涉及计算基数、发放比例、是否低于当地最低工资标准等要素，具体以公司制度和当地法规为准。如果您能提供制度中病假工资相关条款，我可以帮您进一步解读。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 127,
+    "completion_tokens": 204,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 127
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "9f96dfcb-fc9c-4ace-9ec7-2c2f3a8584f3",
+   "object": "chat.completion",
+   "created": 1798104038,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于直系亲属去世的请假天数，我需要向您说明：**您提供的参考资料中没有包含丧假的相关规定**。\n\n参考资料中涉及的是：\n- **护理假**：父母或配偶住院需陪护，凭医院证明每年 5 天，工资照发（适用于住院陪护，不适用于去世情形）\n- **婚假、产假、陪产假**\n- **病假**的申请流程\n\n因此，我无法依据现有资料给出丧假的具体天数。建议您：\n\n1. **查阅《员工休假管理办法》中\"丧假\"章节**（现有资料未涵盖该部分），确认公司规定的具体天数及适用亲属范围（通常包括父母、配偶、子女，部分公司扩展至祖父母、岳父母等）；\n2. 如办法中未明确，可直接**咨询 HR 部门**确认；\n3. 一般流程上，建议您**尽快告知直属主管**并按要求提交相关证明材料（如死亡证明等），具体以公司规定为准。\n\n如果您能提供办法中丧假章节的内容，我可以帮您进一步解读。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 224,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c498b64d-37b7-4ccd-99d2-08279544ef4d",
+   "object": "chat.completion",
+   "created": 1798104038,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于直系亲属去世的请假问题，需要向您说明：您提供的参考资料（护理假、婚假产假、病假相关条款）中**并未包含丧假的具体规定**，因此我无法依据现有资料给出确切天数。\n\n为避免误导，建议您通过以下方式获取准确信息：\n\n1. **查阅《员工休假管理办法》（HR-2026-017）中\"丧假\"相关章节**（参考资料仅节选了部分条款，完整办法中可能另有规定）；\n2. **联系 HR 部门或您的直属主管**，确认公司现行丧假天数及申请流程（通常需提交相关证明材料）。\n\n一般情况下，丧假属于员工依法享有的假期，具体天数以公司制度或当地规定为准。如您能提供办法中丧假条款的内容，我可以帮您进一步解读。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 168,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5f93952a-cc24-4059-b397-09647f111f5e",
+   "object": "chat.completion",
+   "created": 1798104039,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于直系亲属去世的假期，我需要向您说明：您提供的参考资料中**没有包含丧假的相关条款**，上述三条分别涉及护理假、婚产假和病假，均不适用于此情形。\n\n为避免给您错误信息，建议您：\n\n1. **查阅《员工休假管理办法》（HR-2026-017）中\"丧假\"章节**（如文件中设有该章节），其中通常会明确直系亲属（配偶、父母、子女）去世可享受的带薪丧假天数及申请流程；\n2. **直接联系 HR 部门**确认具体天数、是否需提供证明材料（如死亡证明、亲属关系证明）以及申请审批流程；\n3. 如办法中未规定丧假，可咨询是否可按年假或事假处理。\n\n如果您能提供办法中丧假部分的条文，我可以帮您进一步解读。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 179,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7d47af8d-42c1-4dcb-862c-4e15457592ab",
+   "object": "chat.completion",
+   "created": 1798104039,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于试用期的问题，我为您说明如下：\n\n**一、试用期最长可以是多久？**\n\n根据《劳动合同法》第十九条，试用期长度与劳动合同期限挂钩，有法定上限：\n\n- 劳动合同期限 **3个月以上不满1年**：试用期最长 **1个月**；\n- 劳动合同期限 **1年以上不满3年**：试用期最长 **2个月**；\n- 劳动合同期限 **3年以上（含）或无固定期限**：试用期最长 **6个月**。\n\n此外，以完成一定工作任务为期限的劳动合同、劳动合同期限不满3个月的，**不得约定试用期**。同一用人单位与同一劳动者**只能约定一次试用期**。\n\n因此，法定试用期最长为 **6个月**，但需满足劳动合同期限3年以上的前提。\n\n**二、公司能延长试用期吗？**\n\n**原则上不能延长。** 原因如下：\n\n1. 法律限定的是\"试用期上限\"，一旦约定期限已达法定上限，再延长即属违法；\n2. 同一用人单位与同一劳动者只能约定一次试用期，延长试用期在实践中通常被认定为变相二次约定试用期；\n3. 若原约定试用期未达法定上限，在双方协商一致、且延长后仍在法定上限内的特殊情形下，实务中仍有争议，需谨慎处理，建议事先咨询法务。\n\n另提示：公司现行《入职与离职管理办法》（HR-2026-008）规定试用期为 **3个月**、试用期工资为转正工资的 **90%**（不低于法定下限，符合《劳动合同法》第二十条要求）。该约定需与您劳动合同期限相匹配：若合同期限不满3年，则3个月试用期将超出法定上限，届时以法律为准。试用期内离职的，按制度需提前 **3天** 提出书面申请。\n\n如您对具体合同期限对应的试用期有疑问，可提供合同期限，我帮您核对。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 404,
+    "total_tokens": 514,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 110
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "62205ab9-8af2-4051-b603-8ae4a91875a9",
+   "object": "chat.completion",
+   "created": 1798104039,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "关于试用期的问题，结合公司制度与法律规定，为你说明如下：\n\n**一、试用期最长可以是多久？**\n\n根据《劳动合同法》第十九条，试用期期限与劳动合同期限挂钩：\n- 劳动合同期限 3 个月以上不满 1 年的，试用期不得超过 1 个月；\n- 劳动合同期限 1 年以上不满 3 年的，试用期不得超过 2 个月；\n- 劳动合同期限 3 年以上固定期限和无固定期限的，试用期不得超过 6 个月。\n\n也就是说，**法律层面试用期最长不超过 6 个月**，且同一用人单位与同一劳动者只能约定一次试用期。以完成一定工作任务为期限的劳动合同或劳动合同期限不满 3 个月的，不得约定试用期。\n\n**二、公司制度的规定**\n\n根据《入职与离职管理办法（HR-2026-008）》，公司试用期为 **3 个月**，试用期工资为转正工资的 **90%**。这一约定需以劳动合同期限在 3 年以上为前提（若合同期限较短，应按上述法定上限相应缩短）。\n\n**三、公司能否延长试用期？**\n\n**原则上不能延长。** 原因如下：\n1. 法律明确规定同一用人单位与同一劳动者**只能约定一次试用期**，延长试用期实质上属于二次约定试用期，存在违法风险；\n2. 若延长后累计期限超过法定上限（如超过 6 个月），则属于违法约定试用期，用人单位需按已履行超过法定试用期的期间向劳动者支付赔偿金（以转正后工资为标准）；\n3. 若员工在试用期内被证明不符合录用条件，公司应依法在试用期内作出处理，而非通过延长试用期继续考察。\n\n因此，公司不会也不应单方面延长试用期。如你在试用期内对考核结果或转正安排有疑问，建议及时与直属上级或 HR 沟通确认。\n\n**补充提示**：试用期内离职，按公司制度需**提前 3 天**提出书面申请（转正后为提前 30 天）。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 430,
+    "total_tokens": 540,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 110
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "baf79454-b4a0-4685-b628-dc3e26ae24ec",
+   "object": "chat.completion",
+   "created": 1798104039,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "# 关于试用期期限及延长的解答\n\n## 一、试用期最长可以是多久？\n\n根据《劳动合同法》第十九条，试用期期限与劳动合同期限挂钩，具体上限如下：\n\n| 劳动合同期限 | 试用期上限 |\n|---|---|\n| 3 个月以上不满 1 年 | 不得超过 1 个月 |\n| 1 年以上不满 3 年 | 不得超过 2 个月 |\n| 3 年以上固定期限或无固定期限 | 不得超过 6 个月 |\n\n**核心要点：**\n- 试用期最长不得超过 **6 个月**（这是法律硬性上限）。\n- 同一用人单位与同一劳动者**只能约定一次试用期**。\n- 以完成一定工作任务为期限的劳动合同，或劳动合同期限不满 3 个月的，**不得约定试用期**。\n- 试用期包含在劳动合同期限内；若劳动合同仅约定试用期，则该试用期不成立，该期限即为劳动合同期限。\n\n## 二、公司能延长试用期吗？\n\n**原则上不能。** 原因如下：\n\n1. **\"只能约定一次\"的限制**：法律明确规定同一用人单位与同一劳动者只能约定一次试用期。延长试用期实质上相当于二次约定试用期，存在法律风险。\n2. **不得突破法定上限**：即使双方协商一致，延长后的试用期也不得超过对应合同期限的法定上限（最长 6 个月）。\n3. **司法实践中的例外情形**：在部分地区的司法实践中，若**原约定试用期未达法定上限**，且经双方**协商一致**、**在原试用期届满前**延长，延长后总期限不超过法定上限的，个别案例中被认定为有效。但这存在地区裁判差异，**并非普遍适用，风险较高**。\n\n**建议**：如确需延长，应先确认合同期限对应的法定上限、延长后是否超限，并与员工书面协商一致，同时建议咨询法务评估当地裁判口径。\n\n## 三、结合公司制度的说明\n\n根据公司《入职与离职管理办法（HR-2026-008）》：\n- 公司现行试用期为 **3 个月**，试用期工资为转正工资的 **90%**（不低于法定下限，符合规定）。\n- 该 3 个月试用期对应的是 **1 年以上不满 3 年**的劳动合同期限（上限 2 个月）？——**请注意**"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 500,
+    "total_tokens": 610,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 110
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "68aac6fe-3440-40b5-8f39-ec6785db6e8e",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《员工休假管理办法》（HR-2026-017），年假天数规定如下：\n\n- 入职满 1 年不满 10 年的员工，每年享有 **10 天**带薪年假；\n- 入职满 10 年的员工，每年 **15 天**；\n- 入职不满 1 年的员工没有年假。\n\n您入职已满两年，属于\"满 1 年不满 10 年\"的区间，因此今年享有 **10 天带薪年假**。\n\n另外提醒两点：\n1. **申请流程**：需提前 3 个工作日提交申请，由直属主管审批；如单次休假超过 5 天，需提前 10 个工作日申请。\n2. **结转规则**：当年未休完的年假可结转至次年 3 月 31 日，逾期作废，建议合理安排休假时间。\n\n如需查询具体剩余天数，可登录 HR 系统或联系 HR 同事确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 209,
+    "total_tokens": 413,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ffb5d056-dde4-4670-a019-2ed923530c91",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据公司《员工休假管理办法》（HR-2026-017）的规定：\n\n您入职已满两年，属于\"入职满 1 年不满 10 年\"的区间，因此今年享有 **10 天带薪年假**。\n\n另外提醒您两点：\n- **申请流程**：需提前 3 个工作日提交申请，由直属主管审批；如单次休假超过 5 天，需提前 10 个工作日申请。\n- **结转规则**：当年未休完的年假可结转至次年 3 月 31 日，逾期作废，建议您合理安排休假时间。\n\n如有其他疑问，欢迎随时咨询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 140,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "b9a278f0-8398-49e3-af70-91ca5cdc970f",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《员工休假管理办法》（HR-2026-017）的规定，入职满 1 年不满 10 年的员工，每年享有 **10 天带薪年假**。您入职已满两年，属于该区间，因此今年有 **10 天年假**。\n\n补充提示：\n- **申请流程**：须提前 3 个工作日提交申请，由直属主管审批；如一次休假超过 5 天，须提前 10 个工作日申请。\n- **结转规则**：当年未休完的年假可结转到次年 3 月 31 日，逾期作废，建议您合理安排休假时间。\n\n如需了解具体申请操作或有其他疑问，欢迎随时咨询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 204,
+    "completion_tokens": 151,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "046da48e-477a-4612-a381-cda16a60e0b5",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《差旅费用报销标准（FIN-2026-004）》的住宿标准，成都属于省会城市，经理职级的住宿费上限为**450元/晚**。\n\n需要说明两点：\n\n1. **上限管理**：450元是每晚报销的最高限额，超出部分需由个人承担；实际住宿费低于上限的，按实际金额报销。\n2. **须提前审批**：出差前须提前2个工作日提交申请，由部门负责人审批；未经审批的费用不予报销。\n\n另外，以上仅是住宿费标准。若您需要了解市内交通、伙食补助等其他差旅费用的报销标准，我可以再为您查询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 134,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 198
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c80eaefa-499e-4a21-9267-033f5a687b72",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《差旅费用报销标准（FIN-2026-004）》住宿标准，成都为省会城市，经理职级的住宿费上限为 **450元/晚**。超出部分需由个人承担。\n\n另外提醒两点：\n1. 报销前须**提前2个工作日**提交申请，并由部门负责人审批；未经审批的费用不予报销，请务必先走完审批流程。\n2. 该标准为住宿费上限，交通、伙食等其他费用按对应标准另行报销。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 103,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 198
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "28c7095f-8872-4bff-812f-445ed14f6c46",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《差旅费用报销标准（FIN-2026-004）》，成都属于**省会城市**，经理职级的住宿费报销上限为 **450 元/晚**。\n\n需要注意：\n- 这是住宿费的每晚上限，超出部分需由个人承担；\n- 出差前须**提前 2 个工作日**提交申请，并经部门负责人审批，未经审批的费用不予报销。\n\n如果您问的是包含交通、餐饮等在内的全部差旅费用，这需要结合具体票据和各项标准分别核算，住宿部分的上限就是 450 元/晚。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 120,
+    "total_tokens": 318,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 198
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c15546eb-b176-44cf-ae11-1031861c1daf",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《考勤与打卡管理规定（HR-2026-071）》，迟到 30 分钟以内的，每月前 2 次不扣款；但**当月第 3 次起，按半天事假处理**。\n\n您这个月已经是第 3 次迟到，虽然只晚了 20 分钟（在 30 分钟以内），但已触发\"当月第 3 次起\"的条件，因此**本次将按半天事假处理**。\n\n提醒两点：\n1. 半天事假会相应扣减您的假期额度或薪资，具体以事假相关规定为准；\n2. 如果您当天有漏打卡的情况，可以申请补卡（每月有 3 次补卡机会），但**补卡只解决打卡记录问题，不能改变迟到次数**，本次迟到仍计入第 3 次。\n\n建议您后续留意出勤时间，避免当月迟到次数继续累积。如对考勤记录有疑问，可联系 HR 核对。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 155,
+    "completion_tokens": 207,
+    "total_tokens": 362,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "54718c6b-a0e7-4da7-a7f4-05e52bd64c58",
+   "object": "chat.completion",
+   "created": 1798104043,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《考勤与打卡管理规定》（HR-2026-071）中\"迟到\"条款：\n\n> 迟到 30 分钟以内的，每月前 2 次不扣款。超过 30 分钟或当月第 3 次起，按半天事假处理。\n\n您本月第三次迟到、晚了 20 分钟，虽然单次迟到时长在 30 分钟以内，但已属于\"当月第 3 次起\"的情形，因此**本次将按半天事假处理**（扣除半天相应的工资/年假额度按公司事假规则执行）。\n\n补充说明：\n- 月度前 2 次迟到（30 分钟内）不扣款，您这两次不受影响；\n- 从本次（第 3 次）起，当月后续若再有迟到，即使不满 30 分钟，同样按半天事假处理；\n- 若担心有漏打卡情况，可按规定在每月 3 次补卡机会内申请补卡，但补卡仅针对漏打卡，不能改变已发生的迟到记录。\n\n建议您后续留意通勤时间，避免继续触发该规则。如对考勤记录有异议，可联系 HR 核对当月打卡明细。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 155,
+    "completion_tokens": 254,
+    "total_tokens": 409,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2631c02f-ae7c-46f0-8e1a-6b3249f18558",
+   "object": "chat.completion",
+   "created": 1798104044,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《考勤与打卡管理规定》（HR-2026-071）中\"迟到\"条款的规定，您的这次迟到会按以下方式处理：\n\n**处理结果：按半天事假处理**\n\n**具体依据：**\n- 迟到 30 分钟以内，每月前 2 次不扣款；\n- 超过 30 分钟**或当月第 3 次起**，按半天事假处理。\n\n您本次迟到 20 分钟，虽然时长在 30 分钟以内，但已经是本月第 3 次迟到，触发了\"当月第 3 次起按半天事假处理\"的规定，因此本次将记为半天事假（相应扣减半天工资/计入事假）。\n\n**补充提醒：**\n1. 此后本月若再有迟到，同样会按半天事假处理；\n2. 考勤需在上午 9:30 前、下午 18:00 后各打卡一次，如有漏打卡，可申请补卡，每月有 3 次补卡机会；\n3. 如本次迟到有特殊情况（如突发状况、交通管制等），建议及时与直属上级或 HR 沟通说明，看是否符合公司其他例外处理情形。\n\n如对考勤记录有疑问，建议及时核对打卡记录，避免因漏打卡被误记为迟到。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 155,
+    "completion_tokens": 278,
+    "total_tokens": 433,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "331ebf79-1e96-476d-86a3-561b957fe6cc",
+   "object": "chat.completion",
+   "created": 1798104044,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据公司《入职与离职管理办法》（HR-2026-008）的规定，试用期内离职需要**提前 3 天**提出书面申请。\n\n几点补充说明，供你参考：\n\n1. **形式要求**：制度明确要求\"书面申请\"，建议通过公司 OA 系统提交，或填写纸质离职申请表并留存签收记录，避免仅口头告知。\n2. **时间计算**：提前 3 天一般指自然日，从提交书面申请的次日起算，第 3 天即可办理离职手续；具体以 HR 和直属上级确认的离职日期为准。\n3. **工作交接**：虽然只需提前 3 天，但仍建议在离职前完成手头工作的交接，归还公司物品（如工牌、电脑、门禁卡等），这对顺利结算工资和开具离职证明都有帮助。\n4. **工资结算**：试用期工资为转正工资的 90%，离职当月工资按实际出勤天数计算，通常在正常发薪日结算。\n\n如你已确定离职意向，建议先与直属上级沟通，再按流程提交书面申请。有疑问可以随时联系 HR 同事协助办理。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 245,
+    "total_tokens": 357,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 112
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "df655d05-1ced-4519-9e87-41ea496b1532",
+   "object": "chat.completion",
+   "created": 1798104044,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《入职与离职管理办法》（HR-2026-008）的规定，试用期内离职需要**提前 3 天**提出书面申请。\n\n补充说明几点：\n- 这里的\"3 天\"指自然日，从您提交书面申请之日起计算；\n- 请以**书面形式**提交（如通过公司 OA 流程或邮件提交离职申请），口头告知不符合流程要求；\n- 提交申请后，建议与直属上级和 HR 确认工作交接安排，确保离职手续顺利办理。\n\n另外，办法中\"提前 30 天\"的要求适用于转正后的正式员工，试用期内按\"提前 3 天\"执行即可。\n\n如您对具体流程或交接安排有疑问，可以随时联系 HR 进一步确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 158,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 112
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f8c84627-24a3-4152-bd59-6ad206d67662",
+   "object": "chat.completion",
+   "created": 1798104044,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据公司《入职与离职管理办法》（HR-2026-008）的规定，**试用期内离职需提前 3 天提出书面申请**。\n\n几点补充说明，供你参考：\n\n1. **形式要求**：制度明确要求\"书面申请\"，建议通过邮件或OA系统提交，留存记录，不要仅口头告知。\n2. **起算时间**：从提交书面申请的次日起算 3 天，建议与直属上级和HR确认具体离职日期，以便安排工作交接。\n3. **工作交接**：虽然试用期通知期较短，但仍建议做好在手工作的交接，并确认工资结算、社保公积金停缴、办公物品归还等事项。\n4. **工资结算**：试用期工资为转正工资的 90%，离职当月工资按实际出勤天数结算。\n\n如你已确定离职意向，建议尽快与直属上级沟通并同步HR，按流程办理即可。如有特殊情况（如需要更短的通知期），可与HR协商确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 208,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 112
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8a1e2914-3f87-4983-abdb-a36de376c93f",
+   "object": "chat.completion",
+   "created": 1798104044,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《员工休假管理办法（HR-2026-017）》的规定，年假天数按入职年限确定：\n\n- 入职满 1 年不满 10 年：每年 10 天带薪年假\n- 入职满 10 年：每年 15 天\n- **入职不满 1 年：没有年假**\n\n您于 2025 年 12 月 30 日入职，目前入职时间不满 1 年，因此**目前没有年假**。待您入职满 1 年后，即可按每年 10 天的标准享受带薪年假。\n\n另外提醒您，后续申请年假时需注意：须提前 3 个工作日提交申请并由直属主管审批；若单次申请超过 5 天，须提前 10 个工作日申请。当年未休完的年假可结转至次年 3 月 31 日，逾期作废。\n\n如需了解满 1 年后的具体年假起算方式，建议联系 HR 进一步确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 222,
+    "total_tokens": 438,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "af0ebee5-cb89-4c50-90c1-2784361abaa6",
+   "object": "chat.completion",
+   "created": 1798104045,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据公司《员工休假管理办法（HR-2026-017）》的规定，年假天数与入职年限挂钩：\n\n- 入职满 1 年不满 10 年：每年 10 天带薪年假\n- 入职满 10 年：每年 15 天\n- **入职不满 1 年：没有年假**\n\n您于 2025 年 12 月 30 日入职，截至目前入职时间不满 1 年，因此**目前不享有年假**。\n\n待您入职满 1 年（即 2026 年 12 月 30 日）后，将开始享有每年 10 天的带薪年假。届时如需休假，请记得提前 3 个工作日提交申请并由直属主管审批；单次超过 5 天的，需提前 10 个工作日申请。当年未休完的年假可结转至次年 3 月 31 日，逾期作废。\n\n如您对入职年限计算或年假起算时间有疑问，欢迎随时再咨询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 229,
+    "total_tokens": 445,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "af35cea6-f9d6-49d2-89d0-cb96bbc41c97",
+   "object": "chat.completion",
+   "created": 1798104045,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《员工休假管理办法（HR-2026-017）》的规定，年假天数与入职年限挂钩：\n\n- 入职**不满 1 年**的员工：**没有年假**\n- 入职满 1 年不满 10 年：每年 10 天\n- 入职满 10 年：每年 15 天\n\n您于 **2025 年 12 月 30 日**入职，截至目前入职时间不满 1 年，因此**目前没有年假**。待您入职满 1 年后（即 2026 年 12 月 30 日起），将开始享有每年 10 天的带薪年假。\n\n**补充提示：**\n- 年假需提前 3 个工作日提交申请，由直属主管审批；超过 5 天的需提前 10 个工作日申请。\n- 当年未休完的年假可结转至次年 3 月 31 日，逾期作废。\n\n如您对入职年限的计算口径有疑问，建议与 HR 部门进一步确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 228,
+    "total_tokens": 444,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8f66eeba-582c-4455-a7f5-9b32b6467ce1",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 11,
+    "total_tokens": 197,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "289ba78d-964a-4321-b5e5-56225f125fe1",
+   "object": "chat.completion",
+   "created": 1798104046,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。资料仅规定休息日加班可以申请等时长调休，须在3个月内休完。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 31,
+    "total_tokens": 217,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6287fe68-1a88-415a-9818-fb9c7604e19f",
+   "object": "chat.completion",
+   "created": 1798104046,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 11,
+    "total_tokens": 197,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "37421a20-4b84-4a13-895e-5aef2af333d7",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 11,
+    "total_tokens": 255,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ade9bafd-bffe-4734-8826-148a60c20af0",
+   "object": "chat.completion",
+   "created": 1798104046,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有关于未休年假折算工资的规定，建议联系人事部门咨询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 18,
+    "total_tokens": 262,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e4bd7009-d8fb-435a-82b6-8fd37f76ad35",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 12,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "595876fc-14b5-4841-9260-e24ede27ecef",
+   "object": "chat.completion",
+   "created": 1798104046,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有病假期间工资发放的规定，建议联系人事部门咨询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 167,
+    "completion_tokens": 16,
+    "total_tokens": 183,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "4e183d88-03c6-4658-9a4c-545ba9625085",
+   "object": "chat.completion",
+   "created": 1798104046,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有关于病假期间工资如何发放的规定，建议联系人事部门确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 167,
+    "completion_tokens": 18,
+    "total_tokens": 185,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7bdc4d78-14e3-46ab-9c39-5fe58dedba27",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 167,
+    "completion_tokens": 11,
+    "total_tokens": 178,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a9c9b17d-4977-4163-aeca-8929c0d96d41",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 226,
+    "completion_tokens": 11,
+    "total_tokens": 237,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "abf70d31-644b-4e6c-b506-f3917f98a762",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有关于直系亲属去世请假的规定，建议联系人事部门咨询。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 226,
+    "completion_tokens": 17,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "71a00349-974c-406b-8973-f98f989d5187",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 226,
+    "completion_tokens": 11,
+    "total_tokens": 237,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "29bd85dd-b4e8-4a2f-b9bd-0a3a950ac9e3",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《入职与离职管理办法》（HR-2026-008），试用期为3个月。资料里没有关于公司能否延长试用期的规定，建议联系人事部门确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 150,
+    "completion_tokens": 36,
+    "total_tokens": 186,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "07c028de-dea5-4804-9b7a-c904b2c19205",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《入职与离职管理办法》，试用期为3个月；资料里没有关于延长试用期的规定，建议联系人事部门确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 150,
+    "completion_tokens": 27,
+    "total_tokens": 177,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "598dfc3f-883b-4735-9168-ba1328442dc3",
+   "object": "chat.completion",
+   "created": 1798104047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，试用期为3个月，没有提到延长试用期的规定；公司能否延长，资料里没有这方面的规定，建议联系人事部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 150,
+    "completion_tokens": 30,
+    "total_tokens": 180,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f336cb13-3ba0-4c54-8f69-4f5c8b2efe9b",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "入职满 1 年不满 10 年，每年享有 10 天带薪年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 23,
+    "total_tokens": 267,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0e037bbd-ede0-486d-a78b-dce9296d5623",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "入职满1年不满10年的员工，每年享有10天带薪年假，你入职两年，今年有10天年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 29,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "05a709e1-bfbd-4f42-aa84-eef2f4f2e9eb",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，入职满 1 年不满 10 年的员工每年享有 10 天带薪年假，你入职两年，今年有 10 天年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "completion_tokens": 39,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7722f817-e647-4432-b77f-62e1799c83b5",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "成都属于省会城市，经理职级住宿费上限为450元每晚。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 238,
+    "completion_tokens": 16,
+    "total_tokens": 254,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3a2614e2-a74d-4843-994a-d9e00934c952",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据资料，成都属于省会城市，经理职级在该城市的住宿费上限为450元/晚。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 238,
+    "completion_tokens": 22,
+    "total_tokens": 260,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d5609f7d-8a51-440d-8d99-b510d8685d52",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "成都属省会城市，经理级住宿费上限为450元/晚，超出部分由个人承担。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 238,
+    "completion_tokens": 22,
+    "total_tokens": 260,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d4d44c09-f6c8-4303-b3d7-2d973d8c7765",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据规定，当月第3次起迟到按半天事假处理，即使只晚了20分钟也是如此。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 195,
+    "completion_tokens": 22,
+    "total_tokens": 217,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e5be2810-20b6-4810-9b9b-1b195cf8998b",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《考勤与打卡管理规定》，迟到30分钟以内每月前2次不扣款，当月第3次起按半天事假处理，因此您这次会被按半天事假处理。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 195,
+    "completion_tokens": 41,
+    "total_tokens": 236,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0ad415c0-1de0-4f62-a9a4-142e15833bce",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据规定，迟到30分钟以内的每月前2次不扣款，当月第3次起按半天事假处理，因此您这次会被按半天事假处理。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 195,
+    "completion_tokens": 36,
+    "total_tokens": 231,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c456481c-01ca-4aa7-9fe0-1e4c1dff8a1a",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《入职与离职管理办法》，试用期内离职须提前3天提出书面申请。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 152,
+    "completion_tokens": 18,
+    "total_tokens": 170,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a5681eda-157c-4200-9123-63885c2e2b5e",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《入职与离职管理办法》，试用期内离职需提前 3 天提出书面申请。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 152,
+    "completion_tokens": 20,
+    "total_tokens": 172,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "4ce35909-7cec-4d85-89c9-4fdafc0fc10e",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "根据《入职与离职管理办法》（HR-2026-008），试用期内离职须提前 3 天提出书面申请。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 152,
+    "completion_tokens": 27,
+    "total_tokens": 179,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5a7e593a-43bf-4ed5-bbf4-e1a7d598d6b3",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料规定入职不满 1 年的员工没有年假，您截至 2026-12-24 入职未满 1 年，因此目前没有年假。资料里没有关于入职日期如何计算年假起算时间的规定，详情可联系人事部门确认。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 256,
+    "completion_tokens": 59,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 256
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8186ea97-dab1-459e-b3a5-e4c22b056c9c",
+   "object": "chat.completion",
+   "created": 1798104048,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "入职不满 1 年的员工没有年假，您 2025 年 12 月 30 日入职，至今不满 1 年，因此目前没有年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 256,
+    "completion_tokens": 40,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 256
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6c9472ba-ad8c-4830-8507-886885c960d9",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "按规定，入职满 1 年不满 10 年的员工每年享有 10 天带薪年假，入职不满 1 年的员工没有年假。您 2025 年 12 月 30 日入职，截至今天（2026 年 12 月 24 日）尚未满 1 年，因此目前没有年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 256,
+    "completion_tokens": 81,
+    "total_tokens": 337,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 256
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "98a9b72e-083f-4301-a3c9-90789f0750d5",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据现有资料，休息日（含周末）加班可以申请等时长调休，须在 3 个月内休完；工作日加班不安排调休，按规定支付加班费。但资料中没有说明周末加班费具体是几倍工资，建议向 HR 薪酬同事确认。\", \"citations\": [{\"id\": \"1\", \"quote\": \"休息日加班的，可以申请等时长调休，须在 3 个月内休完。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 227,
+    "completion_tokens": 103,
+    "total_tokens": 330,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 227
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "fe9cf9ea-4ace-4e9e-95d9-b74bbc89256f",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据现行《员工休假管理办法》（HR-2026-017），当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。办法中并未规定未休完的年假可以折算成工资，因此目前不能折算为工资。建议你在次年 3 月 31 日前合理安排休假，避免年假作废。\", \"citations\": [{\"id\": \"3\", \"quote\": \"当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 123,
+    "total_tokens": 408,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "acf1e3a3-82df-41c3-a529-22179acceea6",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"关于病假期间的工资发放标准，现有《员工休假管理办法（HR-2026-017）》中只规定了病假的申请流程（当天上午 10 点前告知直属主管，返岗后 2 个工作日内补交医院证明），并未涉及病假工资的计算或发放标准，因此我无法依据现有资料给出准确答复。建议您直接咨询人力资源部薪酬专员，或查阅公司薪酬管理制度中的相关规定。\", \"citations\": []}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 208,
+    "completion_tokens": 101,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 208
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5dcd6dee-321a-4041-b06f-713c11fe9346",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"现有资料中没有关于直系亲属去世丧假天数的规定，因此无法给出具体天数。资料中仅涉及护理假（父母或配偶住院陪护，凭医院证明每年 5 天，工资照发）、婚假、产假、陪产假和病假等，均不适用于丧假情形。建议您向直属主管或人力资源部门咨询公司是否有相关制度或惯例。\", \"citations\": []}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 267,
+    "completion_tokens": 95,
+    "total_tokens": 362,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 139
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "255caa75-345d-4b3a-a244-cac839cff532",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据公司《入职与离职管理办法》（HR-2026-008），试用期为 3 个月，试用期工资为转正工资的 90%。该办法中未规定试用期可以延长，因此公司不能延长试用期；如确有特殊情况，建议先与 HR 沟通确认。\", \"citations\": [{\"id\": \"1\", \"quote\": \"试用期 3 个月，试用期工资为转正工资的 90%。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 191,
+    "completion_tokens": 103,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "27595761-9dad-49a9-b0ba-d185c1dc58f6",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据《员工休假管理办法》（HR-2026-017），入职满 1 年不满 10 年的员工每年享有 10 天带薪年假。您入职两年，属于这一区间，因此今年有 10 天年假。另外提醒：年假须提前 3 个工作日提交申请并由直属主管审批，超过 5 天的须提前 10 个工作日申请；当年未休完的年假可结转到次年 3 月 31 日，逾期作废。\", \"citations\": [{\"id\": \"1\", \"quote\": \"入职满 1 年不满 10 年的员工，每年享有 10 天带薪年假。\"}, {\"id\": \"2\", \"quote\": \"须提前 3 个工作日提交申请，由直属主管审批。超过 5 天的，须提前 10 个工作日申请。\"}, {\"id\": \"3\", \"quote\": \"当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 231,
+    "total_tokens": 516,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a3ca74e5-be87-4205-b7c8-2dbf46842dfb",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"成都属于省会城市。按住宿标准，经理职级在省会城市每晚住宿费上限为 450 元，超出部分需个人承担。另外，出差住宿须提前 2 个工作日提交申请并由部门负责人审批，未经审批的费用不予报销。\", \"citations\": [{\"id\": \"1\", \"quote\": \"住宿费按出差城市和职级实行上限管理，超出部分由个人承担。\"}, {\"id\": \"1\", \"quote\": \"| 经理 | 600 | 450 | 350 |\"}, {\"id\": \"2\", \"quote\": \"须提前 2 个工作日提交申请，由部门负责人审批。未经审批的费用不予报销。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 279,
+    "completion_tokens": 151,
+    "total_tokens": 430,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 151
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0702f762-6a5e-4a2b-98da-314a5cd10a3c",
+   "object": "chat.completion",
+   "created": 1798104049,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据《考勤与打卡管理规定（HR-2026-071）》，迟到 30 分钟以内的，每月前 2 次不扣款；但超过 30 分钟或当月第 3 次起，按半天事假处理。您这次迟到 20 分钟，虽然未超过 30 分钟，但已是本月第 3 次迟到，因此会按半天事假处理。\", \"citations\": [{\"id\": \"1\", \"quote\": \"迟到 30 分钟以内的，每月前 2 次不扣款。超过 30 分钟或当月第 3 次起，按半天事假处理。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 236,
+    "completion_tokens": 147,
+    "total_tokens": 383,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 236
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e1ec2c80-5053-48e2-8bd3-ffdcdceaea3d",
+   "object": "chat.completion",
+   "created": 1798104050,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据公司《入职与离职管理办法》，试用期内离职需提前 3 天提出书面申请。建议您以书面形式（如邮件或书面申请单）向直属上级或 HR 提交，并按要求完成工作交接。\", \"citations\": [{\"id\": \"1\", \"quote\": \"离职须提前 30 天提出书面申请，试用期内提前 3 天。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 193,
+    "completion_tokens": 89,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 193
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7d9f5dcd-1a83-4e5e-a9e2-90302e070dff",
+   "object": "chat.completion",
+   "created": 1798104050,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"根据《员工休假管理办法（HR-2026-017）》，入职不满 1 年的员工没有年假。您是 2025 年 12 月 30 日入职，目前入职未满 1 年，因此暂时没有年假。待您入职满 1 年后，即从 2026 年 12 月 30 日起，若届时入职满 1 年不满 10 年，每年可享有 10 天带薪年假。\", \"citations\": [{\"id\": \"1\", \"quote\": \"入职不满 1 年的员工没有年假。\"}, {\"id\": \"1\", \"quote\": \"入职满 1 年不满 10 年的员工，每年享有 10 天带薪年假。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 297,
+    "completion_tokens": 175,
+    "total_tokens": 472,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 169
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5ceb8373-77e6-45b8-940c-36f2ddf4912a",
+   "object": "chat.completion",
+   "created": 1798104050,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"按公司《员工休假管理办法》，年假天数按在本公司的入职年限计算，而不是按累计工作年限。您去年 3 月入职，到今年 3 月才满 1 年，因此今年可享有 10 天带薪年假（入职满 1 年不满 10 年）。您此前 12 年的工作经历不改变这一计算。申请年假须提前 3 个工作日提交，由直属主管审批；超过 5 天的须提前 10 个工作日申请。当年未休完的年假可结转到次年 3 月 31 日，逾期作废。\", \"citations\": [{\"id\": \"1\", \"quote\": \"入职满 1 年不满 10 年的员工，每年享有 10 天带薪年假。\"}, {\"id\": \"2\", \"quote\": \"须提前 3 个工作日提交申请，由直属主管审批。超过 5 天的，须提前 10 个工作日申请。\"}, {\"id\": \"3\", \"quote\": \"当年未休完的年假可以结转到次年 3 月 31 日，逾期作废。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 296,
+    "completion_tokens": 257,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ca2cfff0-c6fa-43c8-bc51-fc3a8affd82c",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"资料里没有这方面的规定，建议联系人事部门。\", \"citations\": []}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 267,
+    "completion_tokens": 22,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 139
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "24a631c5-e8e0-4367-b00d-ffcb0d9e9087",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"资料里没有这方面的规定，建议联系人事部门。\", \"citations\": []}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 325,
+    "completion_tokens": 22,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 197
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "af868944-c9da-4e74-89fd-f718c4066fe0",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"资料里没有这方面的规定，建议联系人事部门。\", \"citations\": []}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 248,
+    "completion_tokens": 22,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 248
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7c33bd94-3097-4ffb-beb1-9c6da08fbf22",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"资料里没有这方面的规定，建议联系人事部门咨询。\", \"citations\": []}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 307,
+    "completion_tokens": 23,
+    "total_tokens": 330,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 179
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "779c90d2-9de2-4010-84ef-11f80de6b64c",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"资料规定试用期为3个月，未提及试用期能否延长，资料里没有这方面的规定，建议联系人事部门。\", \"citations\": [{\"id\": \"1\", \"quote\": \"试用期 3 个月，试用期工资为转正工资的 90%。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 231,
+    "completion_tokens": 66,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 231
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "85b19d0d-18cf-4b9e-acc5-438f1203f94d",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"入职满 1 年不满 10 年的员工，每年享有 10 天带薪年假，你入职两年，今年有 10 天年假。\", \"citations\": [{\"id\": \"1\", \"quote\": \"入职满 1 年不满 10 年的员工，每年享有 10 天带薪年假。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 325,
+    "completion_tokens": 83,
+    "total_tokens": 408,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 197
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c15ba5f7-f3bd-4d31-af21-04c8fc7da6be",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"成都属于省会城市，经理职级的住宿费上限为450元每晚。\", \"citations\": [{\"id\": \"1\", \"quote\": \"住宿费按出差城市和职级实行上限管理，超出部分由个人承担。\"}, {\"id\": \"1\", \"quote\": \"| 经理 | 600 | 450 | 350 |\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 319,
+    "completion_tokens": 81,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d5305b9e-6dc3-46ad-8ba4-e085b0bb316d",
+   "object": "chat.completion",
+   "created": 1798104052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"当月第 3 次起，即使迟到在 30 分钟以内，也按半天事假处理。\", \"citations\": [{\"id\": \"1\", \"quote\": \"超过 30 分钟或当月第 3 次起，按半天事假处理。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 276,
+    "completion_tokens": 66,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "cdd1b4f9-6425-4f0b-b854-b7f1d3a67184",
+   "object": "chat.completion",
+   "created": 1798104053,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"试用期内离职需提前 3 天提出书面申请。\", \"citations\": [{\"id\": \"1\", \"quote\": \"离职须提前 30 天提出书面申请，试用期内提前 3 天。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 233,
+    "completion_tokens": 54,
+    "total_tokens": 287,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 233
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c3e0957e-edae-4ba0-a975-44a21d725980",
+   "object": "chat.completion",
+   "created": 1798104053,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"资料规定入职不满 1 年的员工没有年假，你目前入职未满 1 年，因此没有年假。\", \"citations\": [{\"id\": \"1\", \"quote\": \"入职不满 1 年的员工没有年假。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 337,
+    "completion_tokens": 61,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 209
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5986af71-6ecd-43f7-8c17-13679138b68c",
+   "object": "chat.completion",
+   "created": 1798104053,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"您入职不满 1 年时没有年假，但到今年 3 月已满 1 年、不满 10 年，每年享有 10 天带薪年假。\", \"citations\": [{\"id\": \"1\", \"quote\": \"入职满 1 年不满 10 年的员工，每年享有 10 天带薪年假。\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 336,
+    "completion_tokens": 89,
+    "total_tokens": 425,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 208
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ ]
+}
