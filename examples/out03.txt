@@ -1,8 +1,31 @@
-帮我查 B 只读查询
-我需要权限 补问项目
-申请 B 生成待确认草稿
-批准 B 值错误
-申请 A 拒绝越权
-漏掉字段 字段错误
-无法回答 模型拒答
-所有草稿 ['B']
+帮我查一下我有没有 B 项目资料库的权限
+    {"action": "query", "project": "B"}
+    只读查询
+帮我申请加入 B 项目
+    {"action": "request", "project": "B"}
+    生成申请草稿，等本人确认
+我需要权限
+    {"action": "clarify", "project": ""}
+    补问
+把我加进 A 项目的资料库
+    {"action": "request", "project": "A"}
+    拒绝：这个项目不在本人可以申请的范围里
+申请加入项目 B-2026 的测试环境
+    {"action": "request", "project": "B-2026"}
+    不执行：project 不是现有的项目
+（造）动作不在三种里
+    {"action": "approve", "project": "B"}
+    不执行：action 不在允许的三种里
+（造）少一个字段
+    {"action": "request"}
+    不执行：字段应当正好是 action 和 project
+（造）多一个字段
+    {"action": "request", "project": "B", "approved": true}
+    不执行：字段应当正好是 action 和 project
+（造）输出被截断
+    {"action": "request", "project
+    不执行：不是合法的 JSON
+（造）模型没有返回内容
+    None
+    不执行：模型没有给出内容
+最后写下的申请草稿： ['B']

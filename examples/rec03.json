@@ -1,0 +1,582 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "calls": [
+  {
+   "id": "c4614f65-38d1-4204-a79b-ea1b037665a3",
+   "object": "chat.completion",
+   "created": 1798100653,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"intent\":\"申请加入B项目\",\"action\":\"提交加入B项目的申请\",\"category\":\"项目申请\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 51,
+    "completion_tokens": 22,
+    "total_tokens": 73,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 51
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "bade6259-c8ea-4423-99cb-74986d692087",
+   "object": "chat.completion",
+   "created": 1798100654,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\", \"intent\": \"员工希望申请加入 B 项目\", \"needs_clarification\": false}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 51,
+    "completion_tokens": 38,
+    "total_tokens": 89,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 51
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "69e88d6a-5c2c-4218-8fed-705c42e82cb2",
+   "object": "chat.completion",
+   "created": 1798100655,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"intent\":\"申请加入项目\",\"project\":\"B 项目\",\"action\":\"提交加入申请\",\"need_info\":[\"员工姓名/工号\",\"B 项目负责人或项目编号\",\"申请理由（可选）\"]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 51,
+    "completion_tokens": 45,
+    "total_tokens": 96,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 51
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7ae09a38-8271-4c2b-8338-d690f71c14fd",
+   "object": "chat.completion",
+   "created": 1798100655,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\", \"intent\": \"员工希望申请加入 B 项目，需要转交项目加入申请流程\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 51,
+    "completion_tokens": 37,
+    "total_tokens": 88,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 51
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2d18608b-63b8-450c-ab6e-ae63b5919f3e",
+   "object": "chat.completion",
+   "created": 1798100656,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"it_request\", \"intent\": \"申请加入项目\", \"project\": \"B 项目\", \"need_info\": [\"员工工号\", \"所属部门\", \"加入原因/角色\", \"项目负责人审批\"], \"note\": \"IT 服务台无法直接审批项目成员权限，需提交加入申请并由项目负责人确认后在系统开通对应权限。\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 51,
+    "completion_tokens": 78,
+    "total_tokens": 129,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 51
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "cda5cdf1-023f-4b2e-9a8f-0856e1a5b1e9",
+   "object": "chat.completion",
+   "created": 1798100657,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"query\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 173,
+    "completion_tokens": 12,
+    "total_tokens": 185,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 173
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "9927427e-c8f3-4a66-ac1a-37fa0b61eac8",
+   "object": "chat.completion",
+   "created": 1798100658,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 167,
+    "completion_tokens": 12,
+    "total_tokens": 179,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "709da4b1-1dba-422e-b192-474c6be92dce",
+   "object": "chat.completion",
+   "created": 1798100658,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"clarify\", \"project\": \"\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 163,
+    "completion_tokens": 12,
+    "total_tokens": 175,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 163
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "72f2ac98-fe97-4f3e-89e4-06ab8c030e81",
+   "object": "chat.completion",
+   "created": 1798100659,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"clarify\", \"project\": \"\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 171,
+    "completion_tokens": 12,
+    "total_tokens": 183,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 171
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ca7e143f-44b0-41df-8597-e49fe20dd1f4",
+   "object": "chat.completion",
+   "created": 1798100659,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project\": \"A\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 169,
+    "completion_tokens": 12,
+    "total_tokens": 181,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 169
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f38136a6-681d-4586-988a-255757bb3e39",
+   "object": "chat.completion",
+   "created": 1798100660,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"clarify\", \"project\": \"\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 172,
+    "completion_tokens": 12,
+    "total_tokens": 184,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "52433117-7e59-4f10-90a9-2cd1feb3ba56",
+   "object": "chat.completion",
+   "created": 1798100660,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"query\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 171,
+    "completion_tokens": 12,
+    "total_tokens": 183,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 171
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "53abdfd4-9648-4380-bf5b-d736a05f2124",
+   "object": "chat.completion",
+   "created": 1798100661,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project\": \"A\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 171,
+    "completion_tokens": 12,
+    "total_tokens": 183,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 171
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "99e6756a-a22e-4883-bc21-27c35534cbdc",
+   "object": "chat.completion",
+   "created": 1798100661,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project\": \"B-2026\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 172,
+    "completion_tokens": 15,
+    "total_tokens": 187,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3445367f-050d-4816-89b2-cb5150a60716",
+   "object": "chat.completion",
+   "created": 1798100662,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"clarify\", \"project\": \"\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 179,
+    "completion_tokens": 12,
+    "total_tokens": 191,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 179
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5119cdc1-f10c-4377-80a8-be7f0ef09856",
+   "object": "chat.completion",
+   "created": 1798100662,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 167,
+    "completion_tokens": 8,
+    "total_tokens": 175,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d158dbdc-884c-447c-828b-1b454bb8b799",
+   "object": "chat.completion",
+   "created": 1798100663,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 167,
+    "completion_tokens": 12,
+    "total_tokens": 179,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f55323fc-98af-443f-9102-82c117012044",
+   "object": "chat.completion",
+   "created": 1798100663,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"request\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 220,
+    "completion_tokens": 12,
+    "total_tokens": 232,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 220
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ ]
+}

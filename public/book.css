@@ -31,3 +31,5 @@ dialog{background:var(--paper);width:min(590px,92vw);border:none;padding:24px;bo
 .bars{display:grid;gap:7px;font-size:.88em}.bars>div{display:grid;grid-template-columns:5.5em 1fr 8.5em;gap:10px;align-items:center}.bars code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bars .track{height:14px;border-radius:7px;background:#e9e2db;overflow:hidden}.bars .track i{display:block;height:100%;border-radius:7px;background:#946480}
 @media(max-width:780px){#tutor-open{right:12px;bottom:12px}article{padding-bottom:56px}.lab{padding:16px 16px 18px}.bars>div{grid-template-columns:4em 1fr 7em}}
 @media(max-width:560px){#tutor{left:0;right:0;top:0;bottom:0;width:auto;max-width:none;height:100vh;height:100dvh;border-radius:0}#tutor-open{padding:11px;border-radius:50%}#tutor-open span{display:none}}
+/* 正文里的文字块（提示词、模型输出）太长时折行，代码块仍然横向滚动 */
+article pre{white-space:pre-wrap;overflow-wrap:anywhere}article .snippet pre{white-space:pre;overflow-wrap:normal}
