@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 import ch07 as r
 import ch08 as t8
 import ch10 as m10
+import ch11 as f11
 import ch09 as a
 import ch14 as w
 
@@ -123,6 +124,32 @@ class Memory(unittest.TestCase):
     def test_coverage(self):
         self.assertEqual(len(m10.uncovered(60, 20)), 34)
         self.assertEqual(m10.uncovered(60, 54), [])
+
+
+class Flow(unittest.TestCase):
+    def test_all_cases_follow_rules(self):
+        for (employee_id, _, expected), extracted in zip(f11.CASES, f11.EXTRACTED):
+            self.assertEqual(f11.workflow(employee_id, extracted)[0], expected)
+
+    def test_each_rule(self):
+        self.assertEqual(f11.decide("E1001", None, "只读")[0], "clarify")
+        self.assertEqual(f11.decide("E1001", "C", None)[0], "clarify")
+        self.assertEqual(f11.decide("E1001", "B", "只读")[0], "already")
+        self.assertEqual(f11.decide("E1001", "D", "只读")[0], "reject")
+        self.assertEqual(f11.decide("E1003", "C", "写")[0], "reject")
+        self.assertEqual(f11.decide("E1001", "A", "写")[0], "submit")
+
+    def test_trace_says_why(self):
+        self.assertIn("实习生", f11.decide("E1003", "C", "写")[1][-1])
+
+    def test_route(self):
+        self.assertEqual(f11.route("apply"), "办理权限申请")
+        self.assertEqual(f11.route("别的"), "转人工")
+
+    def test_state_machine(self):
+        self.assertEqual(f11.advance("待审批", "批准"), (True, "已开通"))
+        self.assertEqual(f11.advance("待补充", "批准"), (False, "待补充"))
+        self.assertEqual(f11.advance("已驳回", "批准"), (False, "已驳回"))
 
 
 class Loop(unittest.TestCase):
