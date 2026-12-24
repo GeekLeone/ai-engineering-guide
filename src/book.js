@@ -7,7 +7,13 @@ hl.registerLanguage('python',python);
 export {catalog};
 const read = file => readFileSync(file,'utf8');
 // 有陪练材料的章节，把通用规则和本章材料拼成一份系统提示词。
-const tutorFor = file => existsSync('src/content/tutor/'+file+'.md') ? read('src/content/tutor/skill.md').replace(/<!--[\s\S]*?-->\s*/,'')+'\n\n'+read('src/content/tutor/'+file+'.md') : null;
+const tutorFor = (file,headings) => {
+ if(!existsSync('src/content/tutor/'+file+'.md'))return null;
+ const material=read('src/content/tutor/'+file+'.md').replaceAll('\r','');
+ const skills=[...material.matchAll(/^### \d+\. (.+)\n\n正文小节：(.+)$/gm)].map(([,name,section])=>({name,section,anchor:headings.indexOf(section)+1}));
+ for(const s of skills)if(!s.anchor)throw new Error(file+' 的陪练材料里，找不到正文小节：'+s.section);
+ return {skills,system:read('src/content/tutor/skill.md').replace(/<!--[\s\S]*?-->\s*/,'')+'\n\n'+material};
+};
 export const lessons=[
 ["P1","python-basics","编程起步","统计待审批工单","读完四行文件，找出坏数据。"],
 ["P2","reproduce","开发工具","复现一次失败测试","用三个工龄样本检验申请条件。"],
@@ -31,7 +37,7 @@ export const lessons=[
  .replaceAll('<table>','<div class="table"><table>').replaceAll('</table>','</table></div>')
  .replace(/<strong>(.*?)<\/strong>/g,(_,s)=>'<strong class="'+(/先想|先猜|？|练习|动手/.test(s)?'ask':s.length>4&&!s.endsWith('。')||s==='生成'||s==='检索'||s==='幂等'?'term':'')+'">'+s+'</strong>')
  .replace(/<pre><code class="language-python">([\s\S]*?)<\/code><\/pre>/g,(_,s)=>block(s.replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&amp;','&'),typeof id==="string"?'Python · 示例':'Python · 节选'));
- return {id,slug,topic,short,desc,role,title,html,headings,tutor:tutorFor(file),full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
+ return {id,slug,topic,short,desc,role,title,html,headings,tutor:tutorFor(file,headings),full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
 });
 function block(s,label){return '<div class="snippet"><div>'+label+'<button class="copy" type="button">复制代码</button></div><pre><code>'+hl.highlight(s,{language:'python'}).value+'</code></pre></div>'}
 export const units=["先修课", "第一单元　先让工单服务运行起来", "第二单元　接入模型并建立基线", "第三单元　让答案有证据", "第四单元　从固定流程到自主决策", "第五单元　允许写入之后", "第六单元　上线判断与求职表达", "选修课"];
