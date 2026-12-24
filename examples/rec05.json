@@ -1,0 +1,358 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "calls": [
+  {
+   "id": "448dc065-3305-4884-b3d8-10249e00247c",
+   "object": "chat.completion",
+   "created": 1798102452,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有，住宿标准表中经理对应的金额未给出。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 151,
+    "completion_tokens": 13,
+    "total_tokens": 164,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 151
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f6f40bcd-7fa6-4a7b-91fa-4511e2eb033d",
+   "object": "chat.completion",
+   "created": 1798102452,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有。资料只提到一线城市指北京，未说明上海的住宿标准。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 99,
+    "completion_tokens": 18,
+    "total_tokens": 117,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 99
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "039e23f7-038a-465a-b5cb-5ae3cc134124",
+   "object": "chat.completion",
+   "created": 1798102453,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "经理去上海出差，住宿每晚最多能报600元。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 176,
+    "completion_tokens": 13,
+    "total_tokens": 189,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "72277d74-eb6a-41c9-a880-2161f7af9cad",
+   "object": "chat.completion",
+   "created": 1798102453,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料中年假天数存在矛盾：一处写满1年不满10年每年5天，另一处写10天，无法确定。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 172,
+    "completion_tokens": 28,
+    "total_tokens": 200,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0b9bfc6c-72a8-4cfb-87c4-5e0a30442587",
+   "object": "chat.completion",
+   "created": 1798102454,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你入职满1年不满10年，今年有5天带薪年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 104,
+    "completion_tokens": 18,
+    "total_tokens": 122,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 104
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0d81e4e1-b28c-4069-a92d-b6bc6108b494",
+   "object": "chat.completion",
+   "created": 1798102454,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你入职满1年不满10年，每年享有10天带薪年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 18,
+    "total_tokens": 155,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 137
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5e0fe113-1a8d-4678-b54e-9128d34dcc35",
+   "object": "chat.completion",
+   "created": 1798102455,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你入职满1年不满10年，每年享有5天带薪年假。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 18,
+    "total_tokens": 155,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 137
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "1bee9035-94fc-4322-8317-8ec17aee5902",
+   "object": "chat.completion",
+   "created": 1798102455,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有说明请年假的申请提前期。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 159,
+    "completion_tokens": 11,
+    "total_tokens": 170,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 159
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "788b46e9-b3ee-459f-8fb7-38efc3700c6e",
+   "object": "chat.completion",
+   "created": 1798102456,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "一般须提前3个工作日申请，由直属主管审批；超过5天的须提前10个工作日申请。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 23,
+    "total_tokens": 239,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "724dca2f-b1e8-4089-9dc8-8db8abc5f384",
+   "object": "chat.completion",
+   "created": 1798102456,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "资料里没有说明你的情况能否调休：制度规定工作日加班不安排调休、支付加班费，只有研发中心员工在版本发布周内工作日加班满3小时才可申请半天调休。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 132,
+    "completion_tokens": 44,
+    "total_tokens": 176,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 132
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "94b7e4ac-b235-49c3-ad6f-635c625aa7a6",
+   "object": "chat.completion",
+   "created": 1798102457,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "不可以。工作日加班不安排调休，按规定支付加班费。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 119,
+    "completion_tokens": 14,
+    "total_tokens": 133,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 119
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ ]
+}
