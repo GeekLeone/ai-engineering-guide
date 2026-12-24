@@ -8,11 +8,12 @@ const store={
  set(k,v){try{localStorage.setItem(k,v)}catch{}},
  del(k){try{localStorage.removeItem(k)}catch{}}
 };
+// sampling 表示这家的模型能调温度、能返回候选概率，页内的采样实验要用到。
 // 每家固定用它最便宜的对话模型，读者不用自己选。型号和价格会变，核对日期见 docs/development.md。
 // extra 是这家需要额外带上的参数，用来关掉思考模式：出选择题用不着，开着又慢又贵。
 const PROVIDERS=[
  {id:'deepseek',name:'DeepSeek',base:'https://api.deepseek.com',model:'deepseek-flash',
-  keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}}},
+  keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}},sampling:true},
  // OpenAI 最便宜的是推理模型：长度上限的参数名不同，不接受自定义温度，推理强度要显式设成 none。
  {id:'openai',name:'OpenAI',base:'https://api.openai.com/v1',model:'gpt-6-luna',
   keys:'https://platform.openai.com/api-keys',extra:{reasoning_effort:'none'},
@@ -22,7 +23,7 @@ const find=id=>PROVIDERS.find(p=>p.id===id)||PROVIDERS[0];
 function config(id=store.get('llm-provider')){
  const p=find(id);
  // llm-base-override 只给维护者本地调试用，界面上不提供。
- return {provider:p.id,name:p.name,model:p.model,extra:p.extra,keys:p.keys,adapt:p.adapt||(body=>body),
+ return {provider:p.id,name:p.name,model:p.model,sampling:!!p.sampling,extra:p.extra,keys:p.keys,adapt:p.adapt||(body=>body),
   base:(store.get('llm-base-override')||p.base).replace(/\/+$/,''),key:store.get('llm-key-'+p.id)||''};
 }
 function explain(status,detail){
@@ -31,22 +32,51 @@ function explain(status,detail){
  if(status===429)return '请求太频繁，稍等一会儿再试。';
  return '模型服务返回错误 '+status+'。'+detail.slice(0,160);
 }
-// 发一次请求，返回模型回复的文字。出错时抛出一句读者看得懂的话。
-async function chat(messages,options={},use=config()){
+// 发一次请求，返回接口给的整份响应。出错时抛出一句读者看得懂的话。
+async function send(messages,options,use,signal){
  if(!use.key)throw new Error('还没有配置模型密钥。');
  let response;
  try{
   response=await fetch(use.base+'/chat/completions',{
-   method:'POST',
+   method:'POST',signal,
    headers:{'Content-Type':'application/json',Authorization:'Bearer '+use.key},
    body:JSON.stringify(use.adapt({model:use.model,messages,...options,...use.extra}))
   });
- }catch{
+ }catch(error){
+  if(error.name==='AbortError')throw error;
   throw new Error('连不上模型服务。请检查网络能不能访问这一家；个别服务在密钥无效时也会这样提示。');
  }
  if(!response.ok)throw new Error(explain(response.status,await response.text()));
- const reply=await response.json();
- return reply.choices?.[0]?.message?.content||'';
+ return response;
+}
+async function request(messages,options={},use=config()){
+ return (await send(messages,options,use)).json();
+}
+// 只要回复的文字。
+async function chat(messages,options={},use=config()){
+ return (await request(messages,options,use)).choices?.[0]?.message?.content||'';
+}
+// 边生成边返回：每来一段文字就调用一次 onText。
+async function stream(messages,options,onText,signal,use=config()){
+ const response=await send(messages,{...options,stream:true},use,signal);
+ const reader=response.body.getReader(),decoder=new TextDecoder();
+ let pending='';
+ for(;;){
+  const {done,value}=await reader.read();
+  if(done)break;
+  pending+=decoder.decode(value,{stream:true});
+  const lines=pending.split('\n');
+  pending=lines.pop();
+  for(const line of lines){
+   const text=line.trim();
+   if(!text.startsWith('data:'))continue;
+   const payload=text.slice(5).trim();
+   if(payload==='[DONE]')continue;
+   let piece;
+   try{piece=JSON.parse(payload).choices?.[0]?.delta?.content}catch{continue}
+   if(piece)onText(piece);
+  }
+ }
 }
 function note(text,kind){$('note').textContent=text;$('note').dataset.kind=kind||'';$('note').hidden=!text}
 function show(id){
@@ -73,11 +103,11 @@ $('save').onclick=async()=>{
  note('正在连接 '+use.name+'……');
  $('save').disabled=true;
  try{
-  // 用和出题一样的方式试一次：能连上、能按要求输出 JSON，才算配置成功。
-  const text=await chat([{role:'user',content:'请输出一个 JSON 对象，里面只有一个字段 ok，值为 true。'}],{max_tokens:40,response_format:{type:'json_object'}},use);
-  if(JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g,''))?.ok!==true)throw 0;
+  // 发一个最短的请求，确认密钥能用、模型有回复。
+  const text=await chat([{role:'user',content:'请只回复两个字：收到'}],{max_tokens:40},use);
+  if(!text.trim())throw new Error('连上了，但模型没有返回内容，请再试一次。');
  }catch(error){
-  note(error instanceof Error&&!(error instanceof SyntaxError)?error.message:'连上了，但这家的模型没有按要求输出，暂时不能用来出题。','bad');
+  note(error.message,'bad');
   return;
  }finally{$('save').disabled=false}
  store.set('llm-provider',use.provider);
@@ -93,5 +123,5 @@ $('clear').onclick=()=>{
  document.dispatchEvent(new Event('llm-config'));
 };
 badge();
-window.llm={config,chat,open};
+window.llm={config,request,chat,stream,open};
 })();
