@@ -15,16 +15,17 @@ const PROVIDERS=[
  {id:'deepseek',name:'DeepSeek',base:'https://api.deepseek.com',model:'deepseek-flash',
   keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}},sampling:true},
  // OpenAI 最便宜的是推理模型：长度上限的参数名不同，推理强度要显式设成 none。
- // 文档没说它接不接受自定义温度和 logprobs，所以照常发，被拒时由 send 处理。
+ // 采样实验要调温度，改用 gpt-5.4（sampler）：它默认不推理，关闭推理时接受 temperature。
+ // 它比 luna 贵得多，但实验每次只有几十个 token。logprobs 文档没写，照常发，被拒时由 send 处理。
  {id:'openai',name:'OpenAI',base:'https://api.openai.com/v1',model:'gpt-6-luna',
-  keys:'https://platform.openai.com/api-keys',extra:{reasoning_effort:'none'},
+  keys:'https://platform.openai.com/api-keys',sampler:'gpt-5.4',extra:{reasoning_effort:'none'},
   adapt(body){if('max_tokens' in body){body.max_completion_tokens=body.max_tokens;delete body.max_tokens}return body}}
 ];
 const find=id=>PROVIDERS.find(p=>p.id===id)||PROVIDERS[0];
 function config(id=store.get('llm-provider')){
  const p=find(id);
  // llm-base-override 只给维护者本地调试用，界面上不提供。
- return {provider:p.id,name:p.name,model:p.model,sampling:!!p.sampling,extra:p.extra,keys:p.keys,adapt:p.adapt||(body=>body),
+ return {provider:p.id,name:p.name,model:p.model,sampling:!!p.sampling,sampler:p.sampler||p.model,extra:p.extra,keys:p.keys,adapt:p.adapt||(body=>body),
   base:(store.get('llm-base-override')||p.base).replace(/\/+$/,''),key:store.get('llm-key-'+p.id)||''};
 }
 function explain(status,detail){
@@ -49,18 +50,19 @@ async function send(messages,{exact,...options},use,signal){
    throw new Error('连不上模型服务。请检查网络能不能访问这一家；个别服务在密钥无效时也会这样提示。');
   }
  };
- const body=use.adapt({model:use.model,messages,...options,...use.extra});
+ const model=exact?use.sampler:use.model;
+ const body=use.adapt({model,messages,...options,...use.extra});
  let response=await post(body);
  if(response.ok)return response;
  let detail=await response.text();
  if(response.status===400&&'temperature' in body&&/temperature/i.test(detail)){
-  if(exact)throw Object.assign(new Error(use.model+' 不接受自定义温度。'),{unsupported:true});
+  if(exact)throw Object.assign(new Error(model+' 不接受自定义温度。'),{unsupported:true});
   delete body.temperature;
   response=await post(body);
   if(response.ok)return response;
   detail=await response.text();
  }
- if(response.status===400&&/logprobs/i.test(detail))throw Object.assign(new Error(use.model+' 不返回候选概率。'),{unsupported:true});
+ if(response.status===400&&/logprobs/i.test(detail))throw Object.assign(new Error(model+' 不返回候选概率。'),{unsupported:'logprobs'});
  throw new Error(explain(response.status,detail));
 }
 async function request(messages,options={},use=config()){

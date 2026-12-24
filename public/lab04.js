@@ -16,7 +16,9 @@ const messages=()=>[{role:'system',content:RULE},{role:'user',content:MATERIALS[
 const percent=p=>p>=0.9995?(p>0.99999?'接近 100%':(p*100).toFixed(2)+'%'):p>=0.001?(p*100).toFixed(1)+'%':p>=0.000001?'约百万分之 '+Math.round(p*1e6):'不到百万分之一';
 
 // 模型不支持这个实验要用的参数时，告诉读者怎么办。
-const explain=error=>error.unsupported?error.message+'这个实验做不了。请在“模型设置”里换成 DeepSeek，或者直接看上面录好的结果。':error.message;
+const explain=error=>!error.unsupported?error.message:error.unsupported==='logprobs'
+ ?error.message+'“问 '+TIMES+' 次”仍然可以用。想看候选的概率，请在“模型设置”里换成 DeepSeek，或者看上面录好的结果。'
+ :error.message+'这个实验做不了。请在“模型设置”里换成 DeepSeek，或者直接看上面录好的结果。';
 
 async function look(){
  busy=true;problem='';candidates=null;render();
@@ -68,7 +70,7 @@ function render(){
   const go=el('button','btn','配置模型');go.type='button';go.onclick=window.llm.open;out.push(go);
   box.replaceChildren(...out);return;
  }
- out.push(el('p','','请求从你的浏览器直接发给 '+config.name+'，用的是你自己的密钥。看一次候选发 1 个请求，问 '+TIMES+' 次发 '+TIMES+' 个，每个都只有几十个 token。'));
+ out.push(el('p','','请求从你的浏览器直接发给 '+config.name+' 的 '+config.sampler+'，用的是你自己的密钥。看一次候选发 1 个请求，问 '+TIMES+' 次发 '+TIMES+' 个，每个都只有几十个 token。'));
  const pickRow=el('div','row');pickRow.append(el('b','','资料'));
  MATERIALS.forEach((item,i)=>{
   const button=el('button','choice'+(i===material?' on':''),item.name);button.type='button';button.disabled=busy;
