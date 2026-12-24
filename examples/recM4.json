@@ -1,0 +1,710 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "size/1000/1": {
+   "id": "21a0afa0-da68-474e-82e8-8fbf0c32f68e",
+   "object": "chat.completion",
+   "created": 1798109631,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 413,
+    "completion_tokens": 122,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/300/1": {
+   "id": "af2cb337-b79b-49b9-a831-a4cacc228b8b",
+   "object": "chat.completion",
+   "created": 1798109631,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 122,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/1000/0": {
+   "id": "ada0f354-9ffa-47c7-8a66-0dfd43c9eb1d",
+   "object": "chat.completion",
+   "created": 1798109631,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 413,
+    "completion_tokens": 122,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/300/0": {
+   "id": "ff8dc884-36da-4cc4-9877-b94a888c94b5",
+   "object": "chat.completion",
+   "created": 1798109631,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1,230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 123,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/1000/2": {
+   "id": "3d05909d-f6be-49ed-a018-bf16fbb770f0",
+   "object": "chat.completion",
+   "created": 1798109631,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 413,
+    "completion_tokens": 122,
+    "total_tokens": 535,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/160/0": {
+   "id": "bfc05ab1-9197-4e5d-b868-e5c1955cb316",
+   "object": "chat.completion",
+   "created": 1798109632,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 122,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/160/2": {
+   "id": "2e0a0dbd-e097-4699-9e19-cd7600e68f36",
+   "object": "chat.completion",
+   "created": 1798109632,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 122,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/120/0": {
+   "id": "018ce540-a4dd-4e3d-8119-d590dd3f6347",
+   "object": "chat.completion",
+   "created": 1798109632,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"FHD键盘\",\"quantity\":2,\"unit_price\":215.00,\"amount\":430.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 123,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/160/1": {
+   "id": "66de355d-cf57-42f0-81b7-a806ddd6836c",
+   "object": "chat.completion",
+   "created": 1798109632,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":\"315.00\",\"amount\":\"630.00\"},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":\"268.00\",\"amount\":\"268.00\"},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":\"189.00\",\"amount\":\"189.00\"},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":\"21.00\",\"amount\":\"63.00\"},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":\"20.00\",\"amount\":\"80.00\"}],\"total\":\"1,230.00\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 127,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/300/2": {
+   "id": "1494d3a7-d01f-4ae8-88cc-8b0acf5834a5",
+   "object": "chat.completion",
+   "created": 1798109632,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"机械键盘\",\"quantity\":2,\"unit_price\":315.00,\"amount\":630.00},{\"name\":\"显示器支架\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 122,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/100/1": {
+   "id": "13a534bb-552e-4419-8b58-858edb3abc14",
+   "object": "chat.completion",
+   "created": 1798109633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"会议室投影仪\",\"quantity\":2,\"unit_price\":2150.00,\"amount\":4300.00},{\"name\":\"会议室音箱\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":109.00,\"amount\":109.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"交换机\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1,230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 125,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/120/2": {
+   "id": "b8c7f999-25c7-495e-ac66-0dca827da868",
+   "object": "chat.completion",
+   "created": 1798109633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"F03窗帘\",\"quantity\":2,\"unit_price\":215.00,\"amount\":430.00},{\"name\":\"百叶窗来\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"扩展包\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"扳手\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 125,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/120/1": {
+   "id": "7aca2c0e-60f9-4059-846d-b2594b2425ce",
+   "object": "chat.completion",
+   "created": 1798109632,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"F0滤膜盒\",\"quantity\":2,\"unit_price\":215.00,\"amount\":430.00},{\"name\":\"聚四氟采样\",\"quantity\":1,\"unit_price\":268.00,\"amount\":268.00},{\"name\":\"矿物油\",\"quantity\":1,\"unit_price\":189.00,\"amount\":189.00},{\"name\":\"药匙\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"采样管\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1230.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 127,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/100/2": {
+   "id": "d9591f38-7192-44e2-a56a-5c96fb306d23",
+   "object": "chat.completion",
+   "created": 1798109633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"A4纸整箱\",\"quantity\":2,\"unit_price\":215.00,\"amount\":430.00},{\"name\":\"黑色中性笔\",\"quantity\":1,\"unit_price\":260.00,\"amount\":260.00},{\"name\":\"扩展坞\",\"quantity\":1,\"unit_price\":185.00,\"amount\":185.00},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"鼠标垫\",\"quantity\":4,\"unit_price\":20.00,\"amount\":80.00}],\"total\":1218.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 126,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/100/0": {
+   "id": "797b5cdb-4d14-491b-88a5-2a3eecebebcc",
+   "object": "chat.completion",
+   "created": 1798109633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"打印纸\",\"quantity\":2,\"unit_price\":215.00,\"amount\":430.00},{\"name\":\"经济型装订机\",\"quantity\":1,\"unit_price\":260.00,\"amount\":260.00},{\"name\":\"7号电池\",\"quantity\":1,\"unit_price\":105.00,\"amount\":105.00},{\"name\":\"画笔\",\"quantity\":3,\"unit_price\":21.00,\"amount\":63.00},{\"name\":\"资料袋\",\"quantity\":4,\"unit_price\":21.00,\"amount\":84.00}],\"total\":1,202.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 126,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/80/1": {
+   "id": "772a571c-d055-4d96-9136-1fa28785d053",
+   "object": "chat.completion",
+   "created": 1798109633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"扩音器\",\"quantity\":2,\"unit_price\":210.00,\"amount\":420.00},{\"name\":\"饮水机\",\"quantity\":1,\"unit_price\":260.00,\"amount\":260.00},{\"name\":\"订书机\",\"quantity\":1,\"unit_price\":100.00,\"amount\":100.00},{\"name\":\"键盘\",\"quantity\":2,\"unit_price\":27.50,\"amount\":55.00},{\"name\":\"鼠标\",\"quantity\":4,\"unit_price\":25.00,\"amount\":95.00}],\"total\":\"1,270.00\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 123,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/80/0": {
+   "id": "013e8965-92cc-49c5-bf82-f12e60c59cf2",
+   "object": "chat.completion",
+   "created": 1798109633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"\",\"quantity\":2,\"unit_price\":272.00,\"amount\":544.00},{\"name\":\"\",\"quantity\":1,\"unit_price\":280.00,\"amount\":280.00},{\"name\":\"\",\"quantity\":1,\"unit_price\":180.00,\"amount\":180.00},{\"name\":\"\",\"quantity\":3,\"unit_price\":27.00,\"amount\":81.00},{\"name\":\"\",\"quantity\":4,\"unit_price\":22.50,\"amount\":90.00}],\"total\":1175.00}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 112,
+    "total_tokens": 390,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "size/80/2": {
+   "id": "bc46a6b8-1355-49c6-b281-3f6737f98166",
+   "object": "chat.completion",
+   "created": 1798109634,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"name\":\"USB数据线\",\"quantity\":2,\"unit_price\":\"¥15.00\",\"amount\":\"¥30.00\"},{\"name\":\"无线鼠标\",\"quantity\":1,\"unit_price\":\"¥88.00\",\"amount\":\"¥88.00\"},{\"name\":\"U盘\",\"quantity\":1,\"unit_price\":\"¥35.00\",\"amount\":\"¥35.00\"},{\"name\":\"网线\",\"quantity\":3,\"unit_price\":\"¥7.00\",\"amount\":\"¥21.00\"},{\"name\":\"转接头\",\"quantity\":4,\"unit_price\":\"¥12.00\",\"amount\":\"¥48.00\"}],\"total\":\"¥1,231.00\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 139,
+    "total_tokens": 417,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 278
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "blind": {
+   "id": "00270cb7-180d-4928-820a-9e4a709a0120",
+   "object": "chat.completion",
+   "created": 1798109634,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"items\": [\n    {\n      \"name\": \"荔枝\",\n      \"quantity\": 20,\n      \"unit_price\": 25.00,\n      \"amount\": 500.00\n    },\n    {\n      \"name\": \"龙眼\",\n      \"quantity\": 15,\n      \"unit_price\": 30.00,\n      \"amount\": 450.00\n    }\n  ],\n  \"total\": 950.00\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 88,
+    "completion_tokens": 93,
+    "total_tokens": 181,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 88
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "blind/ask/0": {
+   "id": "4685018b-7b09-48e6-84d6-7fa506079812",
+   "object": "chat.completion",
+   "created": 1798109636,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "8700.4"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 19,
+    "completion_tokens": 4,
+    "total_tokens": 23,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 19
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "blind/ask/1": {
+   "id": "48fcc102-4fd6-4deb-bf77-6879dc664464",
+   "object": "chat.completion",
+   "created": 1798109638,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10864.80"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 19,
+    "completion_tokens": 4,
+    "total_tokens": 23,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 19
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "blind/ask/2": {
+   "id": "d2bde505-3e93-4878-a1cd-ee1c185739c4",
+   "object": "chat.completion",
+   "created": 1798109639,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "4804"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 19,
+    "completion_tokens": 2,
+    "total_tokens": 21,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 19
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  }
+ }
+}

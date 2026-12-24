@@ -15,6 +15,7 @@ import ch18 as d18
 import chM1 as m1
 import chM2 as m2
 import chM3 as m3
+import chM4 as m4
 import numpy as np
 import ch09 as a
 import ch14 as w
@@ -438,6 +439,32 @@ class Inference(unittest.TestCase):
         errors = [np.abs(m3.quantize(W, bits) - W).mean() for bits in (8, 4, 2)]
         self.assertLess(errors[0], errors[1])
         self.assertLess(errors[1], errors[2])
+
+
+class Vision(unittest.TestCase):
+    def test_patches(self):
+        tokens = m4.patches(np.arange(28 * 42 * 3).reshape(28, 42, 3), 14)
+        self.assertEqual(tokens.shape, (6, 588))
+        self.assertEqual(tokens[0][0], 0)
+        self.assertEqual(tokens[1][0], 14 * 3)
+
+    def test_check_passes_the_real_receipt(self):
+        self.assertEqual(m4.check(m4.RECEIPT), [])
+        self.assertTrue(m4.same(m4.RECEIPT, m4.RECEIPT))
+
+    def test_check_catches_inconsistent_numbers(self):
+        wrong = {"items": [dict(item) for item in m4.RECEIPT["items"]], "total": "1,280.00"}
+        self.assertEqual(len(m4.check(wrong)), 1)
+        wrong = {"items": [dict(item) for item in m4.RECEIPT["items"]], "total": 1230}
+        wrong["items"][0]["unit_price"] = 215
+        self.assertTrue(m4.check(wrong))
+        self.assertEqual(m4.check({"items": [], "total": None}), ["格式不对或没有明细"])
+        self.assertEqual(m4.check(None), ["格式不对或没有明细"])
+
+    def test_check_misses_consistent_fabrication(self):
+        fake = {"items": [{"name": "", "quantity": 2, "unit_price": 272, "amount": 544}], "total": 544}
+        self.assertEqual(m4.check(fake), [])
+        self.assertFalse(m4.same(fake, m4.RECEIPT))
 
 
 class Loop(unittest.TestCase):
