@@ -9,6 +9,7 @@ import ch11 as f11
 import ch12 as p12
 import ch13 as s13
 import ch15 as k15
+import ch16 as o16
 import ch09 as a
 import ch14 as w
 
@@ -251,6 +252,30 @@ class Recovery(unittest.TestCase):
         self.assertTrue(k15.save(disk, first, effect="提交申请"))
         self.assertFalse(k15.save(disk, second, effect="提交申请"))
         self.assertIn("提交了 1 次", k15.effects(disk))
+
+
+class Trace(unittest.TestCase):
+    def test_percentile(self):
+        values = [1000] * 95 + [40000] * 5
+        self.assertEqual(o16.percentile(values, 50), 1000)
+        self.assertEqual(o16.percentile(values, 95), 1000)
+        self.assertEqual(o16.percentile(values, 99), 40000)
+        self.assertEqual(o16.percentile([7], 95), 7)
+
+    def test_first_error(self):
+        self.assertIsNone(o16.first_error(o16.TRACE))
+        self.assertIn("get_device", o16.first_error(o16.BROKEN)["name"])
+
+    def test_cost(self):
+        self.assertAlmostEqual(o16.cost(1_000_000, 1_000_000), 1.5)
+
+    def test_redact(self):
+        text = o16.redact("电话 13812345678 邮箱 a.b@example.com 证件 11010519900101123X")
+        self.assertEqual(text, "电话 <手机号> 邮箱 <邮箱> 证件 <身份证号>")
+        self.assertEqual(o16.redact("工单 T-1001 资产 NB-20391"), "工单 T-1001 资产 NB-20391")
+
+    def test_tree_has_every_span(self):
+        self.assertEqual(len(o16.tree(o16.TRACE).splitlines()), len(o16.TRACE))
 
 
 class Loop(unittest.TestCase):

@@ -1,0 +1,3318 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "轨迹/串行": [
+   {
+    "reply": {
+     "id": "ab0bc94d-44dc-45e0-94fe-b95c64290095",
+     "object": "chat.completion",
+     "created": 1798107541,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll look up all three at once.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_OVHzEboWnm6tKsGboJfS1919",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_rtdI3PixQLVSlk3mWuMp7644",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_AoyxcdmffzA5xZCjRTdU6759",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 116,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 432
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 727
+   },
+   {
+    "reply": {
+     "id": "ec7ce4a4-73ca-43ba-b5f5-5584609336a5",
+     "object": "chat.completion",
+     "created": 1798107546,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **工单 T-1001**：状态「处理中」，处理人张工，12 月 22 日提交。\n- **NB-20391**（ThinkPad X1）：仍在保修期，保修至 2027 年 6 月 30 日。\n- **制度**：普通报修 3 个工作日内处理完毕；紧急报修 4 小时内响应。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 656,
+      "completion_tokens": 87,
+      "total_tokens": 743,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 144
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 560
+   }
+  ],
+  "轨迹/并行": [
+   {
+    "reply": {
+     "id": "1427d2fb-2b8f-4a06-9b87-725b78cd5abe",
+     "object": "chat.completion",
+     "created": 1798107546,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我来帮你查一下这几个问题。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_X0BKkq8z0cJ5kaVDKmLd6993",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_lXlh3HC9CoEUIiC4Ky3c3120",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_jkV6UbHPJqw36MXcEMAd8611",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限 维修 时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 118,
+      "total_tokens": 550,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 811
+   },
+   {
+    "reply": {
+     "id": "ae23e1df-e503-40dd-a978-71d6c5e7d944",
+     "object": "chat.completion",
+     "created": 1798107550,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "查到了，三个问题回答如下：\n\n1. **工单 T-1001**：状态为\"处理中\"，处理人是张工，12 月 22 日提交的。\n2. **笔记本 NB-20391**（ThinkPad X1）：还在保修期内，保修到 **2027 年 6 月 30 日**。\n3. **时限**：按《报修管理规定》，普通报修应在 **3 个工作日内**处理完毕；紧急报修的需在 **4 小时内**响应。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 658,
+      "completion_tokens": 113,
+      "total_tokens": 771,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 146
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 685
+   }
+  ],
+  "轨迹/故障": [
+   {
+    "reply": {
+     "id": "f43785bf-cb75-4488-baa3-f51193c2ea05",
+     "object": "chat.completion",
+     "created": 1798107550,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我会同时查询工单、设备保修和制度。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_jr80JMypn9ClUaOFBg4R4649",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_qtLqr8Cg4h7DCng1QkAP9039",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_fiQfkedyVQzA3LW0LCgh0381",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 118,
+      "total_tokens": 550,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 669
+   },
+   {
+    "reply": {
+     "id": "5e665ca2-fe3d-46fb-82a6-a05147ec2cc7",
+     "object": "chat.completion",
+     "created": 1798107554,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- 工单 T-1001：**处理中**，处理人张工，12 月 22 日提交。\n- 设备 NB-20391 的保修信息：资产系统返回 503，暂时查不到，请稍后再试。\n- 按《报修管理规定》：普通报修在 **3 个工作日**内处理完，紧急报修在 **4 小时**内响应。\n\n你的工单标注为“笔记本开机慢”，通常属于普通报修；建议尽快让 IT 确认保修状态及处理进度。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 645,
+      "completion_tokens": 117,
+      "total_tokens": 762,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 261
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 751
+   }
+  ],
+  "流式/0": [
+   {
+    "first": 154,
+    "ms": 1606,
+    "chars": 374
+   }
+  ],
+  "流式/1": [
+   {
+    "first": 384,
+    "ms": 1443,
+    "chars": 252
+   }
+  ],
+  "流式/2": [
+   {
+    "first": 184,
+    "ms": 1167,
+    "chars": 285
+   }
+  ],
+  "并发1/0": [
+   {
+    "reply": {
+     "id": "d7adffbb-0774-4e06-a69b-70b1063357e5",
+     "object": "chat.completion",
+     "created": 1798107558,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统产生的效果相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 374
+   }
+  ],
+  "并发1/1": [
+   {
+    "reply": {
+     "id": "424b357c-e3ff-4608-8c44-a6251a1f4413",
+     "object": "chat.completion",
+     "created": 1798107559,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 528
+   }
+  ],
+  "并发1/2": [
+   {
+    "reply": {
+     "id": "c3cfadd2-931f-4171-aa7e-3e3b91dcd5ab",
+     "object": "chat.completion",
+     "created": 1798107559,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的结果完全一样。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 15,
+      "total_tokens": 26,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 564
+   }
+  ],
+  "并发1/3": [
+   {
+    "reply": {
+     "id": "0044cd07-fe65-4fd3-a0ad-6e9bef0cdb30",
+     "object": "chat.completion",
+     "created": 1798107560,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指对同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 14,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 483
+   }
+  ],
+  "并发1/4": [
+   {
+    "reply": {
+     "id": "e60afc94-2197-4da6-a8ee-1f2a5f7e88d0",
+     "object": "chat.completion",
+     "created": 1798107560,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指对同一操作执行一次或多次，产生的结果都相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 462
+   }
+  ],
+  "并发1/5": [
+   {
+    "reply": {
+     "id": "24e42a96-4a14-49d9-a79f-6fa707b42c1b",
+     "object": "chat.completion",
+     "created": 1798107561,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 598
+   }
+  ],
+  "并发1/6": [
+   {
+    "reply": {
+     "id": "05618b8c-626f-4552-958d-3c19c572ce7f",
+     "object": "chat.completion",
+     "created": 1798107562,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指对同一操作执行一次或多次，其结果都相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 15,
+      "total_tokens": 26,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 481
+   }
+  ],
+  "并发1/7": [
+   {
+    "reply": {
+     "id": "c498b288-c3c8-4980-a887-b12aa062e5ee",
+     "object": "chat.completion",
+     "created": 1798107562,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 12,
+      "total_tokens": 23,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 486
+   }
+  ],
+  "并发1/8": [
+   {
+    "reply": {
+     "id": "bd4c5025-7c8c-4bef-be2b-84d4dccebca6",
+     "object": "chat.completion",
+     "created": 1798107562,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 392
+   }
+  ],
+  "并发1/9": [
+   {
+    "reply": {
+     "id": "99028561-9c06-430b-a191-7cb85d6d076c",
+     "object": "chat.completion",
+     "created": 1798107563,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 531
+   }
+  ],
+  "并发1/10": [
+   {
+    "reply": {
+     "id": "6e70e0e4-6e39-4fa3-a978-f423234a6c2e",
+     "object": "chat.completion",
+     "created": 1798107563,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 481
+   }
+  ],
+  "并发1/11": [
+   {
+    "reply": {
+     "id": "9536f14a-95ad-4df8-adfa-5cd7300babdd",
+     "object": "chat.completion",
+     "created": 1798107564,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 17,
+      "total_tokens": 28,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 557
+   }
+  ],
+  "并发1/12": [
+   {
+    "reply": {
+     "id": "05d8d851-6d60-4b47-9fd2-695ee44dcfb4",
+     "object": "chat.completion",
+     "created": 1798107564,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 482
+   }
+  ],
+  "并发1/13": [
+   {
+    "reply": {
+     "id": "60785dea-2eb2-47a4-80b4-442c1432bcca",
+     "object": "chat.completion",
+     "created": 1798107565,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 706
+   }
+  ],
+  "并发1/14": [
+   {
+    "reply": {
+     "id": "7d7f025a-fb35-47aa-80d1-4ea7bc4a35c0",
+     "object": "chat.completion",
+     "created": 1798107566,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 15,
+      "total_tokens": 26,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 665
+   }
+  ],
+  "并发1/15": [
+   {
+    "reply": {
+     "id": "467491cf-2e17-40a5-8afb-2cd958b65bd7",
+     "object": "chat.completion",
+     "created": 1798107566,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统产生的效果相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 532
+   }
+  ],
+  "并发4/3": [
+   {
+    "reply": {
+     "id": "95b0328f-a768-4377-9962-f23fd9bfc7e6",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一操作无论执行多少次，产生的结果都与执行一次相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 478
+   }
+  ],
+  "并发4/0": [
+   {
+    "reply": {
+     "id": "55fbf3d4-4b41-4703-a388-7a2772a2eaf6",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 506
+   }
+  ],
+  "并发4/1": [
+   {
+    "reply": {
+     "id": "9b9d04ff-2edf-43ad-9aa4-58bc0f62a001",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统产生的影响（结果）是相同的。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 20,
+      "total_tokens": 31,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 513
+   }
+  ],
+  "并发4/2": [
+   {
+    "reply": {
+     "id": "4bab40fb-f7ef-48d8-a13f-46622d919440",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 584
+   }
+  ],
+  "并发4/5": [
+   {
+    "reply": {
+     "id": "c8fcb69d-e346-4693-93f0-0ad77ff0b276",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 470
+   }
+  ],
+  "并发4/6": [
+   {
+    "reply": {
+     "id": "20767f63-2e56-44ee-b0f6-525b3c02e63e",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 474
+   }
+  ],
+  "并发4/7": [
+   {
+    "reply": {
+     "id": "b5989eab-1c3d-4e92-9a00-44954515b2be",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 403
+   }
+  ],
+  "并发4/4": [
+   {
+    "reply": {
+     "id": "586c2cb0-0c75-417c-907b-4e7bfccf6168",
+     "object": "chat.completion",
+     "created": 1798107567,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次的效果相同，不会因为重复执行而产生额外的影响。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 20,
+      "total_tokens": 31,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 541
+   }
+  ],
+  "并发4/11": [
+   {
+    "reply": {
+     "id": "edcde507-2e19-48be-bce6-122b92a7df64",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 411
+   }
+  ],
+  "并发4/9": [
+   {
+    "reply": {
+     "id": "8bac7c94-4c06-415c-b3e7-8abaa9309ed2",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 451
+   }
+  ],
+  "并发4/8": [
+   {
+    "reply": {
+     "id": "06bb7e52-2644-4552-aa30-e41056ea43b3",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 480
+   }
+  ],
+  "并发4/10": [
+   {
+    "reply": {
+     "id": "8571433e-0d3b-4908-bf32-d3d2f4f214f7",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 766
+   }
+  ],
+  "并发4/14": [
+   {
+    "reply": {
+     "id": "10ef3479-4be9-4f81-94cc-665404524804",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统产生的影响（结果）是相同的。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 19,
+      "total_tokens": 30,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 489
+   }
+  ],
+  "并发4/13": [
+   {
+    "reply": {
+     "id": "3efce8a6-3f89-44f0-9c4f-7bc211170c6a",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 600
+   }
+  ],
+  "并发4/12": [
+   {
+    "reply": {
+     "id": "02aefc3e-02fc-4938-aef0-7e36df138dce",
+     "object": "chat.completion",
+     "created": 1798107568,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统产生的影响（结果）是相同的。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 19,
+      "total_tokens": 30,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 665
+   }
+  ],
+  "并发4/15": [
+   {
+    "reply": {
+     "id": "2434f16a-4983-4b01-8d98-b6f85072cda7",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 539
+   }
+  ],
+  "并发16/8": [
+   {
+    "reply": {
+     "id": "67fcf9af-d92c-476e-8b1a-cb4aaae4a43f",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 359
+   }
+  ],
+  "并发16/7": [
+   {
+    "reply": {
+     "id": "d1022a6b-db1e-4304-9409-e3c55e4ba7e3",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次或多次，对系统产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 360
+   }
+  ],
+  "并发16/3": [
+   {
+    "reply": {
+     "id": "adf598d0-8307-4bf7-ac98-18f9251f0d8f",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 370
+   }
+  ],
+  "并发16/13": [
+   {
+    "reply": {
+     "id": "558c5332-2c38-4735-939b-4f2e7a30fc2c",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 14,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 458
+   }
+  ],
+  "并发16/12": [
+   {
+    "reply": {
+     "id": "f072cd4f-dc7f-468b-abf2-c07ff1a2096d",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 12,
+      "total_tokens": 23,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 462
+   }
+  ],
+  "并发16/14": [
+   {
+    "reply": {
+     "id": "b5b63425-c46d-4402-9cd0-fd6ed5e7b23e",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 14,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 471
+   }
+  ],
+  "并发16/4": [
+   {
+    "reply": {
+     "id": "a2c313ec-dd46-461c-ae85-5a0f584c23f7",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 480
+   }
+  ],
+  "并发16/0": [
+   {
+    "reply": {
+     "id": "a97a317d-647a-423d-b215-4da446343aba",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 14,
+      "total_tokens": 25,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 491
+   }
+  ],
+  "并发16/1": [
+   {
+    "reply": {
+     "id": "215932e2-235b-4acf-99a7-35bab0c1bff2",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 494
+   }
+  ],
+  "并发16/2": [
+   {
+    "reply": {
+     "id": "edaa237b-c87a-48d6-a3f4-e1e65e5b1fd3",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统产生的结果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 533
+   }
+  ],
+  "并发16/10": [
+   {
+    "reply": {
+     "id": "d07648a8-d35e-41da-b529-d8b8c92b8bac",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 531
+   }
+  ],
+  "并发16/6": [
+   {
+    "reply": {
+     "id": "0d6f9b9a-3321-4e3a-880d-5e37cc735933",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 540
+   }
+  ],
+  "并发16/11": [
+   {
+    "reply": {
+     "id": "0582434d-af98-4ad8-ad33-12fbd3304f83",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 16,
+      "total_tokens": 27,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 622
+   }
+  ],
+  "并发16/5": [
+   {
+    "reply": {
+     "id": "124d29e4-215f-423f-a69e-0013ea75bbef",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次所产生的效果完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 13,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 625
+   }
+  ],
+  "并发16/15": [
+   {
+    "reply": {
+     "id": "5d51bd85-48f0-4f9d-9203-c65847664061",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指同一个操作执行一次和执行多次，对系统状态产生的影响完全相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 17,
+      "total_tokens": 28,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 623
+   }
+  ],
+  "并发16/9": [
+   {
+    "reply": {
+     "id": "0f00b7f0-1441-4847-bbdf-ad7dd2b216e0",
+     "object": "chat.completion",
+     "created": 1798107569,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "幂等是指对同一操作执行一次或多次，对系统产生的影响和结果都相同。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 20,
+      "total_tokens": 31,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 11
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 694
+   }
+  ],
+  "费用/5": [
+   {
+    "reply": {
+     "id": "637f6910-b52b-4800-b790-1217336ed02e",
+     "object": "chat.completion",
+     "created": 1798107570,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_UepCnJhiCMaGeGwr0kCE2200",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_IBcVYtFpu1xn5xLEbBTX7119",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_LYdQLsktPzvoSSt1WbFm4348",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 108,
+      "total_tokens": 540,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 599
+   },
+   {
+    "reply": {
+     "id": "bb997875-08c1-4f7a-96df-626e0b4b17f1",
+     "object": "chat.completion",
+     "created": 1798107573,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "三条信息如下：\n\n1. **工单 T-1001**：笔记本开机慢。状态是**处理中**，处理人是**张工**，12 月 22 日提交。\n2. **设备 NB-20391**（ThinkPad X1）：**仍在保修期**，保修到 2027 年 6 月 30 日，保内维修可免费处理。\n3. **制度时限**：按《报修管理规定》，普通报修**3 个工作日内处理完毕**，紧急报修**4 小时内响应**。\n\n从 12 月 22 日提交至今，建议你直接联系张工了解进度。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 648,
+      "completion_tokens": 142,
+      "total_tokens": 790,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 136
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 727
+   }
+  ],
+  "费用/3": [
+   {
+    "reply": {
+     "id": "fec14161-1f7e-44aa-9bec-ef8b82b0fa80",
+     "object": "chat.completion",
+     "created": 1798107570,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll look up all three for you.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_MZhZTw5p4quAEXcPUYH63626",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_mBE2yj6Zkp1V1odYVfe78022",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_RUHd0BtxX0ZxYHBhEQVM7602",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 116,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 631
+   },
+   {
+    "reply": {
+     "id": "f2f3b8ed-674e-4273-b8c1-4254becefd4c",
+     "object": "chat.completion",
+     "created": 1798107573,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **工单 T-1001**：状态「处理中」，处理人是张工，12月22日提交。\n- **保修信息**：资产系统返回 503 暂时不可用，暂时查不到 NB-20391 的保修状态，请稍后再试。\n- **制度时限**：普通报修 3 个工作日内处理完毕，紧急报修 4 小时内响应。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 643,
+      "completion_tokens": 85,
+      "total_tokens": 728,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 259
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 780
+   }
+  ],
+  "费用/4": [
+   {
+    "reply": {
+     "id": "2b23c03f-3346-4908-b5aa-c03385f99994",
+     "object": "chat.completion",
+     "created": 1798107570,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll look into all three for you.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_yfGTGK7Ie5IaI2LfIKJu3710",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_5R7a5Ns72YgK6HyOzQWo5253",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_CRmsjppNSYtxXUHnmiIT5433",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 116,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 634
+   },
+   {
+    "reply": {
+     "id": "636bf8ba-357a-4239-a014-a5199238d56e",
+     "object": "chat.completion",
+     "created": 1798107573,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "三件事都查到了：\n\n- **工单 T-1001（笔记本开机慢）**：状态「处理中」，处理人张工，你于 12 月 22 日提交。\n- **笔记本 NB-20391（ThinkPad X1）**：保修至 2027 年 6 月 30 日，**仍在保修期内**。\n- **制度规定**：普通报修需在 3 个工作日内处理完毕；紧急报修需 4 小时内响应。\n\n按普通报修算，你这单最迟应在 12 月 25 日左右处理完。如已超时，可联系张工或我来催办。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 656,
+      "completion_tokens": 146,
+      "total_tokens": 802,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 144
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 1003
+   }
+  ],
+  "费用/0": [
+   {
+    "reply": {
+     "id": "5cd7b5df-0f3a-4f4e-a9d3-818ffd3232a6",
+     "object": "chat.completion",
+     "created": 1798107570,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_eirHGnREuIq7JAeCR7498777",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_6kMSVR72XuvYc6zED0tP0324",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_hSlZ1Eeu0nc58gb8zak03512",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 108,
+      "total_tokens": 540,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 716
+   },
+   {
+    "reply": {
+     "id": "a4addf72-f456-4d0b-9087-de8098c0d257",
+     "object": "chat.completion",
+     "created": 1798107573,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **T-1001**：状态「处理中」，处理人张工，于 12 月 22 日提交。\n- **NB-20391**（ThinkPad X1）：仍在保修期内，保修至 2027 年 6 月 30 日。\n- **时限**：按《报修管理规定》，普通报修需在 3 个工作日内处理完毕；紧急报修需在 4 小时内响应。\n\n如需加急，可告知我，我会帮你补充说明。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 648,
+      "completion_tokens": 110,
+      "total_tokens": 758,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 136
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 655
+   }
+  ],
+  "费用/2": [
+   {
+    "reply": {
+     "id": "d8f98f1a-4ea8-4a57-9c82-5f8dbdf0ba5d",
+     "object": "chat.completion",
+     "created": 1798107570,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我会同时查询这三项信息。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_8WLjMXhJ4uUdVWAZRCOS7410",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_wmY65ZDDa98CV0joffMK3569",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_fcDtz38AU2SOwBZ7ApZt8772",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 114,
+      "total_tokens": 546,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 739
+   },
+   {
+    "reply": {
+     "id": "4adc37a1-cede-4297-aedd-1bcc765ab004",
+     "object": "chat.completion",
+     "created": 1798107573,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **工单 T-1001**：正在处理中，处理人为张工，提交于 12 月 22 日\n- **笔记本 NB-20391**：仍在保修期内，保修至 2027 年 6 月 30 日\n- **处理时限**：按《报修管理规定》，普通报修应在 3 个工作日内处理完毕；紧急报修应在 4 小时内响应"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 654,
+      "completion_tokens": 92,
+      "total_tokens": 746,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 142
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 559
+   }
+  ],
+  "费用/1": [
+   {
+    "reply": {
+     "id": "0149deab-3802-46ce-99df-f6fd76044f5b",
+     "object": "chat.completion",
+     "created": 1798107570,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我会同时查询这三项信息。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_wZzIYLjz4aADzNIhyglt7047",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_poC1slemaM7AgW6ulrFh8667",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_fwgEuqdtJ3zKMXfHIVz67519",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 113,
+      "total_tokens": 545,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 743
+   },
+   {
+    "reply": {
+     "id": "22243556-1c6c-42b5-b53f-8bb4cfae5c4e",
+     "object": "chat.completion",
+     "created": 1798107573,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **工单 T-1001**：处理中，处理人是张工，12 月 22 日提交。\n- **笔记本 NB-20391**（ThinkPad X1）：仍在保修期内，保修到 2027 年 6 月 30 日。\n- **制度时限**：普通报修要在 3 个工作日内处理完毕；紧急报修要在 4 小时内响应。你这张是“笔记本开机慢”，属于普通报修，因此应在 3 个工作日内处理完毕。\n\n如果需要我帮你催单或确认维修进度，可以告诉我。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 653,
+      "completion_tokens": 125,
+      "total_tokens": 778,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 141
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 752
+   }
+  ],
+  "费用/8": [
+   {
+    "reply": {
+     "id": "285b3251-20bc-461d-91df-6a15751793b2",
+     "object": "chat.completion",
+     "created": 1798107574,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll look into all three for you.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_4wP4p74f2pJ6RRZQzDYR3988",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_cuLyCqH7EPVkGgWVuak59811",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_ZN9L20b8s248SdJj0tHV0541",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 116,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 653
+   },
+   {
+    "reply": {
+     "id": "b1b24731-c298-46e4-847c-a120e3378da0",
+     "object": "chat.completion",
+     "created": 1798107577,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **工单 T-1001**：状态为处理中，处理人是张工，于 12 月 22 日提交。\n- **笔记本 NB-20391**：是 ThinkPad X1，仍在保修期内，保修到 2027 年 6 月 30 日。\n- **制度规定**：按《报修管理规定》，普通报修应在 3 个工作日内处理完毕；紧急报修应在 4 小时内响应。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 656,
+      "completion_tokens": 100,
+      "total_tokens": 756,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 144
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 834
+   }
+  ],
+  "费用/6": [
+   {
+    "reply": {
+     "id": "7a7f07ec-488a-4d69-a42d-1c0475ceac07",
+     "object": "chat.completion",
+     "created": 1798107574,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll check all three in parallel.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_O3x1pFcuUu1CwNugHjKO1572",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_8ZjkVXplLXNrnjwP1aDG6700",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_cJwK0phyMezgCer4jn8C2431",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 115,
+      "total_tokens": 547,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 739
+   },
+   {
+    "reply": {
+     "id": "a7c687bc-1223-45f0-908e-af649e1c3e19",
+     "object": "chat.completion",
+     "created": 1798107577,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "林晓，E1001，查询结果：\n\n- **T-1001**：当前状态为“处理中”，处理人是张工；工单于 12 月 22 日提交，事由为笔记本开机慢。\n- **NB-20391**（ThinkPad X1）：仍在保修期，保修到 2027 年 6 月 30 日。\n- **制度规定**：普通报修应在 3 个工作日内处理完毕；紧急报修应在 4 小时内响应。你这张工单属于普通报修。\n\n需要我帮你催办或补充信息吗？"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 655,
+      "completion_tokens": 130,
+      "total_tokens": 785,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 143
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 840
+   }
+  ],
+  "费用/9": [
+   {
+    "reply": {
+     "id": "28eb7a70-1dbe-4e22-8363-99bdcb0ca330",
+     "object": "chat.completion",
+     "created": 1798107574,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我先查一下您的工单、这台设备的保修信息和相关制度。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_xlWWx0evR2F0pamTRw0s3577",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_YTqKypnhADm9r5Znixv24067",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_0zaYDDGD7xsAZIdN7ukc2876",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 121,
+      "total_tokens": 553,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 746
+   },
+   {
+    "reply": {
+     "id": "2aab2bc1-093a-46a4-a553-8e44db28b1ab",
+     "object": "chat.completion",
+     "created": 1798107577,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **工单 T-1001**：处理中，处理人是张工，12月22日提交，目前是笔记本开机慢。\n- **设备 NB-20391**：ThinkPad X1，保修到2027年6月30日，**仍在保修期内**。\n- **制度时限**：普通报修需3个工作日内处理完毕；紧急报修需4小时内响应。\n\n工单当前为普通报修，张工正在处理。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 97,
+      "total_tokens": 758,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 149
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 939
+   }
+  ],
+  "费用/7": [
+   {
+    "reply": {
+     "id": "f0894659-0cc8-4e37-b203-74d783ba1dc6",
+     "object": "chat.completion",
+     "created": 1798107574,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll look into all three questions.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_pg4kpE7QTGwqC5uscjwD5907",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_LYP8qSx2gfegADuS1F0W5206",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_Rgk8qC6s094NGXA8nJ8w1944",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 114,
+      "total_tokens": 546,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 932
+   },
+   {
+    "reply": {
+     "id": "73697e1b-edc4-401a-bab3-b843d9d468b4",
+     "object": "chat.completion",
+     "created": 1798107577,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "- **T-1001 状态**：处理中，处理人张工（12月22日提交）。\n- **保修信息**：资产系统暂时不可用（503），我这边查不到 NB-20391 的保修状态，请稍后再试或联系资产管理员。\n- **制度时限**：普通报修需在 3 个工作日内处理完毕；若属紧急报修，需 4 小时内响应。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 92,
+      "total_tokens": 733,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 257
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 630
+   }
+  ],
+  "费用/11": [
+   {
+    "reply": {
+     "id": "50d44083-9a16-430a-ab5a-199bfd1f2ccd",
+     "object": "chat.completion",
+     "created": 1798107574,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我会同时查询这些信息。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_ISiBD2g1KMsWWWyAsVNZ8000",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_mop2FJZLg5YwhoV8ErOQ2983",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_HSZbZ9mNeLhwofaLOU432879",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修 处理时限\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 113,
+      "total_tokens": 545,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 690
+   },
+   {
+    "reply": {
+     "id": "14bae1f2-b458-44dc-82d1-2f16001534f9",
+     "object": "chat.completion",
+     "created": 1798107577,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "**工单 T-1001**：状态为“处理中”，由张工负责，提交于 12 月 22 日，即“笔记本开机慢”工单。\n\n**保修期**：资产系统返回 503，暂时无法查询 NB-20391 的保修信息，请稍后再试。\n\n**制度时限**：普通报修需在 3 个工作日内处理完毕；紧急报修需在 4 小时内响应。从提交日期算起，T-1001 的处理时限正在临近，建议关注。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 640,
+      "completion_tokens": 116,
+      "total_tokens": 756,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 256
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 878
+   }
+  ],
+  "费用/10": [
+   {
+    "reply": {
+     "id": "88e986f9-2167-406f-b3d5-1355854a130b",
+     "object": "chat.completion",
+     "created": 1798107574,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll look into all three for you.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_dgBpW0CdZpbVjgGstKmz6716",
+          "type": "function",
+          "function": {
+           "name": "get_ticket",
+           "arguments": "{\"ticket_id\": \"T-1001\"}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_8ccYuaSuVodUUfI4A3W34928",
+          "type": "function",
+          "function": {
+           "name": "get_device",
+           "arguments": "{\"asset_id\": \"NB-20391\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_yMIM1jJg5ZZkp78MSt7d9138",
+          "type": "function",
+          "function": {
+           "name": "search_policy",
+           "arguments": "{\"query\": \"报修处理时限 多久处理完\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 432,
+      "completion_tokens": 119,
+      "total_tokens": 551,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 176
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 938
+   },
+   {
+    "reply": {
+     "id": "c70d268e-9f84-4be0-b03a-db98983fcda7",
+     "object": "chat.completion",
+     "created": 1798107577,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "三个问题都查到了：\n\n1. **T-1001 状态**：处理中，处理人是张工，12 月 22 日提交的（笔记本开机慢）。\n2. **NB-20391 保修**：ThinkPad X1，保修到 2027 年 6 月 30 日，还在保修期内。\n3. **制度时限**：普通报修 3 个工作日内处理完毕；紧急报修 4 小时内响应。\n\n如需催办，我可以帮你转达给张工。"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 659,
+      "completion_tokens": 114,
+      "total_tokens": 773,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 147
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    "ms": 690
+   }
+  ]
+ }
+}
