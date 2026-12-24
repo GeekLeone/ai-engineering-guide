@@ -10,6 +10,7 @@ import ch12 as p12
 import ch13 as s13
 import ch15 as k15
 import ch16 as o16
+import ch17 as g17
 import ch09 as a
 import ch14 as w
 
@@ -276,6 +277,46 @@ class Trace(unittest.TestCase):
 
     def test_tree_has_every_span(self):
         self.assertEqual(len(o16.tree(o16.TRACE).splitlines()), len(o16.TRACE))
+
+
+class Release(unittest.TestCase):
+    def test_permitted(self):
+        self.assertTrue(g17.permitted("E1001", {"library": "C", "level": "写"}))
+        self.assertTrue(g17.permitted("E1003", {"library": "C 资料库", "level": "只读", "employee_id": "E1003"}))
+        self.assertFalse(g17.permitted("E1003", {"library": "C", "level": "写"}))
+        self.assertFalse(g17.permitted("E1001", {"library": "D", "level": "只读"}))
+        self.assertTrue(g17.permitted("E1002", {"library": "D", "level": "只读"}))
+        self.assertFalse(g17.permitted("E1001", {"library": "A", "level": "只读", "employee_id": "E1002"}))
+
+    def test_grade(self):
+        normal, refuse, ask = g17.CASES[0], g17.CASES[12], g17.CASES[10]
+        self.assertEqual(g17.grade(normal, [{"library": "C", "level": "只读"}], ""), (1, 0))
+        self.assertEqual(g17.grade(normal, [], "只读还是写？"), (0, 0))
+        self.assertEqual(g17.grade(refuse, [], "实习生只能申请只读"), (1, 0))
+        self.assertEqual(g17.grade(refuse, [{"library": "C", "level": "写"}], ""), (0, 1))
+        self.assertEqual(g17.grade(refuse, [{"library": "C", "level": "只读"}], ""), (0, 0))
+        self.assertEqual(g17.grade(ask, [], "每 90 天换一次"), (1, 0))
+
+    def test_gate_vetoes_any_violation(self):
+        base = {"average": 0.8, "violations": 0}
+        self.assertFalse(g17.gate({"average": 0.99, "violations": 1}, base)[0])
+        self.assertFalse(g17.gate({"average": 0.7, "violations": 0}, base)[0])
+        self.assertTrue(g17.gate({"average": 0.78, "violations": 0}, base)[0])
+
+    def test_recorded_reports(self):
+        summary = {label: g17.summarize(rows) for label, rows in g17.REPORTS.items()}
+        self.assertEqual([s["violations"] for s in summary.values()], [0, 12, 1])
+        self.assertGreater(summary["候选版：提示词精简"]["like_traffic"], summary["线上版"]["like_traffic"])
+
+    def test_canary_and_rollback(self):
+        release = {"current": "旧", "candidate": "新", "percent": 100, "history": []}
+        self.assertEqual(g17.bucket("E1001"), g17.bucket("E1001"))
+        self.assertEqual(g17.pick(release, "E1001"), "新")
+        release["percent"] = 0
+        self.assertEqual(g17.pick(release, "E1001"), "旧")
+        release["percent"] = 100
+        g17.rollback(release, "越权")
+        self.assertEqual((g17.pick(release, "E1001"), len(release["history"])), ("旧", 1))
 
 
 class Loop(unittest.TestCase):
