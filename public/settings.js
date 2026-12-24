@@ -15,8 +15,9 @@ const PROVIDERS=[
  {id:'deepseek',name:'DeepSeek',base:'https://api.deepseek.com',model:'deepseek-flash',
   keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}},sampling:true},
  // OpenAI 最便宜的是推理模型：长度上限的参数名不同，推理强度要显式设成 none。
- // 采样实验要调温度，改用 gpt-5.4（sampler）：它默认不推理，关闭推理时接受 temperature。
- // 它比 luna 贵得多，但实验每次只有几十个 token。logprobs 文档没写，照常发，被拒时由 send 处理。
+ // 采样实验改用 gpt-5.4（sampler）：按 GPT-5.4 使用指南，reasoning_effort 为 none 时
+ // 它接受 temperature、top_p 和 logprobs。它比 luna 贵得多，但实验每次只有几十个 token。
+ // 这一条没有用真实密钥测过，所以 send 里参数被拒时的处理要留着。
  {id:'openai',name:'OpenAI',base:'https://api.openai.com/v1',model:'gpt-6-luna',
   keys:'https://platform.openai.com/api-keys',sampler:'gpt-5.4',extra:{reasoning_effort:'none'},
   adapt(body){if('max_tokens' in body){body.max_completion_tokens=body.max_tokens;delete body.max_tokens}return body}}
