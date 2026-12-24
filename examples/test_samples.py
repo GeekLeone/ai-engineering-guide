@@ -13,6 +13,7 @@ import ch16 as o16
 import ch17 as g17
 import ch18 as d18
 import chM1 as m1
+import chM2 as m2
 import numpy as np
 import ch09 as a
 import ch14 as w
@@ -385,6 +386,34 @@ class Attention(unittest.TestCase):
     def test_gpt2_small_size(self):
         per_layer = sum(m1.layer_parameters(768))
         self.assertEqual(12 * per_layer + 50257 * 768 + 1024 * 768 + 2 * 768, 124439808)
+
+
+class Finetune(unittest.TestCase):
+    def test_training_lowers_the_loss(self):
+        chars, index, table, losses = m2.train_next_char(m2.CORPUS)
+        self.assertAlmostEqual(losses[0], float(np.log(len(chars))))
+        self.assertLess(losses[-1], 0.5)
+        self.assertEqual(chars[int(np.argmax(table[index["密"]]))], "码")
+
+    def test_lora_matches_full_finetune_when_rank_is_enough(self):
+        W0, X, Y = m2.make_task(rank=2)
+        full, full_count = m2.full_finetune(W0, X, Y)
+        low, low_count = m2.lora(W0, X, Y, 2)
+        self.assertLess(m2.loss(full, X, Y), 1e-6)
+        self.assertLess(m2.loss(low, X, Y), 1e-4)
+        self.assertEqual((full_count, low_count), (4096, 256))
+
+    def test_rank_too_small_is_not_enough(self):
+        W0, X, Y = m2.make_task(rank=2)
+        self.assertGreater(m2.loss(m2.lora(W0, X, Y, 1)[0], X, Y), 0.005)
+
+    def test_starts_from_the_pretrained_model(self):
+        W0, X, Y = m2.make_task(rank=2)
+        self.assertTrue(np.allclose(m2.lora(W0, X, Y, 4, steps=0)[0], W0))
+
+    def test_alpha_too_large_diverges(self):
+        W0, X, Y = m2.make_task(rank=2)
+        self.assertIsNone(m2.lora(W0, X, Y, 8, alpha=64, steps=20)[0])
 
 
 class Loop(unittest.TestCase):
