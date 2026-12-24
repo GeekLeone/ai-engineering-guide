@@ -7,3 +7,5 @@ __pycache__/
 .DS_Store
 public/labs.zip
 env.txt
+
+.models/
