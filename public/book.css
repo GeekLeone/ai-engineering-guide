@@ -33,3 +33,6 @@ dialog{background:var(--paper);width:min(590px,92vw);border:none;padding:24px;bo
 @media(max-width:560px){#tutor{left:0;right:0;top:0;bottom:0;width:auto;max-width:none;height:100vh;height:100dvh;border-radius:0}#tutor-open{padding:11px;border-radius:50%}#tutor-open span{display:none}}
 /* 正文里的文字块（提示词、模型输出）太长时折行，代码块仍然横向滚动 */
 article pre{white-space:pre-wrap;overflow-wrap:anywhere}article .snippet pre{white-space:pre;overflow-wrap:normal}
+/* 面试与排障：题目可以折行，右边是主题和热度 */
+.bank{margin-top:34px}.bank>.fine{margin:0 0 10px;color:#73676e;font-size:15px}.bank .entry summary{gap:12px}.bank .entry summary:after{margin-left:0}.bank .entry summary b{font-weight:500;flex:1}.bank .entry summary span{margin-left:0;flex:none}.bank .entry>div p{line-height:1.85}main>p.fine{margin:34px 0 0;color:#73676e;font-size:14.5px;line-height:1.8}
+@media(max-width:560px){.bank .entry summary{flex-wrap:wrap;gap:4px 10px}.bank .entry summary b{flex:1 1 78%}.bank .entry summary span{order:3;margin-left:38px;font-size:13px}.bank .entry summary:after{order:2}}

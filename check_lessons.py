@@ -49,8 +49,9 @@ for item in catalog:
     if not number.startswith('P'):
         assert f"{number} · {item['主题']}" in readme, number
     if number in ready:
-        # 下一篇指向同一组里下一篇有稿子的：补课稿一组，主线一组。
-        group = [n for n in ready if n.startswith('P') == number.startswith('P')]
+        # 下一篇指向同一组里下一篇有稿子的：主线、选修、模型知识、补课稿各是一组。
+        kind = lambda n: n[0] if n[0].isalpha() else '主线'
+        group = [n for n in ready if kind(n) == kind(number)]
         nav = lesson.read_text(encoding='utf8').replace('\r\n', '\n').split('\n---\n')[-1]
         following = group[group.index(number)+1:][:1]
         assert re.findall(r'下一篇 · ([A-Z0-9]+)', nav) == following, number

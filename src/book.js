@@ -51,25 +51,12 @@ export const lessons=[
  return {id,slug,topic,short,desc,role,title,html:page,lab:!!lab,headings,tutor:tutorFor(file,headings),full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
 });
 function block(s,label){return '<div class="snippet"><div>'+label+'<button class="copy" type="button">复制代码</button></div><pre><code>'+hl.highlight(s,{language:'python'}).value+'</code></pre></div>'}
-export const units=["第一单元　先把模型用明白", "第二单元　让回答有依据", "第三单元　从调用工具到 Agent", "第四单元　允许写入之后", "第五单元　把项目讲出来", "选修", "补课稿"];
+export const units=["第一单元　先把模型用明白", "第二单元　让回答有依据", "第三单元　从调用工具到 Agent", "第四单元　允许写入之后", "第五单元　把项目讲出来", "选修", "模型知识", "补课稿"];
 // 章节在页面上怎么称呼：主线叫“第 02 章”，补课稿叫“补课 P1”。
-export const label=id=>id[0]==='P'?'补课 '+id:'第 '+id+' 章';
-export function unit(id){return id[0]==='P'?6:id[0]==='E'?5:[4,7,12,17,18].findIndex(v=>Number(id)<=v)}
-export const questions=[
- ["07",3,'故障','旧版文件排在了现行制度前面，先查什么？','核对生效日期和版本过滤，再保存真正送进模型的条款。'],
- ["07",4,'故障','换成正确资料，答案还是错的','对比旧输入和新输入。检索与生成可能同时出错。'],
- ["07",6,'故障','模型原始回复正确，页面却展示了旧答案','沿回复处理和缓存链路向后查，核对请求标识。'],
- ["07",7,'面试','搜到正确文档，为什么 AI 还会答错？','分别举出检索、最终输入和输出展示的证据。','How do you isolate retrieval errors from generation errors?'],
- ["07",5,'面试','怎么设计一次只改变一个变量的 RAG 实验？','固定模型和指令，替换材料，保留对照和失败样本。','What would you hold constant in this experiment?'],
- ["09",4,'故障','工具每次都成功，任务却没有进展','记录已尝试的编号和新增的有效证据，区分两种状态。'],
- ["09",3,'故障','查了两次就收齐资料，为什么预算耗尽？','将决策次数和工具访问次数分开，单独核算结束动作。'],
- ["09",6,'面试','给循环设置截止时间，能打断阻塞的工具吗？','比较循环检查、客户端超时与取消的实际作用。','What happens if a tool never returns?'],
- ["09",7,'面试','每轮调用参数都不同，怎样让 Agent 停止？','结合目标、进展检测与独立的硬预算。','How do you detect a stalled agent?'],
- ["14",1,'故障','只点了一次确认，数据库里却有两张工单','按时间对齐前端、工具重试与数据库提交三份记录。'],
- ["14",3,'故障','每次请求都有唯一 ID，仍然重复创建','检查重试是否重新生成了业务操作标识。'],
- ["14",5,'面试','下游不支持幂等，也查不了结果，怎么办？','说明未知状态和人工对账的边界。','When is it unsafe to retry a request?'],
- ["14",6,'面试','为什么不用请求体的哈希值代替幂等键？','考虑两次内容完全一致、意图独立的申请。','Can identical payloads represent different operations?']
-];
+export const label=id=>id[0]==='P'?'补课 '+id:id[0]==='M'?'模型知识 '+id:id[0]==='E'?'选修 '+id:'第 '+id+' 章';
+export function unit(id){return id[0]==='P'?7:id[0]==='M'?6:id[0]==='E'?5:[4,7,12,17,18].findIndex(v=>Number(id)<=v)}
+// 面试题和线上故障，按热度排好了序。来源和排序依据见 docs/research。
+export const questions=JSON.parse(read('src/content/questions.json'));
 export const pages={index:'首页',courses:'课程目录',paths:'岗位路线',questions:'面试与排障',labs:'实验室'};
 export const routes=[
  ['AI 应用','RAG 与知识库','拿到一条错误回答，说清它错在检索、生成还是展示，并拿出证据。','01–07、16、17','一份文档版本对照实验，附原始输入、标准答案和失败复盘。'],
