@@ -9,12 +9,13 @@ import subprocess
 import sys
 from pathlib import Path
 
-for p in [Path("README.md"), *Path("src/content").glob("ch*.md")]:
+for p in [Path("README.md"), Path("diagnosis.md"), *Path("src/content").glob("ch*.md")]:
     text = p.read_text(encoding="utf8")
     for url in re.findall(r'\]\(([^)]+)\)', text):
         if not url.startswith('https://'):
             assert (p.parent/url).is_file(), (p,url)
-    if p.name == 'README.md':
+    assert '@@' not in text, p
+    if p.name in ('README.md', 'diagnosis.md'):
         continue
     note = json.loads(Path("notebooks", p.stem+".ipynb").read_text(encoding="utf8"))
     cell = note["cells"][1]
@@ -30,3 +31,23 @@ for p in [Path("README.md"), *Path("src/content").glob("ch*.md")]:
             asyncio.run(result)
     assert log.getvalue()==expected, p
     print(p.stem, 'OK')
+
+# The readable route is a continuous prefix of the syllabus. Previews stay separate.
+catalog = json.loads(Path('src/content/catalog.json').read_text(encoding='utf8'))
+chapters = [item for item in catalog if not item['编号'].startswith('E')]
+route = [item['编号'] for item in chapters if item['进度'] == '已开放']
+assert route == [item['编号'] for item in chapters[:len(route)]]
+readme = Path('README.md').read_text(encoding='utf8')
+assert '(diagnosis.md)' in readme
+for item in catalog:
+    number = item['编号']
+    lesson = Path('src/content/ch' + number + '.md')
+    available = item['进度'] in ('已开放', '试读')
+    assert lesson.exists() == available == (f'({lesson})' in readme), number
+    assert f"{number} · {item['主题']}" in readme
+    if number in route:
+        nav = lesson.read_text(encoding='utf8').split('\n---\n')[-1]
+        following = route[route.index(number)+1:][:1]
+        assert re.findall(r'下一篇 · ([A-Z0-9]+)', nav) == following, number
+        for target in following:
+            assert f'(ch{target}.md)' in nav

@@ -4,11 +4,11 @@ export function getStaticPaths(){
  return [...Object.keys(pages),...lessons.map(x=>x.slug)].map(key=>({params:{slug:key==='index'?undefined:key}}))
 }
 const key=Astro.params.slug||'index',lesson=lessons.find(x=>x.slug===key);
-const url=(s)=>'./'+s+'.html', get=(id)=>lessons.find(x=>Number(x.id)===Number(id));
+const url=(s)=>'./'+s+'.html', get=(id)=>lessons.find(x=>String(x.id)===String(id));
 const featured=lessons.slice(-3);
 const online=(id)=>'https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/ch'+id+'.ipynb';
-const next=lessons[lessons.indexOf(lesson)+1];
-const labels={courses:'先看每章要解决的问题。九篇正文已开放，其余章节可展开查看学习目标。',questions:'先想一遍你的答案，再展开提示，回到对应章节验证。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'九个实验都附有运行结果。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
+const next=lesson?.id==="06"||featured.includes(lesson)?null:lessons[lessons.indexOf(lesson)+1];
+const labels={courses:'先看每章要解决的问题。先修 P1–P3 和 01–06 已开放，10、13、18 为试读，其余章节可展开查看学习目标。',questions:'先想一遍你的答案，再展开提示，回到对应章节验证。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
 ---
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -25,28 +25,28 @@ const labels={courses:'先看每章要解决的问题。九篇正文已开放，
 <section class="hero"><div><div class="eyebrow">Python 实践读本</div>
 <h1>带着问题，<br/>学会 <em>AI 工程</em>。</h1>
 <p>从一次错误回答、一段停不下来的循环、一张重复的工单开始，学会用 Python 找出原因，验证修复。</p>
-<div class="actions"><a class="btn" href={url(lessons[0].slug)}>从第一篇读起　→</a><a class="link" href="./courses.html">查看九篇课程</a></div></div>
+<div class="actions"><a class="btn" href={url(lessons[0].slug)}>从第一篇读起　→</a><a class="link" href="./courses.html">完整课程目录</a></div></div>
 <img class="heroart" src="./cover.webp" alt="小机器人坐在书堆上读书"/></section>
-<section class="read"><div class="row"><h2>三个工程专题</h2><a href="./questions.html">按故障查找 →</a></div>
+<section class="read"><div class="row"><h2>专题试读</h2><a href="./questions.html">按故障查找 →</a></div>
 {featured.map(l=><a href={url(l.slug)} class="story"><img src={'./'+l.id+'.svg'} alt=""/><div><small>第 {l.id} 章　 ·　{l.topic}</small><h3>{l.title}</h3><p>{l.desc}</p></div><span>↗</span></a>)}</section>
 <div class="row more"><a href="./paths.html">按目标岗位安排学习顺序 →</a><a href="./labs.html">查看实验结果 →</a></div>
 </>}
 {labels[key]&&<div class="intro"><h1>{pages[key]}</h1><p>{labels[key]}</p></div>}
-{key==='courses'&&<><div class="filters"><input type="search" id="filter" aria-label="筛选课程" placeholder="搜索知识点，例如 幂等"/><label><input type="checkbox" id="available"/> 只看已开放</label></div>
-{units.map((u,i)=><section class="unit"><h2>{u}</h2>{catalog.filter(x=>unit(x.编号)===i).map(x=><details class="entry" data-ready={get(x.编号)?'yes':'no'}><summary><i>{x.编号}</i>{x.主题}<span>{get(x.编号)?'已开放':'筹备中'}</span></summary>
+{key==='courses'&&<><a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/diagnosis.md">做入门诊断 →</a><div class="filters"><input type="search" id="filter" aria-label="筛选课程" placeholder="搜索知识点，例如 幂等"/><label><input type="checkbox" id="available"/> 只看已开放</label></div>
+{units.map((u,i)=><section class="unit"><h2>{u}</h2>{catalog.filter(x=>unit(x.编号)===i).map(x=><details class="entry" data-ready={get(x.编号)?'yes':'no'}><summary><i>{x.编号}</i>{x.主题}<span>{get(x.编号)?x.进度:'筹备中'}</span></summary>
 <div><p>前置学习　{x.前置||'无'}</p><p>{x.知识范围}</p><p><b>验收任务　</b>{x.验收目标}</p>{x.追问&&<p><b>追问　</b>{x.追问}</p>}{get(x.编号)&&<a class="link" href={url(get(x.编号).slug)}>阅读《{get(x.编号).title}》 →</a>}</div></details>)}</section>)}</>}
-{key==='paths'&&<><details class="diagnostic"><summary>不确定从哪里开始？试试入门诊断</summary>给你一批重复、乱序且部分缺字段的工单事件。用 Python 还原每张工单的最新状态，记录坏数据并写三条测试。若还无法独立完成，先看目录中的 P1–P3。已有开发经验可以直接试读。<p><a class="link" href="./courses.html">查看先修目标 →</a></p></details>
+{key==='paths'&&<><details class="diagnostic"><summary>不确定从哪里开始？试试入门诊断</summary>给你一批重复、乱序且部分缺字段的工单事件。用 Python 还原每张工单的最新状态，记录坏数据并写三条测试。若还无法独立完成，先看目录中的 P1–P3。已有开发经验可以直接试读。<p><a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/diagnosis.md">做入门诊断 →</a></p></details>
 {routes.map(([role,theme,goal,order,output],i)=><section class="path"><small>{role}</small><h2>{theme}</h2><p>{goal}</p><p><b>重点章节　</b>{order}</p><p><b>练习交付　</b>{output}</p><a href={url(featured[i].slug)} class="link">阅读第 {featured[i].id} 章 →</a></section>)}</>}
 {key==='questions'&&<><div class="filters"><input type="search" id="filter" aria-label="筛选题目" placeholder="搜索题目或关键词"/><select id="kind" aria-label="选择类型"><option value="">全部类型</option><option>面试</option><option>故障</option></select></div>
 {questions.map(([id,s,type,q,tip,en])=><details class="entry" data-kind={type}><summary><small>{type}</small>{q}</summary><div>{en&&<p lang="en">{en}</p>}<p>{tip}</p><a class="link" href={url(get(id).slug)+'#s'+s}>第 {id} 章 · {get(id).headings[s-1]} →</a></div></details>)}</>}
 <p id="empty" hidden>没有匹配的内容，试试更短的关键词。</p>
-{key==='labs'&&<><details class="setup"><summary>可选 · 在本地复现实验</summary><a download class="btn" href="./labs.zip">下载全部实验与测试 ↓</a><p>解压后在文件夹内打开终端，使用 Python 3.10 或以上版本。运行 <code>python -m unittest -v</code> 检查 17 项测试。Windows 也可以使用 <code>py -3</code>。</p></details>
+{key==='labs'&&<>
 {lessons.map(l=><section class="path"><small>实验 {l.id}</small><h2>{l.short}</h2><p>{l.desc}</p><a class="link" href={online(l.id)}>在 Colab 运行 →</a><details><summary>核对示例输出</summary><pre>{l.output}</pre></details><a class="link" href={url(l.slug)+'#code'}>看源码与实验讲解 →</a></section>)}</>}
 {lesson&&<div class="reading"><aside><a href="./courses.html">← 课程目录</a><div class="fonts"><button id="minus" aria-label="减小字号">A−</button> 字号 <button id="plus" aria-label="增大字号">A+</button></div>
 <details id="toc" open><summary>本章目录</summary>{lesson.headings.map((h,j)=><a href={'#s'+(j+1)}>{h}</a>)}<a href="#code">完整源码</a></details></aside>
-<article><div class="opening"><div><small>第 {lesson.id} 章　 ·　{lesson.topic}</small><h1>{lesson.title.split('，')[0]}，<br/>{lesson.title.split('，')[1]}</h1></div><img src={lesson.id<10?'./brand.svg':'./'+lesson.id+'.svg'} alt=""/></div>
+<article><div class="opening"><div><small>{featured.includes(lesson)?"试读 · ":""}第 {lesson.id} 章　 ·　{lesson.topic}</small><h1>{lesson.title.split('，')[0]}，<br/>{lesson.title.split('，')[1]}</h1></div><img src={!featured.includes(lesson)?'./brand.svg':'./'+lesson.id+'.svg'} alt=""/></div>
 <div set:html={lesson.html}/><section id="code"><h2>完整源码</h2><p><a class="link" href={online(lesson.id)}>在 Colab 修改并运行 →</a></p><a class="link" download href="./labs.zip">下载 Python 实验和测试 ↓</a><details><summary>查看 ch{lesson.id}.py</summary><div set:html={lesson.full}/></details></section>
-<div class="row more"><a href="./questions.html">面试与排障</a><a href={next?url(next.slug):'./labs.html'}>{next?'下一篇 · '+next.short:'动手做实验'} →</a></div></article></div>}
+<div class="row more"><a href="./questions.html">面试与排障</a><a href={next?url(next.slug):'./courses.html'}>{next?'下一篇 · '+next.short:'返回课程目录'} →</a></div></article></div>}
 </main>
 <footer class="wrap"><span>AI 工程实战　·　Python 读本</span><a href="#">回到顶部 ↑</a></footer>
 <dialog aria-labelledby="label"><form method="dialog"><label id="label" for="query">搜索试读、面试题与课程</label><button aria-label="关闭">×</button></form><input id="query" type="search" placeholder="输入 RAG、工具、超时……"/><div id="results"></div></dialog>
