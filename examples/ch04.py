@@ -1,19 +1,68 @@
 import math
+import random
+
 
 def probabilities(scores, temperature):
-    if temperature <= 0:
-        raise ValueError("这个实验只比较正温度")
+    """把一组分数变成一组概率。"""
+    if temperature == 0:
+        # 温度为 0 没法做除法。约定这时只选分数最高的那一个。
+        top = scores.index(max(scores))
+        return [1.0 if i == top else 0.0 for i in range(len(scores))]
+    # 先减去最高分再取指数，结果不变，但不会因为数字太大而溢出。
     peak = max(scores)
-    weights = [math.exp((x - peak) / temperature) for x in scores]
-    return [w / sum(weights) for w in weights]
+    weights = [math.exp((s - peak) / temperature) for s in scores]
+    total = sum(weights)
+    return [w / total for w in weights]
 
-for t in [0.5, 1, 2]:
-    a, b = probabilities([3, 2], t)
-    print(f"T={t} | 5 天 {a:.1%} | 10 天 {b:.1%}")
 
-# 为了手算，用空格分隔的教学词元，不代表任何厂商的真实分词方式。
-parts = {"指令": "只 按 手册 回答", "材料": "满 一年 年假 十天",
-         "问题": "两年 有 几天 年假"}
-sizes = {k:len(v.split()) for k,v in parts.items()}
-window, reserve = 16, 5
-print("示意输入", sizes, "剩余", window - sum(sizes.values()) - reserve)
+# 一个只会说一句话的玩具模型。左边是刚写下的 token，右边是下一个 token 的候选和分数。
+# 只有“有”后面出现了两个候选，其余位置都只有一条路。
+NEXT = {
+    "<开始>": {"你": 0},
+    "你": {"有": 0},
+    "有": {"5": 3, "10": 2},
+    "5": {"天": 0},
+    "10": {"天": 0},
+    "天": {"年假": 0},
+    "年假": {"。": 0},
+    "。": {"<结束>": 0},
+}
+
+
+def pick(candidates, probs, rng):
+    """按概率抽一个候选。"""
+    r = rng.random()
+    for candidate, p in zip(candidates, probs):
+        r -= p
+        if r < 0:
+            return candidate
+    return candidates[-1]
+
+
+def generate(temperature, rng):
+    """从 <开始> 写到 <结束>，每次只往后接一个 token。"""
+    tokens = ["<开始>"]
+    while tokens[-1] != "<结束>":
+        candidates = NEXT[tokens[-1]]
+        probs = probabilities(list(candidates.values()), temperature)
+        tokens.append(pick(list(candidates), probs, rng))
+    return "".join(tokens[1:-1])
+
+
+if __name__ == "__main__":
+    print("算出来的概率")
+    for t in [2, 1, 0.5, 0]:
+        five, ten = probabilities([3, 2], t)
+        print(f"温度 {t:<3} | 5 天 {five:6.1%} | 10 天 {ten:6.1%}")
+
+    print()
+    print("每种温度各生成 1000 次")
+    for t in [2, 1, 0.5, 0]:
+        rng = random.Random(2026)
+        counts = {}
+        for _ in range(1000):
+            sentence = generate(t, rng)
+            counts[sentence] = counts.get(sentence, 0) + 1
+        five = counts.get("你有5天年假。", 0)
+        ten = counts.get("你有10天年假。", 0)
+        print(f"温度 {t:<3} | 你有5天年假。 {five:4} 次 | 你有10天年假。 {ten:4} 次")
