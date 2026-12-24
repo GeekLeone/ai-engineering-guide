@@ -92,39 +92,44 @@ class Tools(unittest.TestCase):
 
 
 class Loop(unittest.TestCase):
-    def test_success(self):
-        self.assertEqual(a.run(a.normal)[0], "完成")
+    session = {"employee_id": "E1001"}
 
-    def test_budget(self):
-        self.assertEqual(a.run(a.normal, budget=2)[0], "预算耗尽")
+    def go(self, decide, **options):
+        return a.run(decide, self.session, "问题", **options)
 
-    def test_stop(self):
-        self.assertEqual(a.run(lambda _: ("finish", ""))[0], "拒绝提前结束")
+    def test_real_trajectory_completes(self):
+        status, answer, trace = self.go(a.script(*a.REAL))
+        self.assertEqual((status, len(trace)), ("完成", 3))
 
-    def test_invalid(self):
-        for bad in [None, ("submit", "B"), ("read", 3), ([], ""), "read"]:
-            self.assertEqual(a.run(lambda _: bad)[0], "非法动作")
+    def test_same_call_is_executed_once(self):
+        executed = []
 
-    def test_repeat(self):
-        calls = []
-        def spy(doc):
-            calls.append(doc)
-            return a.read(doc)
-        status, _ = a.run(lambda f: ("read", " p1 " if f else "P1"), tool=spy)
-        self.assertEqual((status, calls), ("无进展", ["P1"]))
+        def spy(session, arguments):
+            executed.append(arguments)
+            return a.get_ticket(session, arguments)
+        status, _, trace = self.go(a.script([("get_ticket", {"ticket_id": "T-1042"})]), tools={**a.TOOLS, "get_ticket": spy})
+        self.assertEqual((status, len(executed), len(trace)), ("没有进展", 1, 4))
 
-    def test_no_progress(self):
-        seq = iter(["P9", "P8"])
-        self.assertEqual(a.run(lambda _: ("read", next(seq)))[0], "无进展")
+    def test_never_found_stops(self):
+        self.assertEqual(self.go(a.never_found)[0], "没有进展")
 
-    def test_deadline(self):
-        ticks = iter([0, 0, 1, 6])
-        self.assertEqual(a.run(a.normal, clock=lambda: next(ticks))[0], "超时")
+    def test_ungrounded_answer_is_replaced(self):
+        status, answer, _ = self.go(a.script("T-1042 已经修好了。"))
+        self.assertEqual((status, answer), ("回答没有依据", a.FALLBACK))
 
-    def test_network(self):
-        def fail(doc):
-            raise TimeoutError
-        self.assertEqual(a.run(a.normal, tool=fail)[0], "超时")
+    def test_broken_pagination_stops(self):
+        pages = a.script(*[[("list_my_tickets", {"page": n})] for n in range(1, 50)])
+        status, _, trace = self.go(pages, tools={**a.TOOLS, "list_my_tickets": a.broken_pages})
+        self.assertEqual((status, len(trace)), ("没有进展", 4))
+
+    def test_progress_resets_the_counter(self):
+        steps = [[("search_policy", {"query": "差旅"})], [("search_policy", {"query": "住宿"})],
+                 [("list_my_tickets", {})], [("search_policy", {"query": "餐补"})], [("search_policy", {"query": "打车"})],
+                 [("get_ticket", {"ticket_id": "T-1042"})], "T-1042 在处理中。"]
+        self.assertEqual(self.go(a.script(*steps))[0], "完成")
+
+    def test_request_limit(self):
+        self.assertEqual(self.go(a.script(*a.REAL), max_requests=2)[0], "步数用完")
 
 
 if __name__ == "__main__":

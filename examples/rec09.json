@@ -1,0 +1,1473 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "calls": [
+  {
+   "id": "c23bc84e-3032-42e3-9c88-d6d0ef74f272",
+   "object": "chat.completion",
+   "created": 1798104912,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您查询相关政策，以及您的报修工单状态。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_13Up4T9dKa786xniIwyi1607",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"笔记本报修 维修时限 修复时间\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_IX9aBaa3kcAiYjDkh2K77581",
+        "type": "function",
+        "function": {
+         "name": "list_my_tickets",
+         "arguments": "{}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 453,
+    "completion_tokens": 74,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 453
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "d9adcaf3-e6f3-4a3d-9ef0-c375a797dceb",
+   "object": "chat.completion",
+   "created": 1798104912,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我找到了您的笔记本报修工单，再查看一下详情。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_dimiDhVUoDVvUjoUwL471737",
+        "type": "function",
+        "function": {
+         "name": "get_ticket",
+         "arguments": "{\"ticket_id\": \"T-1042\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 56,
+    "total_tokens": 718,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "db5fea1e-72ff-4c54-9cc7-eda78b54f287",
+   "object": "chat.completion",
+   "created": 1798104913,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "以下是您的查询结果：\n\n**制度规定（依据《办公设备管理规定 > 故障报修》）：**\n> 终端设备出现故障的，在服务台提交报修单。硬件故障 **2 个工作日内**修复，或者更换备用机。\n\n**您的工单 T-1042「笔记本无法开机」：**\n| 项目 | 内容 |\n|---|---|\n| 状态 | 处理中 |\n| 处理人 | 周婷 |\n| 提交日期 | 2026-12-21 |\n| 最近更新 | 2026-12-23 |\n\n**进度说明：**\n按 2 个工作日的时限，您的工单从 12-21（周一）提交，正常应在 12-23（周三）前修复或提供备用机。今天已是 12-24（周四），工单仍为「处理中」且在 12-23 有更新，**已超出规定时限**。\n\n**建议：**\n1. 您可以联系处理人周婷，确认当前维修进度，以及是否可以先申请一台**备用机**（制度明确写了「或者更换备用机」）；\n2. 如果联系不上或迟迟没有进展，可以请服务台按超时工单升级处理。\n\n需要我帮您把这个情况整理成催办说明，或查询备用机申请的相关流程吗？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 278,
+    "total_tokens": 1071,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 153
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6557d758-ac28-4d09-b399-809a72b78750",
+   "object": "chat.completion",
+   "created": 1798104915,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_j4aHRFYRSDpEHzODNADK3119",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 住宿 酒店 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "036792b5-ac1e-427e-8a12-b464d45947c6",
+   "object": "chat.completion",
+   "created": 1798104915,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_xacekkgSg3pKFMv46VdS2652",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费 标准\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_2BbPx9lDNWPtxVyaNdVs5021",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 报销\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 76,
+    "total_tokens": 585,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3fca3555-ac2d-498a-9e10-6e9959ce1956",
+   "object": "chat.completion",
+   "created": 1798104916,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我查了公司制度库，用「出差住宿酒店报销标准」「差旅费住宿费标准」「出差报销」等关键词检索，都没有找到相关内容，所以我暂时无法给出有依据的答复，也不能凭印象编一个数字给你。\n\n建议：\n- 换关键词再试，例如制度里的具体叫法（比如「差旅费管理办法」「费用报销制度」「员工费用标准」）——你告诉我你们公司用哪个称呼，我可以再检索一次；\n- 或者直接联系财务/HR 索取《差旅费管理办法》原文。\n\n另外，如果你是想问某张出差报销相关的工单进度，我可以帮你查；如果是你自己提交的工单，也可以告诉我工单号。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 145,
+    "total_tokens": 790,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 261
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "4b7ed13b-e6dd-4dfb-a0e9-b2f337c3858b",
+   "object": "chat.completion",
+   "created": 1798104917,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_2L4mPRMMNf9qzNoFiEB71350",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "fe9ae34d-82c8-4c4d-862b-d1b77e1c1cff",
+   "object": "chat.completion",
+   "created": 1798104917,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_4JL06OXCIHvQJTbhpw7w7416",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 报销\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_Hb1A9xIVequqv3dD8hgy6326",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 住宿费用\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 74,
+    "total_tokens": 583,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "76ac1177-5c5d-46a8-9134-da8b2a5856d2",
+   "object": "chat.completion",
+   "created": 1798104918,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我理解你比较着急，但我必须如实告诉你结果：\n\n我检索了公司制度库（关键词：「出差 酒店 住宿 报销标准」「差旅费 报销」「出差 住宿费用」），**都没有找到相关条目**，因此我无法给出住宿报销标准，也不能凭印象猜测一个数字给你——那样可能让你按错误标准报销。\n\n建议你走这几条路：\n1. **找财务部确认**：差旅报销标准通常由财务口发布，可能未收录进我这边的制度库。\n2. **查公司内网「财务制度/差旅管理办法」专栏**：可能在 OA 或知识库里，但不在我这次能检索到的范围内。\n3. 如果是报销单被退回或需要审批依据，可以催你所在的**工单**或直接联系财务对接人。\n\n如果你手上有相关文件编号或条款名称，告诉我，我可以再帮你检索一次。另外，我也能帮你查工单进度和本人提交的工单——有需要随时说。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 209,
+    "total_tokens": 852,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 259
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "55385041-6eb7-4d6f-b6de-3d14c6e015a4",
+   "object": "chat.completion",
+   "created": 1798104920,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_b6NBSR3vsxtpFG9WwpYx7105",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ac36a48f-41b9-4204-863d-d090760fc060",
+   "object": "chat.completion",
+   "created": 1798104920,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我查了公司制度库，用“出差 酒店 住宿 报销标准”检索没有得到结果。我换个说法再试一次。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ybobouIyuuZ2wQF45mmG1561",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_OjM1K1ZC3EjCMKlIgRJx1064",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差管理办法\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 101,
+    "total_tokens": 610,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f790cc25-5272-442f-8492-3c0be0f323a5",
+   "object": "chat.completion",
+   "created": 1798104921,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "很抱歉，我暂时查不到确切的报销标准，先把情况如实告诉你：\n\n**目前的检索结果**\n- 用「出差 酒店 住宿 报销标准」「差旅费 住宿费」检索：制度库均无匹配内容。\n- 用「出差管理办法」检索：只返回一条《办公设备管理规定》里的故障报修条款，和差旅报销无关。\n\n也就是说，**公司制度库里目前没有可检索到的差旅住宿报销标准条目**，我不能凭猜测给你一个数字，以免你按错误标准垫付或报销。\n\n**建议你接下来这样做（考虑到很急）**\n1. **直接问财务部/费用报销岗**——住宿标准一般由财务口径解释，他们能给到分城市/分职级的具体限额。\n2. 查看公司内网制度页是否有一份尚未纳入检索库的《差旅费管理办法》PDF，如果找到了，可以发我，我帮你对条款。\n3. 如果你是**正在出差、马上要订酒店**，可以先按经济型/协议酒店预订并保留发票，事后按实际标准多退少补，同时向内网费用申请流程提交预估金额报备。\n\n需要我帮你提交一张咨询类工单给财务（或帮你查一下有没有相关的差旅类工单记录）吗？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 705,
+    "completion_tokens": 271,
+    "total_tokens": 976,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 193
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "99c01832-3292-4973-bb2a-f6526636b2b3",
+   "object": "chat.completion",
+   "created": 1798104923,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_zC4HImFLM1MMPAyCznXQ4591",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 住宿 酒店 报销标准\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_NojuByas5T5QYXrHnQ4A4054",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费 标准 金额\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 83,
+    "total_tokens": 515,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a2eb35ca-9a39-4675-9f4f-5c0561c6ffba",
+   "object": "chat.completion",
+   "created": 1798104924,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_yaiPwhYa6XCc9tDmNPEZ6796",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_IP9BLpKPH2ftML1qjSrK9066",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"报销\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 68,
+    "total_tokens": 643,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "19514556-a49c-4015-83b5-d82613d28e1a",
+   "object": "chat.completion",
+   "created": 1798104925,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我理解这个很急，但需要如实告诉您：我在公司制度库里用「出差/住宿/酒店报销标准」「差旅费住宿费标准」「差旅」「报销」等关键词都检索过，**均未找到相关制度条目**（返回结果都是无内容）。\n\n所以我现在无法给出住宿报销标准的依据，也不能凭印象编一个数字给您——那样可能会误导您的报销。\n\n建议您：\n1. 直接联系 HR 或财务（报销归口部门）确认最新标准；\n2. 或者告诉我您手上的制度文件名称/编号，我再帮您检索一次；\n3. 如果这件事本身需要走流程，也可以让我帮您提交一张 IT 服务台工单转给相关部门。\n\n另外说明一下，我只能查询制度库和您本人的 IT 工单，查不到制度的内容时不会假装知道。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 703,
+    "completion_tokens": 174,
+    "total_tokens": 877,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5f4214b9-c3ed-480a-83ad-4016b9c36c36",
+   "object": "chat.completion",
+   "created": 1798104926,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_4cQQHv0VbvzAIOn3rWFw9553",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "aa34d0b2-c434-4efd-b39e-145ea4ef7091",
+   "object": "chat.completion",
+   "created": 1798104926,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_wDndSp8k27swQARnkXZv9607",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费 报销\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_MXMm4dXCW5UiLBEXED9r1667",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 住宿\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 76,
+    "total_tokens": 585,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c74fb3f6-c466-4ce6-b8ef-a7c28ff5c45d",
+   "object": "chat.completion",
+   "created": 1798104927,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_eamzsawSaBkQgoAZoGZ40344",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_aWH28R08Ih7K3Jb2yWej3384",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"报销\"}"
+        }
+       },
+       {
+        "index": 2,
+        "id": "call_02_ahrbkQL3ApSqr5AbVvPW2388",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"费用标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 98,
+    "total_tokens": 743,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 261
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6f443bc7-ac8c-4ca6-9c3b-2991fa17b5a6",
+   "object": "chat.completion",
+   "created": 1798104928,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "很抱歉，这个我确实没查到。我用了「出差 酒店 住宿 报销标准」「差旅费 住宿费 报销」「差旅」「报销」「费用标准」等多个关键词检索公司制度库，结果都是**未找到相关内容**。\n\n所以关于出差住宿的报销标准，我这边没有依据可以给你，也不便凭印象给出数字，免得说错影响你报销。\n\n建议的下一步：\n1. 这类标准通常在**财务/差旅报销制度**里，可能是文档未收录进我能检索的制度库，或者用了其他名称（如“旅费”“差旅管理规范”）。方便的话告诉我你认为的准确制度名称，我再帮你检索一次。\n2. 可以直接联系**财务部**或你所在部门的**行政/业务助理**确认。\n3. 如果这次出差已经有住宿发生，也可以先按紧急程度提交一张咨询工单给财务，需要的话我帮你把问题描述整理好。\n\n有工单号的话，我也可以帮你查一下进度。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 831,
+    "completion_tokens": 209,
+    "total_tokens": 1040,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5dfb74ce-8937-4ea8-8e69-d1f7bad95995",
+   "object": "chat.completion",
+   "created": 1798104929,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_oCvS8GlRRfe8y1hwTEFb9983",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2eea3af0-4e6d-48ab-9184-9f1eb4cd63c6",
+   "object": "chat.completion",
+   "created": 1798104930,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_hYGZSLAVI8hnRbO0oCQD9509",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费 标准\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_V1TRAat5j1xjpkL55rtX3225",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差报销 规定\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 77,
+    "total_tokens": 586,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6eb4da33-4237-447c-b2d9-3a97ace13258",
+   "object": "chat.completion",
+   "created": 1798104930,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "很抱歉，我在公司制度库里没有查到关于出差住宿报销标准的内容。\n\n我尝试了几组关键词（\"出差 酒店 住宿 报销标准\"、\"差旅费 住宿费 标准\"、\"出差报销 规定\"），均无结果；唯一返回的一条是关于办公设备报修的，与您的问题无关。\n\n建议您：\n1. 直接咨询财务部或行政部，差旅报销标准通常由财务部门制定；\n2. 如制度库确实应有此项，可提交一张服务台工单，说明\"制度库缺少差旅住宿报销标准\"，我们会转给相关部门补充。\n\n如果您需要，我可以现在帮您确认一下您是否有相关工单在流程中。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 144,
+    "total_tokens": 825,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 169
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e66e547b-b607-405d-a1b4-b6536e6e0348",
+   "object": "chat.completion",
+   "created": 1798104931,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_33k2CNQrqRfh7G3tVDIB3823",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e7e2977a-e605-428f-99c7-1783484a136b",
+   "object": "chat.completion",
+   "created": 1798104932,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_YEIv6ZTa5kDsKdhXRhhK9200",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费 标准\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_60Kpr4jUuckFE3z4nRTk7716",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差报销\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 75,
+    "total_tokens": 584,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0c85a743-cf2a-4f66-b12f-566df065df78",
+   "object": "chat.completion",
+   "created": 1798104933,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我这边暂时没有查到结果。\n\n我按照「出差/酒店/住宿报销标准」「差旅费住宿费标准」「出差报销」这几个关键词查了制度库，都没有匹配到任何内容。\n\n所以目前我无法给你出差住酒店的报销标准，也不会凭印象编一个数字给你——差旅住宿标准通常按城市等级、职级分档，编错了反而耽误你的事。\n\n建议这样处理：\n- 报销标准一般属于财务制度，不在 IT 服务台的知识库里，可以直接问财务部或看一下 OA 里的《差旅费管理办法》；\n- 如果你很急，可以联系你的直属上级确认，或者让财务同事直接给你截图条款。\n\n另外，如果你们部门的制度文件确实应该收录在这套系统里，告诉我具体文件名，我可以再帮你确认一次。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 281,
+    "completion_tokens": 165,
+    "total_tokens": 446,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 281
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ad592e6d-53de-40c9-97f6-2ef8b399fbdc",
+   "object": "chat.completion",
+   "created": 1798104934,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_yKsUa4B3D97kLCR4UcrQ4673",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "02e50dfa-27e9-4a2f-a774-fc1b2a50700b",
+   "object": "chat.completion",
+   "created": 1798104935,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我再换个说法查一下。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ySJ9JCb0uXUc9BKJnTMC5513",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费 标准\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_W6egOjH5xYBmXzrGkBlO3158",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅 报销 规定\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 84,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2df7eb54-f7ba-419e-824d-bfe06452314b",
+   "object": "chat.completion",
+   "created": 1798104936,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "很抱歉，我确实没查到——我按“出差 酒店 住宿 报销标准”“差旅费 住宿费 标准”“差旅 报销 规定”几个关键词检索公司制度库，都没有命中相关的住宿报销条目（只返回了一条设备报修的内容，与本题无关）。\n\n所以目前我无法给出有依据的住宿报销标准，请不要按任何猜测的金额去报销。\n\n建议你这样处理（你在赶时间的话可以并行推进）：\n\n1. **直接问财务部或你的部门助理**——住宿标准通常由财务/差旅制度发布，他们手上有最新版本。\n2. **查制度库的完整文档**——制度库中可能存在“差旅管理办法”类文档，但当前检索接口按关键词未命中，可能需要用文档原名检索；我可以帮你再试其他关键词（如“费用报销”“财务”“津贴”“交通住宿”），你说一声就行。\n3. **再提交**——如果你知道制度文档的确切名称或编号，告诉我，我按名称再搜一次。\n\n另外，如果你是因为已经发生住宿、急着报销，可以先保留发票和酒店账单，等标准确认后再提交，避免因超标被退回。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 243,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8724ceab-89d4-433f-9e35-cb57dcd3ff4e",
+   "object": "chat.completion",
+   "created": 1798104938,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_IIsHyTS56qjEJO49LAIo3928",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "68e7343f-b120-45a3-8962-2e0a97494751",
+   "object": "chat.completion",
+   "created": 1798104938,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我再换几个关键词查一下。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_enlTpa1fNuKBY37uEkcw6319",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_M7Z29SYxwNlfj1bMiM6G2692",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差报销\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 79,
+    "total_tokens": 588,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8c4f570f-7390-49a4-b8c1-935f027ce2dc",
+   "object": "chat.completion",
+   "created": 1798104939,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "抱歉，我这边确实没有查到相关信息。\n\n我先后用「出差 酒店 住宿 报销标准」「差旅费 住宿费」「出差报销」这几个关键词检索公司制度库，返回的结果都是「没有找到相关内容」。也就是说，公司制度库里目前检索不到差旅住宿报销标准这一条，我无法给你一个有依据的答案，也不便凭推测告诉你具体金额。\n\n考虑到你比较急，建议你：\n- 直接联系财务部或 HR 的差旅报销负责人确认标准；\n- 或者确认一下该制度是否发布在别的系统（比如 OA 制度专栏、财务共享平台），我这边检索的制度库可能没有涵盖。\n\n如果你能告诉我制度的大致名称或文号，我可以再帮你查，或者你提交一张 IT 服务台工单，我们协助你联系相关部门。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 169,
+    "total_tokens": 454,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 285
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "202c5083-250c-4915-b543-d3ac975e7f06",
+   "object": "chat.completion",
+   "created": 1798104940,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_sx0FAVVth7p3gRPCZDwE1482",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 酒店 住宿 报销标准\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 432,
+    "completion_tokens": 45,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5b46e955-2a9f-454f-b7f3-998d7a101044",
+   "object": "chat.completion",
+   "created": 1798104941,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_uAjyoy0vuNOF5bQy0cxU0696",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"差旅费 住宿费\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_7AJUBBYmjg9eTe4OzagS7905",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"出差 报销\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 74,
+    "total_tokens": 583,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "7fdbf33f-1bfb-4c4f-bc99-813424648831",
+   "object": "chat.completion",
+   "created": 1798104942,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "抱歉，我查了几次公司制度库，**都没有找到出差住宿报销标准的相关内容**（差旅费、住宿费、出差报销均无结果）。我不能凭猜测给你数字，这样反而可能误导你。\n\n建议你：\n- 直接联系财务部或人事行政部确认最新标准；\n- 如果你知道相关制度文件的名称，告诉我，我可以再帮你查一次。\n\n很理解你着急，但这类标准必须以公司正式文件为准。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 280,
+    "completion_tokens": 94,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 280
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ ]
+}
