@@ -14,6 +14,7 @@ import ch17 as g17
 import ch18 as d18
 import chM1 as m1
 import chM2 as m2
+import chM3 as m3
 import numpy as np
 import ch09 as a
 import ch14 as w
@@ -414,6 +415,29 @@ class Finetune(unittest.TestCase):
     def test_alpha_too_large_diverges(self):
         W0, X, Y = m2.make_task(rank=2)
         self.assertIsNone(m2.lora(W0, X, Y, 8, alpha=64, steps=20)[0])
+
+
+class Inference(unittest.TestCase):
+    def test_cache_saves_passes(self):
+        self.assertEqual(m3.passes(1000, 200, cache=True), 1200)
+        self.assertEqual(m3.passes(3, 2, cache=False), 3 + 4)
+
+    def test_cached_result_is_identical(self):
+        noise = np.random.RandomState(3)
+        X, WQ, WK, WV = noise.randn(5, 8), noise.randn(8, 8), noise.randn(8, 8), noise.randn(8, 8)
+        _, cached = m3.last_token(X[:4], WQ, WK, WV)
+        self.assertTrue(np.allclose(m3.last_token(X, WQ, WK, WV)[0], m3.last_token(X, WQ, WK, WV, cached)[0]))
+
+    def test_memory(self):
+        self.assertEqual(m3.weights_gb(8, 16), 16)
+        self.assertAlmostEqual(m3.kv_cache_gb(32, 32, 128, 8192) / m3.kv_cache_gb(32, 8, 128, 8192), 4)
+
+    def test_fewer_bits_more_error(self):
+        noise = np.random.RandomState(4)
+        W = noise.randn(64, 64)
+        errors = [np.abs(m3.quantize(W, bits) - W).mean() for bits in (8, 4, 2)]
+        self.assertLess(errors[0], errors[1])
+        self.assertLess(errors[1], errors[2])
 
 
 class Loop(unittest.TestCase):
