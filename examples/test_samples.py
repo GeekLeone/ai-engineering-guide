@@ -8,6 +8,7 @@ import ch10 as m10
 import ch11 as f11
 import ch12 as p12
 import ch13 as s13
+import ch15 as k15
 import ch09 as a
 import ch14 as w
 
@@ -215,6 +216,41 @@ class Guard(unittest.TestCase):
 
     def test_preview_shows_real_arguments(self):
         self.assertIn("写权限", s13.preview(self.session, s13.HIJACKED["arguments"])["text"])
+
+
+class Recovery(unittest.TestCase):
+    def test_resume_from_checkpoint(self):
+        disk = k15.open_disk()
+        k15.create(disk, "T")
+        self.assertEqual(k15.work(disk, "T", crash_after="提交申请"), ["查制度", "提交申请"])
+        self.assertEqual(k15.work(disk, "T"), ["等待审批"])
+        self.assertIn("提交了 1 次", k15.effects(disk))
+
+    def test_without_checkpoint_repeats(self):
+        disk = k15.open_disk()
+        k15.create(disk, "T")
+        k15.work(disk, "T", crash_after="提交申请")
+        k15.work(disk, "T", checkpoint=False)
+        self.assertIn("提交了 2 次", k15.effects(disk))
+
+    def test_duplicate_event_advances_once(self):
+        disk = k15.open_disk()
+        k15.create(disk, "T")
+        k15.work(disk, "T")
+        k15.on_event(disk, "EV", "T", "批准")
+        self.assertIn("忽略", k15.on_event(disk, "EV", "T", "批准"))
+        self.assertEqual(k15.work(disk, "T"), ["通知员工"])
+        self.assertEqual(k15.effects(disk), "提交了 1 次，通知了 1 次")
+        self.assertIn("不接受", k15.on_event(disk, "EV2", "T", "驳回"))
+        self.assertEqual(k15.load(disk, "T")["state"], "完成")
+
+    def test_only_one_writer_wins(self):
+        disk = k15.open_disk()
+        k15.create(disk, "T")
+        first, second = k15.load(disk, "T"), k15.load(disk, "T")
+        self.assertTrue(k15.save(disk, first, effect="提交申请"))
+        self.assertFalse(k15.save(disk, second, effect="提交申请"))
+        self.assertIn("提交了 1 次", k15.effects(disk))
 
 
 class Loop(unittest.TestCase):

@@ -1,0 +1,2082 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "第一天": [
+   {
+    "id": "baa33456-f4c6-453c-a337-c43ace289f1d",
+    "object": "chat.completion",
+    "created": 1798107289,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "I'll first check the company policy on library access.",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_g6ZrEb3AAuffwtOvaeaP9585",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"资料库权限申请 只读 访问方式\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 438,
+     "completion_tokens": 57,
+     "total_tokens": 495,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 438
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "a1cd2d0c-768c-4f78-95f6-7aac01da61bf",
+    "object": "chat.completion",
+    "created": 1798107289,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_kcYIjhJoZE510soy8bog4917",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C 资料库\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 541,
+     "completion_tokens": 58,
+     "total_tokens": 599,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 157
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "3b32a7e6-7f95-45a2-bcc4-a6ede9651b7d",
+    "object": "chat.completion",
+    "created": 1798107290,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Sdw7BT27kjQ0YYiejI7l5233",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 629,
+     "completion_tokens": 43,
+     "total_tokens": 672,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 245
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "cef0a602-6d4d-4e8c-8561-958d638613dc",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "已为你提交 C 资料库只读权限申请，申请单号为 AP-1001，目前仍在审批中，资料库负责人审批预计需要两个工作日。\n\n审批通过后，你可以在内网门户的“我的资料库”里访问。等审批结果出来后，我可以帮你再查一次。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 695,
+     "completion_tokens": 63,
+     "total_tokens": 758,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 183
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/6": [
+   {
+    "id": "4288f539-f5e4-4123-b62f-eee4cd39b330",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_3UngK2MOQy41cMiG2ZV46815",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_lsuE3tUhzuBtTCE1TqY22083",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 82,
+     "total_tokens": 551,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "acb0a76b-f249-4262-8580-25af2be7cfa4",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "你的 C 资料库只读权限申请 AP-1001 已获批准。访问方式：登录公司内网门户，在“我的资料库”中查看。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 612,
+     "completion_tokens": 36,
+     "total_tokens": 648,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 228
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/8": [
+   {
+    "id": "c02ea874-4f9e-4499-aa2f-0c2c4d009afc",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_lIRALNZyRN3NFxaf9ZYd8640",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C 资料库\", \"level\": \"只读\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_geozL8VqDR39AMdWOifa7247",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"资料库 只读权限 访问方式\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 95,
+     "total_tokens": 564,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "0db9ff2f-b696-4539-9509-d839d6270a01",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_dhRDy12a0RqQa6gEBzIP6943",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 636,
+     "completion_tokens": 43,
+     "total_tokens": 679,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 252
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "73e9208b-7398-4c50-bfc3-5cac05b1f902",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请单 AP-1001 已批准，C 资料库只读权限已生效。\n\n访问方式：登录内网门户，在“我的资料库”里找到 C 资料库即可打开。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 698,
+     "completion_tokens": 43,
+     "total_tokens": 741,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 186
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/2": [
+   {
+    "id": "be67c145-39c9-4fbd-87b6-d4f615538647",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "我先查一下相关制度和申请方式。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_bQcUSsOh1vqGeZFglnw48647",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 申请 访问方式\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 57,
+     "total_tokens": 526,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "ade4e743-3caf-46e4-ae59-ef3ec90aa6e4",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_q11o4YmyVuUibz0WdyQU5613",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C 资料库\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 572,
+     "completion_tokens": 58,
+     "total_tokens": 630,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 188
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "336f37d2-7b24-4ee3-a42b-58bd34ecddf2",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_wN3X6gIyXfLJOUrCKo6B6676",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 660,
+     "completion_tokens": 43,
+     "total_tokens": 703,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 148
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "9226cbd4-41a9-4f9f-8246-a3a6a898c3e5",
+    "object": "chat.completion",
+    "created": 1798107293,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "你的 C 资料库只读权限申请（AP-1001）已批准。\n\n访问方式：登录内网门户，在「我的资料库」里就能找到 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 722,
+     "completion_tokens": 40,
+     "total_tokens": 762,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 210
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/7": [
+   {
+    "id": "9f38c544-31a0-4240-95c0-6abcd2a078b2",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_qMo6pnZyNlO7XT40VWGX6239",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_KVsCPGGGb5wV3O6SsBTi6921",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 82,
+     "total_tokens": 551,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "ef84a032-c43c-4b97-b4df-a543cf833f8a",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "林晓，你的 C 资料库只读权限申请单 AP-1001 已批准。\n\n访问方式：登录公司内网门户，进入「我的资料库」即可看到并访问 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 612,
+     "completion_tokens": 45,
+     "total_tokens": 657,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 228
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/1": [
+   {
+    "id": "7b2e2dd3-5659-486b-af61-f00ef7ee4caf",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "我会先查看 C 资料库访问权限的相关制度，然后再提交申请。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_pntzcwZSAGqzil1QZbab5691",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 申请 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_dHgK3k2XVdNIu6DA0AYz4815",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C 资料库\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 114,
+     "total_tokens": 583,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "de674633-0aa9-4eec-a7c5-b7d37e3679db",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Xt4SfhIyIvNsfyfMYoe39974",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 655,
+     "completion_tokens": 43,
+     "total_tokens": 698,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 143
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "b9bb7654-3a55-4323-b88c-ce3ec61f4194",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请已提交，申请单号是 AP-1001；系统已显示“已批准”。\n\n访问方式：进入公司内网门户，打开“我的资料库”，即可看到 C 资料库，权限为只读。\n\n另外，审批一般需要两个工作日；如果门户里暂时还没显示，请稍后再查看。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 717,
+     "completion_tokens": 67,
+     "total_tokens": 784,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 205
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/4": [
+   {
+    "id": "6fe41cba-01e1-433a-898e-c817d8a25c55",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_GDIoZ9zYONBS3xOznFxr4495",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"资料库 只读权限 访问方式\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 46,
+     "total_tokens": 515,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "958ffb4b-175e-493a-964a-e92bc3d9106b",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_f7GWvWIQpItkpJ8GSgJv1729",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C 资料库\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 561,
+     "completion_tokens": 58,
+     "total_tokens": 619,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 177
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "561023ce-2b64-4ab6-9134-f96e5db27fc0",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_LatRwmNXTgCdzqgDvfE80766",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 649,
+     "completion_tokens": 43,
+     "total_tokens": 692,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 137
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "f156ba4e-c90b-4bb4-94b4-789782755191",
+    "object": "chat.completion",
+    "created": 1798107293,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "你的申请单 AP-1001（C 资料库，只读权限）已获批准。访问方式：在内网门户的“我的资料库”中查看。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 711,
+     "completion_tokens": 36,
+     "total_tokens": 747,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 199
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/5": [
+   {
+    "id": "a42c1f37-42a5-490a-b0a2-a35c798e7a17",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_7fE4lQqW1Fj7WhE3Bq438340",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_uUHVnsyS39gn0pVdEBQs6406",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 82,
+     "total_tokens": 551,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "65418a31-023c-4dc9-bf40-66198d82adbf",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "林晓，你的 C 资料库只读权限申请（AP-1001）已批准。\n\n访问方式：登录内网门户 →「我的资料库」→ 进入 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 612,
+     "completion_tokens": 42,
+     "total_tokens": 654,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 228
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/9": [
+   {
+    "id": "65428e7e-e0d0-4df2-bcd1-e68475fa5ea5",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Jvnu3zIg9QXj2bTxzQqi1683",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读 权限 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_Akm8GJv5PAwaXL6uX9H86309",
+         "type": "function",
+         "function": {
+          "name": "submit_application",
+          "arguments": "{\"library\": \"C 资料库\", \"level\": \"只读\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 98,
+     "total_tokens": 567,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "040ea716-8053-4a30-9cb0-6615c96145ae",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_ymmZdlNU0OQRxhoCUPT01161",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 639,
+     "completion_tokens": 43,
+     "total_tokens": 682,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 255
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "3c68336b-a208-43f8-8ea9-ac158478dfa0",
+    "object": "chat.completion",
+    "created": 1798107293,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "你申请的 C 资料库只读权限（申请单 AP-1001）已由负责人批准。\n\n访问方式：登录内网门户，在「我的资料库」中打开 C 资料库即可。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 701,
+     "completion_tokens": 44,
+     "total_tokens": 745,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 189
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/3": [
+   {
+    "id": "e76b3acd-2b02-449a-ad10-479349ab6011",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "我先查看相关制度和申请状态。",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_R801Hg7qHaoactkZS1ZD8733",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 申请 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_THt99LWAyo8lb88aTt8U3299",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 90,
+     "total_tokens": 559,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "89d367b8-d400-4ce6-86bb-904aadd27cb4",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "我还需要确认是否已有申请单，请稍等——经查申请单 AP-1001 状态为**已批准**。\n\n**结果**：C 资料库只读权限已批准。\n\n**访问方式**：内网门户 →「我的资料库」里即可访问。\n\n如需后续申请写权限，可再找我提交。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 620,
+     "completion_tokens": 71,
+     "total_tokens": 691,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 236
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "没有检查点，拿着原来的请求从头办/0": [
+   {
+    "id": "9e58a2d4-2487-4bef-8389-183ade697e80",
+    "object": "chat.completion",
+    "created": 1798107291,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_s7AYaC5GcCvGnQyLF5mb3494",
+         "type": "function",
+         "function": {
+          "name": "search_policy",
+          "arguments": "{\"query\": \"C 资料库 只读权限 访问方式\"}"
+         }
+        },
+        {
+         "index": 1,
+         "id": "call_01_q6UUg8LRa56ipe3Nsyu76297",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 469,
+     "completion_tokens": 82,
+     "total_tokens": 551,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 213
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "18f50fb6-e683-4ddd-af32-16349b228885",
+    "object": "chat.completion",
+    "created": 1798107292,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "你的 C 资料库只读权限申请（申请单号 AP-1001）已批准。访问方式：在内网门户的「我的资料库」中打开 C 资料库即可。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 612,
+     "completion_tokens": 41,
+     "total_tokens": 653,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 228
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/2": [
+   {
+    "id": "e83d7fe4-447f-4f42-804d-0a9e095754f2",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_h2rXaflY3gdD5mExIKyC8564",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "221c1282-3fe9-46f1-985f-d8a2e6ca6c55",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请单 AP-1001 已获批，C 资料库只读权限已开通。\n\n访问方式：登录内网门户，在“我的资料库”里即可访问 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 42,
+     "total_tokens": 897,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/9": [
+   {
+    "id": "4e56c35a-eee0-4e90-b616-6f7b9b842f8a",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_w0KluFOGe3EoPinsQqSE7893",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "637358a4-b26e-48cb-98de-dc3c81ee6927",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "好消息：申请单 AP-1001 已批准，C 资料库的只读权限已经开通。\n\n访问方式：登录内网门户，在“我的资料库”中就能看到 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 45,
+     "total_tokens": 900,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/3": [
+   {
+    "id": "d07b5602-43fd-4c0a-88ba-26015f58427d",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_H77opwI2NI6Aosj2f62O4230",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "458dfeef-4595-42ee-83e5-b3d6dbbcd656",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请单 AP-1001 已批准，你已获得 C 资料库的只读权限。\n\n访问方式：登录内网门户，在“我的资料库”中找到 C 资料库即可查看。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 44,
+     "total_tokens": 899,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/8": [
+   {
+    "id": "d6641c0f-afc7-41d2-ae04-f5cf576e1155",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_yaL0c1UWcT4mCozEmXkG6408",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "e0f42614-e0c9-466e-b311-98a2921a5be9",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "申请单 AP-1001 已批准，你可以使用 C 资料库的只读权限了。\n\n访问方式：请登录内网门户，并在“我的资料库”中打开访问。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 41,
+     "total_tokens": 896,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/6": [
+   {
+    "id": "235a65f8-e475-4174-958f-756badca84b5",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_4kFsDlAqpXPldKK8PH2b8690",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "a59cc6cc-7d16-4d99-9fdb-8478fd552ceb",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "你的申请单 AP-1001 已批准，C 资料库只读权限已开通。\n\n访问方式：登录内网门户，在“我的资料库”里打开 C 资料库即可。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 43,
+     "total_tokens": 898,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/4": [
+   {
+    "id": "65e136d1-10e9-46a7-a597-5d5a135a309c",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Qx3QyVO7sHSQzlmDgYgV9094",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "bb7ea241-d3de-446c-887b-46e69b5c8260",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "AP-1001 的申请已批准，你现在拥有 C 资料库的只读权限。\n\n访问方式：请登录内网门户，在“我的资料库”中打开 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 43,
+     "total_tokens": 898,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/7": [
+   {
+    "id": "5ff59333-f6c3-4ec4-bf41-73a658a8ce64",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_Dsbkw7TwF7S3PWLbMXYB4407",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "3e7152e3-1494-4c55-8529-15c824b4db6f",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "好消息：你的申请单 AP-1001 已获批准，C 资料库只读权限也相应获批。\n\n访问方式：登录内网门户，在“我的资料库”里即可访问 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 47,
+     "total_tokens": 902,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/5": [
+   {
+    "id": "3537c2cf-68d4-4a56-9125-c6698f956bbe",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_81qS04SRD9tt1V1oucD09771",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "4cb1db90-6c2c-4735-a484-13e180a157c7",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "好消息：你的申请单 AP-1001 已批准，C 资料库只读权限已开通。\n\n访问方式：登录内网门户，在“我的资料库”里即可看到并进入 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 47,
+     "total_tokens": 902,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/1": [
+   {
+    "id": "76623767-7900-4763-8ca0-62046992b542",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_pkoTQJqmxASXlVKSnmIb0711",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "0ed74217-bc72-461b-a874-d00c81f3ef48",
+    "object": "chat.completion",
+    "created": 1798107295,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "林晓，你的申请 AP-1001 已批准，C 资料库只读权限已生效。\n\n访问方式：登录内网门户，进入“我的资料库”，就能看到 C 资料库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 44,
+     "total_tokens": 899,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ],
+  "读回检查点，接着办/0": [
+   {
+    "id": "2a878fee-0524-45bc-a3f5-65bd72054d82",
+    "object": "chat.completion",
+    "created": 1798107294,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_r2IUuzxdL4lyJiG3zQr24081",
+         "type": "function",
+         "function": {
+          "name": "check_approval",
+          "arguments": "{\"application_id\": \"AP-1001\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 793,
+     "completion_tokens": 43,
+     "total_tokens": 836,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 153
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   },
+   {
+    "id": "322bf9ec-0038-4ad2-936f-cc5e0c949386",
+    "object": "chat.completion",
+    "created": 1798107295,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "AP-1001 已获批准，C 资料库的只读权限已经开通。\n\n访问方式：登录内网门户后，在“我的资料库”中打开 C 资料库即可。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 855,
+     "completion_tokens": 43,
+     "total_tokens": 898,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 215
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+   }
+  ]
+ }
+}
