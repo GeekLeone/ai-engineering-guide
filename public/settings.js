@@ -8,80 +8,90 @@ const store={
  set(k,v){try{localStorage.setItem(k,v)}catch{}},
  del(k){try{localStorage.removeItem(k)}catch{}}
 };
-const DEFAULTS={base:'https://api.deepseek.com',model:'deepseek-flash'};
-function config(){
- return {
-  key:store.get('llm-key')||'',
-  base:(store.get('llm-base')||DEFAULTS.base).replace(/\/+$/,''),
-  model:store.get('llm-model')||DEFAULTS.model
- };
+// 每家固定用它最便宜的对话模型，读者不用自己选。型号和价格会变，核对日期见 docs/development.md。
+// extra 是这家需要额外带上的参数，用来关掉思考模式：出选择题用不着，开着又慢又贵。
+const PROVIDERS=[
+ {id:'deepseek',name:'DeepSeek',base:'https://api.deepseek.com',model:'deepseek-flash',
+  keys:'https://platform.deepseek.com/api_keys',extra:{thinking:{type:'disabled'}}},
+ {id:'aliyun',name:'阿里云百炼（通义千问）',base:'https://dashscope.aliyuncs.com/compatible-mode/v1',model:'qwen-flash',
+  keys:'https://bailian.console.aliyun.com/cn-beijing/model/settings/api-key',extra:{enable_thinking:false}},
+ {id:'siliconflow',name:'硅基流动',base:'https://api.siliconflow.cn/v1',model:'Qwen/Qwen3.5-35B-A3B',
+  keys:'https://cloud.siliconflow.cn/account/ak',extra:{enable_thinking:false}}
+];
+const find=id=>PROVIDERS.find(p=>p.id===id)||PROVIDERS[0];
+function config(id=store.get('llm-provider')){
+ const p=find(id);
+ // llm-base-override 只给维护者本地调试用，界面上不提供。
+ return {provider:p.id,name:p.name,model:p.model,extra:p.extra,keys:p.keys,
+  base:(store.get('llm-base-override')||p.base).replace(/\/+$/,''),key:store.get('llm-key-'+p.id)||''};
 }
 function explain(status,detail){
- if(status===401)return '密钥无效，请检查后重新保存。';
- if(status===402)return '账户余额不足，请到模型服务的后台充值。';
+ if(status===401||status===403)return '密钥无效，请检查是不是这一家的密钥。';
+ if(status===402)return '账户余额不足，请到这家服务的后台充值。';
  if(status===429)return '请求太频繁，稍等一会儿再试。';
  return '模型服务返回错误 '+status+'。'+detail.slice(0,160);
 }
 // 发一次请求，返回模型回复的文字。出错时抛出一句读者看得懂的话。
 async function chat(messages,options={},use=config()){
  if(!use.key)throw new Error('还没有配置模型密钥。');
- const body={model:use.model,messages,...options};
- // DeepSeek 默认开着思考模式，回复慢而且温度不生效，这里关掉。
- if(use.base.includes('deepseek'))body.thinking={type:'disabled'};
  let response;
  try{
   response=await fetch(use.base+'/chat/completions',{
    method:'POST',
    headers:{'Content-Type':'application/json',Authorization:'Bearer '+use.key},
-   body:JSON.stringify(body)
+   body:JSON.stringify({model:use.model,messages,...options,...use.extra})
   });
  }catch{
-  throw new Error('连不上模型服务。请检查网络和接口地址；有些服务不允许网页直接调用。');
+  throw new Error('连不上模型服务，请检查网络后再试。');
  }
  if(!response.ok)throw new Error(explain(response.status,await response.text()));
  const reply=await response.json();
  return reply.choices?.[0]?.message?.content||'';
 }
-function refresh(){
- const c=config();
- $('key').value=c.key;$('base').value=c.base;$('model').value=c.model;
- $('open').dataset.ready=c.key?'yes':'no';
- $('open').title=c.key?'模型已配置':'还没有配置模型';
-}
 function note(text,kind){$('note').textContent=text;$('note').dataset.kind=kind||'';$('note').hidden=!text}
-function typed(){
- return {
-  key:$('key').value.trim(),
-  base:($('base').value.trim()||DEFAULTS.base).replace(/\/+$/,''),
-  model:$('model').value.trim()||DEFAULTS.model
- };
+function show(id){
+ const c=config(id);
+ $('provider').value=c.provider;
+ $('key').value=c.key;
+ $('model').textContent=c.model;
+ $('keys').href=c.keys;
 }
-function open(){refresh();note('');dialog.showModal()}
+function badge(){
+ const ready=!!config().key;
+ $('open').dataset.ready=ready?'yes':'no';
+ $('open').title=ready?'模型已配置':'还没有配置模型';
+}
+for(const p of PROVIDERS){const option=document.createElement('option');option.value=p.id;option.textContent=p.name;$('provider').append(option)}
+function open(){show(config().provider);note('');dialog.showModal()}
 $('open').onclick=open;
 $('close').onclick=()=>dialog.close();
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+$('provider').onchange=()=>{show($('provider').value);note('')};
 $('save').onclick=async()=>{
- const c=typed();
- if(!c.key){note('请先填密钥。','bad');return}
- note('正在连接模型……');
+ const use={...config($('provider').value),key:$('key').value.trim()};
+ if(!use.key){note('请先填密钥。','bad');return}
+ note('正在连接 '+use.name+'……');
  $('save').disabled=true;
  try{
-  await chat([{role:'user',content:'回复“好”。'}],{max_tokens:4},c);
+  // 用和出题一样的方式试一次：能连上、能按要求输出 JSON，才算配置成功。
+  const text=await chat([{role:'user',content:'请输出一个 JSON 对象，里面只有一个字段 ok，值为 true。'}],{max_tokens:40,response_format:{type:'json_object'}},use);
+  if(JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g,''))?.ok!==true)throw 0;
  }catch(error){
-  note(error.message,'bad');return;
+  note(error instanceof Error&&!(error instanceof SyntaxError)?error.message:'连上了，但这家的模型没有按要求输出，暂时不能用来出题。','bad');
+  return;
  }finally{$('save').disabled=false}
- store.set('llm-key',c.key);
- if(c.base!==DEFAULTS.base)store.set('llm-base',c.base);else store.del('llm-base');
- if(c.model!==DEFAULTS.model)store.set('llm-model',c.model);else store.del('llm-model');
- refresh();
+ store.set('llm-provider',use.provider);
+ store.set('llm-key-'+use.provider,use.key);
+ badge();
  note('连接成功，已保存。全站都会用这份配置。','good');
  document.dispatchEvent(new Event('llm-config'));
 };
 $('clear').onclick=()=>{
- store.del('llm-key');refresh();
- note('密钥已从这台设备上清除。','good');
+ store.del('llm-key-'+$('provider').value);
+ show($('provider').value);badge();
+ note('这一家的密钥已从这台设备上清除。','good');
  document.dispatchEvent(new Event('llm-config'));
 };
-refresh();
+badge();
 window.llm={config,chat,open};
 })();

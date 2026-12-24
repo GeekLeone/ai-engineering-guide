@@ -20,7 +20,7 @@ query.oninput=search;
 dialog.addEventListener('click',e=>{if(e.target===dialog&&e.clientX<dialog.getBoundingClientRect().left)dialog.close()});
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){toggle(false);menu.focus()}
- if(e.key==='/'&&!dialog.open&&!e.target.matches('input,textarea')){e.preventDefault();$('#search').click()}
+ if(e.key==='/'&&!document.querySelector('dialog[open]')&&!e.target.matches('input,textarea')){e.preventDefault();$('#search').click()}
 });
 if($('#filter')){
  const apply=()=>{
@@ -35,14 +35,8 @@ if($('#filter')){
  if(entry){entry.open=true;requestAnimationFrame(()=>entry.scrollIntoView())}
 }
 if($('article')){
- const article=$('article'),toc=$('#toc'),anchors=all('#toc a');
+ const toc=$('#toc'),anchors=all('#toc a');
  if(innerWidth<=970)toc.open=false;
- const saved=Number(localStorageSafe());
- function localStorageSafe(){try{return localStorage.getItem('reading-size')}catch{return null}}
- if(saved>=15&&saved<=25)article.style.fontSize=saved+'px';
- for(const id of ['plus','minus'])$('#'+id).onclick=()=>{
- const size=Math.min(25,Math.max(15,parseFloat(getComputedStyle(article).fontSize)+(id==='plus'?1:-1)));
- article.style.fontSize=size+'px';try{localStorage.setItem('reading-size',size)}catch{}};
  function track(){let current=anchors.filter(a=>$(a.hash).getBoundingClientRect().top<135).pop();anchors.forEach(a=>a.classList.toggle('current',a===current))}
  anchors.forEach(a=>a.onclick=()=>{if(innerWidth<=970)toc.open=false;$(a.hash).focus({preventScroll:true})});
  addEventListener('scroll',track,{passive:true});track();

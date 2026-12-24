@@ -43,7 +43,7 @@ const labels={courses:'先看每章要解决的问题。先修 P1–P3 和 01–
 <p id="empty" hidden>没有匹配的内容，试试更短的关键词。</p>
 {key==='labs'&&<>
 {lessons.map(l=><section class="path"><small>实验 {l.id}</small><h2>{l.short}</h2><p>{l.desc}</p><a class="link" href={online(l.id)}>在 Colab 运行 →</a><details><summary>核对示例输出</summary><pre>{l.output}</pre></details><a class="link" href={url(l.slug)+'#code'}>看源码与实验讲解 →</a></section>)}</>}
-{lesson&&<div class="reading"><aside><a href="./courses.html">← 课程目录</a><div class="fonts"><button id="minus" aria-label="减小字号">A−</button> 字号 <button id="plus" aria-label="增大字号">A+</button></div>
+{lesson&&<div class="reading"><aside><a href="./courses.html">← 课程目录</a>
 <details id="toc" open><summary>本章目录</summary>{lesson.headings.map((h,j)=><a href={'#s'+(j+1)}>{h}</a>)}{lesson.tutor&&<a href="#tutor">考考自己</a>}<a href="#code">完整源码</a></details></aside>
 <article><div class="opening"><div><small>{featured.includes(lesson)?"试读 · ":""}第 {lesson.id} 章　 ·　{lesson.topic}</small><h1>{lesson.title.split('，')[0]}，<br/>{lesson.title.split('，')[1]}</h1></div><img src={!featured.includes(lesson)?'./brand.svg':'./'+lesson.id+'.svg'} alt=""/></div>
 <div set:html={lesson.html}/>
@@ -61,10 +61,10 @@ const labels={courses:'先看每章要解决的问题。先修 P1–P3 和 01–
 <dialog aria-labelledby="label"><form method="dialog"><label id="label" for="query">搜索试读、面试题与课程</label><button aria-label="关闭">×</button></form><input id="query" type="search" placeholder="输入 RAG、工具、超时……"/><div id="results"></div></dialog>
 <script is:inline type="application/json" id="links" set:html={JSON.stringify([...lessons.map(l=>[l.title,url(l.slug),l.topic]),...questions.map(([id,s,type,q])=>[q,url(get(id).slug)+'#s'+s,type]),...catalog.map(x=>[x.主题,'./courses.html?chapter='+x.编号,x.进度+' '+x.知识范围])]).replaceAll('<','\\u003c')}/>
 <dialog id="settings" aria-labelledby="settings-title"><div class="head"><b id="settings-title">模型设置</b><button id="settings-close" aria-label="关闭" type="button">×</button></div>
-<p>课程里需要调用模型的地方，都用这一份配置，只用填一次。默认连 DeepSeek，换成别家兼容 OpenAI 接口的服务也可以。</p>
-<label for="settings-key">密钥</label><input id="settings-key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-..."/>
-<label for="settings-base">接口地址</label><input id="settings-base" type="url" spellcheck="false"/>
-<label for="settings-model">模型</label><input id="settings-model" spellcheck="false"/>
+<p>课程里需要调用模型的地方，都用这一份配置，只用填一次。</p>
+<label for="settings-provider">模型服务</label><select id="settings-provider"></select>
+<p class="fine">用的模型：<code id="settings-model"></code>，是这一家最便宜的，够用了。</p>
+<label for="settings-key">密钥　<a id="settings-keys" class="link" target="_blank" rel="noopener">去这一家申请 ↗</a></label><input id="settings-key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-..."/>
 <p id="settings-note" role="status" hidden></p>
 <div class="keys"><button id="settings-save" class="btn" type="button">保存并测试</button><button id="settings-clear" class="link" type="button">清除密钥</button></div>
 <p class="fine">密钥只保存在这台设备的浏览器里，请求由浏览器直接发给模型服务，不经过本站。在公用电脑上用完请清除。</p></dialog>

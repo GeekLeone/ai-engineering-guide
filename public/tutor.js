@@ -12,7 +12,7 @@ const saveKey='tutor-quiz-'+data.id;
 const fresh=()=>({levels:data.skills.map(()=>0),misses:data.skills.map(()=>0),asked:data.skills.map(()=>[]),count:0,finals:0,finalSkills:null,followup:null,current:null,done:false});
 let state=fresh();
 try{const saved=JSON.parse(localStorage.getItem(saveKey));if(saved&&saved.levels?.length===data.skills.length)state=saved}catch{}
-let loading=false,problem='';
+let loading=false,problem='',ahead=null;
 const save=()=>{try{localStorage.setItem(saveKey,JSON.stringify(state))}catch{}};
 
 // 下一题考哪项能力、多难。
@@ -54,10 +54,14 @@ async function ask(step){
 async function next(){
  if(loading||state.done)return;
  if(!window.llm.config().key){render();return}
- const step=plan();
+ // 上一题答完时已经在后台要了下一题，这里直接取，省掉等待。
+ const waiting=ahead;ahead=null;
+ const step=waiting?waiting.step:plan();
  loading=true;problem='';state.current=null;render();
  try{
-  state.current=await ask(step);
+  let q=null;
+  if(waiting)try{q=await waiting.promise}catch{}
+  state.current=q||await ask(step);
   state.count++;
   state.asked[step.skill].push(state.current.question);
   state.followup=null;
@@ -86,6 +90,11 @@ function pick(index){
   }
  }
  save();render();
+ if(q.closed&&!state.done){
+  const step=plan(),promise=ask(step);
+  promise.catch(()=>{});
+  ahead={step,promise};
+ }
 }
 
 function progress(){
@@ -164,11 +173,19 @@ function card(){
   line.append(el('b','','正确答案是 '+LETTERS[q.answer]+'。'),q.why[q.answer]);
   notes.append(line);
  }
+ if(q.closed){
+  const rest=[0,1,2,3].filter(i=>i!==q.answer&&!q.picked.includes(i));
+  if(rest.length){
+   const more=el('details','');more.append(el('summary','','其余选项为什么不对'));
+   for(const i of rest){const line=el('p','');line.append(el('b','',LETTERS[i]+'　'),q.why[i]);more.append(line)}
+   notes.append(more);
+  }
+ }
  wrap.append(notes);
  if(!q.closed||!state.done){
   // 模型偶尔会出有毛病的题，给读者一个不扣分的出口。
   const skip=el('button','link skip','这题有问题，换一道');skip.type='button';
-  skip.onclick=()=>{if(!q.closed)state.followup=null;next()};
+  skip.onclick=()=>{if(!q.closed){state.followup=null;ahead=null}next()};
   wrap.append(skip);
  }
  if(q.closed){
@@ -184,7 +201,7 @@ function render(){
  $('card').replaceChildren(view);
  $('reset').hidden=!state.count;
 }
-$('reset').onclick=()=>{state=fresh();problem='';try{localStorage.removeItem(saveKey)}catch{}render()};
-document.addEventListener('llm-config',render);
+$('reset').onclick=()=>{state=fresh();problem='';ahead=null;try{localStorage.removeItem(saveKey)}catch{}render()};
+document.addEventListener('llm-config',()=>{ahead=null;render()});
 render();
 })();

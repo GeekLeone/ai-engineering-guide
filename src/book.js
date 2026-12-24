@@ -5,11 +5,12 @@ import python from 'highlight.js/lib/languages/python';
 import catalog from './content/catalog.json';
 hl.registerLanguage('python',python);
 export {catalog};
-const read = file => readFileSync(file,'utf8');
+// Windows 上检出的文件是 CRLF 换行，统一成 LF，否则章末导航切不掉、会带着失效链接进页面。
+const read = file => readFileSync(file,'utf8').replaceAll('\r\n','\n');
 // 有陪练材料的章节，把通用规则和本章材料拼成一份系统提示词。
 const tutorFor = (file,headings) => {
  if(!existsSync('src/content/tutor/'+file+'.md'))return null;
- const material=read('src/content/tutor/'+file+'.md').replaceAll('\r','');
+ const material=read('src/content/tutor/'+file+'.md');
  const skills=[...material.matchAll(/^### \d+\. (.+)\n\n正文小节：(.+)$/gm)].map(([,name,section])=>({name,section,anchor:headings.indexOf(section)+1}));
  for(const s of skills)if(!s.anchor)throw new Error(file+' 的陪练材料里，找不到正文小节：'+s.section);
  return {skills,system:read('src/content/tutor/skill.md').replace(/<!--[\s\S]*?-->\s*/,'')+'\n\n'+material};
