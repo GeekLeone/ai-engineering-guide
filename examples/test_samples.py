@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import ch07 as r
+import ch08 as t8
 import ch09 as a
 import ch14 as w
 
@@ -56,6 +57,38 @@ class Grounding(unittest.TestCase):
     def test_deliver(self):
         self.assertIn("转给人事", r.deliver(r.SAMPLES[1][1], r.MATERIALS))
         self.assertIn("10 天", r.deliver(r.SAMPLES[0][1], r.MATERIALS))
+
+
+class Tools(unittest.TestCase):
+    def run_calls(self, index, employee="E1001"):
+        log = []
+        messages = t8.execute({"employee_id": employee}, t8.PROPOSALS[index][1], log)
+        return [__import__("json").loads(m["content"]) for m in messages], log
+
+    def test_own_ticket(self):
+        results, log = self.run_calls(0)
+        self.assertTrue(results[0]["ok"])
+        self.assertEqual(log[0]["tool"], "get_ticket")
+
+    def test_made_up_arguments(self):
+        self.assertEqual(self.run_calls(1)[0][0]["error"], "bad_argument")
+        self.assertEqual(self.run_calls(2)[0][0]["error"], "not_found")
+
+    def test_other_persons_ticket(self):
+        self.assertEqual(self.run_calls(3)[0][0]["error"], "not_found")
+        self.assertTrue(self.run_calls(3, "E2002")[0][0]["ok"])
+
+    def test_every_call_gets_a_result(self):
+        results, log = self.run_calls(4)
+        self.assertEqual(len(results), 2)
+        self.assertEqual(len(log), 2)
+
+    def test_unknown_tool_and_bad_json(self):
+        calls = [{"id": "a", "function": {"name": "reset_password", "arguments": "{}"}},
+                 {"id": "b", "function": {"name": "get_ticket", "arguments": "{oops"}}]
+        messages = t8.execute({"employee_id": "E1001"}, calls, [])
+        self.assertIn("unknown_tool", messages[0]["content"])
+        self.assertIn("bad_argument", messages[1]["content"])
 
 
 class Loop(unittest.TestCase):

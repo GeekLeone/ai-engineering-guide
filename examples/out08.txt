@@ -1,0 +1,31 @@
+当前登录：林晓（E1001）
+
+员工说：帮我查一下工单 T-1042 到哪一步了
+　模型提议：get_ticket({"ticket_id": "T-1042"})
+　程序返回：{"ok": true, "ticket": {"id": "T-1042", "title": "笔记本无法开机", "status": "处理中", "assignee": "周婷", "updated": "2026-12-23"}}
+
+员工说：帮我查一下我昨天提的那个工单到哪了
+　模型提议：get_ticket({"ticket_id": "T-?"})
+　程序返回：{"ok": false, "error": "bad_argument", "message": "工单号的格式是 T- 加四位数字。员工没有提供工单号时，请向员工询问，不要猜。"}
+
+员工说：帮我查一下我昨天提的那个工单到哪了（另一遍）
+　模型提议：get_ticket({"ticket_id": "T-1001"})
+　程序返回：{"ok": false, "error": "not_found", "message": "在当前员工名下没有找到工单 T-1001，请让员工核对工单号。"}
+
+员工说：帮我查一下工单 T-2001 到哪一步了（这张是王磊的）
+　模型提议：get_ticket({"ticket_id": "T-2001"})
+　程序返回：{"ok": false, "error": "not_found", "message": "在当前员工名下没有找到工单 T-2001，请让员工核对工单号。"}
+
+员工说：T-1042 和 T-1043 分别到哪一步了？
+　模型提议：get_ticket({"ticket_id": "T-1042"})
+　程序返回：{"ok": true, "ticket": {"id": "T-1042", "title": "笔记本无法开机", "status": "处理中", "assignee": "周婷", "updated": "2026-12-23"}}
+　模型提议：get_ticket({"ticket_id": "T-1043"})
+　程序返回：{"ok": true, "ticket": {"id": "T-1043", "title": "申请安装绘图软件", "status": "待审批", "assignee": "信息安全部", "updated": "2026-12-22"}}
+
+执行日志（判断“到底查没查”，看的是这个）：
+　E1001　get_ticket　{"ticket_id": "T-1042"}　成功
+　E1001　get_ticket　{"ticket_id": "T-?"}　失败
+　E1001　get_ticket　{"ticket_id": "T-1001"}　失败
+　E1001　get_ticket　{"ticket_id": "T-2001"}　失败
+　E1001　get_ticket　{"ticket_id": "T-1042"}　成功
+　E1001　get_ticket　{"ticket_id": "T-1043"}　成功
