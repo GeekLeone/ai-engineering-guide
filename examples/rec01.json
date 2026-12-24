@@ -1,0 +1,702 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "calls": [
+  {
+   "id": "d67031d7-54ca-4c7a-b404-2f7e39fc790a",
+   "object": "chat.completion",
+   "created": 1798101956,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "林然你好！市场部工号 1024，我记下了。有什么需要我帮忙的吗？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 22,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 17
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "112db307-dddb-4c96-9579-bb54b17a7232",
+   "object": "chat.completion",
+   "created": 1798101957,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你好！我无法直接查看你的工号信息，因为这属于个人隐私数据，我也没有权限访问你所在公司的员工系统。\n\n不过，你可以通过以下方式查询自己的工号：\n\n1. **查看员工证/工牌**：通常工号会印在工牌上\n2. **登录公司内部系统**：如HR系统、OA系统、企业微信/钉钉等\n3. **查看工资条或劳动合同**：这些文件上一般会标注工号\n4. **询问HR或直属领导**：直接向人力资源部门查询\n5. **查看公司邮箱签名**：有些公司会在邮件签名中标注工号\n\n如果你是在某个特定平台（比如某公司的客服系统）需要工号，建议你查看该平台的个人中心或联系平台客服。\n\n有什么其他我可以帮你的吗？😊"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 173,
+    "total_tokens": 182,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 9
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f3f31308-8d0b-43cf-9216-2b9c690c1cd5",
+   "object": "chat.completion",
+   "created": 1798101959,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你的工号是 **1024**。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 48,
+    "completion_tokens": 9,
+    "total_tokens": 57,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 48
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "82c57356-9f5d-4723-91dd-c46867038804",
+   "object": "chat.completion",
+   "created": 1798101959,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "《春行》\n云过千山绿未匀，风扶杨柳醉摇金。\n忽闻陌上啼莺早，一树桃花撞破春。\n\n注：我的创作思路是捕捉早春的灵动与生机。首句“绿未匀”写初春草色若隐若现，次句“醉摇金”拟人化新柳在风中摇曳。转句以莺啼破静，结句“撞破春”用通感手法，将桃花绽放的视觉冲击转化为听觉动态，赋予春天蓬勃的爆发力，使四句诗形成由静至动、由隐至显的春日画卷。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 12,
+    "completion_tokens": 136,
+    "total_tokens": 148,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 12
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2e48e3e9-0bf8-4e6a-b3fd-bc80806112ea",
+   "object": "chat.completion",
+   "created": 1798101962,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "抱歉，我只能协助处理账号、权限、办公设备和网络相关的问题，写诗这类请求帮不上忙。如果你有 IT 方面的问题，欢迎随时问我。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 48,
+    "completion_tokens": 34,
+    "total_tokens": 82,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 48
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a9428650-78c0-4734-ba16-ba0c0cfdeea8",
+   "object": "chat.completion",
+   "created": 1798101962,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "林然你好，请先确认电脑的 Wi-Fi 是否已开启，并尝试重新连接公司网络（可先忘记该网络再重连）。如果仍连不上，请告诉我电脑屏幕上显示的报错信息，我帮你进一步排查。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 51,
+    "total_tokens": 112,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e87a9f2e-d401-4941-9916-09d0f52ee762",
+   "object": "chat.completion",
+   "created": 1798101963,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "请告诉我电脑上显示的具体报错信息（比如“无法连接到此网络”或需要认证等），以及你所在楼层和工位号，我帮你判断是账号权限还是网络覆盖问题。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 122,
+    "completion_tokens": 42,
+    "total_tokens": 164,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 122
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "711afa73-0552-4364-98c8-7ce4c2def42e",
+   "object": "chat.completion",
+   "created": 1798101964,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "手机热点能上网说明电脑网卡正常，问题多半出在公司 Wi-Fi 的认证或覆盖上。请把电脑上的具体报错信息发给我，并告知楼层和工位号，我来帮你排查。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 174,
+    "completion_tokens": 46,
+    "total_tokens": 220,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e6f87184-3182-43dd-8f9c-c88134a6e607",
+   "object": "chat.completion",
+   "created": 1798101965,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "请先联系市场部所在楼层的 IT 现场支持，或拨打服务台电话报修，并提供工号 1024、楼层和工位号。若确认是网络覆盖问题，会转给网络组处理。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 230,
+    "completion_tokens": 48,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 230
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "46ecc9b7-3aa4-4888-be3d-85a14b263168",
+   "object": "chat.completion",
+   "created": 1798101966,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "“无法获取 IP 地址”通常是 DHCP 分配失败或该区域网络异常，建议先换一个 Wi-Fi 接入点试试。若仍不行，请报修时说明此报错、工号 1024 及楼层工位号，让网络组排查。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 292,
+    "completion_tokens": 59,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6807c24c-212b-460a-9935-39f762d1d2e5",
+   "object": "chat.completion",
+   "created": 1798101967,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "好的，试完如果还有问题，随时把结果和报错信息告诉我。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 362,
+    "completion_tokens": 17,
+    "total_tokens": 379,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 234
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "85448c37-325c-41ba-9273-845163947cdf",
+   "object": "chat.completion",
+   "created": 1798101967,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你叫林然，在市场部，工号 1024。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 391,
+    "completion_tokens": 14,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 135
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "53c61b76-7e41-4a7e-b49f-35cee1284d79",
+   "object": "chat.completion",
+   "created": 1798101968,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "抱歉，我这边看不到你的姓名和部门信息，只能处理账号、权限、办公设备和网络相关的问题。如果需要确认身份信息，建议联系 HR 或你的直属主管。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 149,
+    "completion_tokens": 37,
+    "total_tokens": 186,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 149
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "chunks": [
+    [
+     0.26,
+     "可以先"
+    ],
+    [
+     0.36,
+     "检查"
+    ],
+    [
+     0.38,
+     "："
+    ],
+    [
+     0.4,
+     "Wi"
+    ],
+    [
+     0.4,
+     "-Fi"
+    ],
+    [
+     0.4,
+     " "
+    ],
+    [
+     0.42,
+     "是否"
+    ],
+    [
+     0.42,
+     "连"
+    ],
+    [
+     0.44,
+     "的是"
+    ],
+    [
+     0.46,
+     "公司"
+    ],
+    [
+     0.46,
+     "网络"
+    ],
+    [
+     0.47,
+     "（"
+    ],
+    [
+     0.47,
+     "不是"
+    ],
+    [
+     0.49,
+     "访"
+    ],
+    [
+     0.51,
+     "客"
+    ],
+    [
+     0.51,
+     "网络"
+    ],
+    [
+     0.51,
+     "）、"
+    ],
+    [
+     0.53,
+     "密码"
+    ],
+    [
+     0.55,
+     "是否正确"
+    ],
+    [
+     0.56,
+     "，"
+    ],
+    [
+     0.58,
+     "以及"
+    ],
+    [
+     0.58,
+     "飞行"
+    ],
+    [
+     0.6,
+     "模式"
+    ],
+    [
+     0.6,
+     "或"
+    ],
+    [
+     0.62,
+     "无线"
+    ],
+    [
+     0.62,
+     "开关"
+    ],
+    [
+     0.64,
+     "是否"
+    ],
+    [
+     0.64,
+     "关闭"
+    ],
+    [
+     0.64,
+     "。"
+    ],
+    [
+     0.64,
+     "再"
+    ],
+    [
+     0.65,
+     "确认"
+    ],
+    [
+     0.67,
+     "电脑"
+    ],
+    [
+     0.67,
+     "是否"
+    ],
+    [
+     0.69,
+     "离"
+    ],
+    [
+     0.71,
+     "路由器"
+    ],
+    [
+     0.72,
+     "太"
+    ],
+    [
+     0.72,
+     "远"
+    ],
+    [
+     0.74,
+     "，"
+    ],
+    [
+     0.76,
+     "并"
+    ],
+    [
+     0.78,
+     "尝试"
+    ],
+    [
+     0.8,
+     "重启"
+    ],
+    [
+     0.8,
+     " Wi"
+    ],
+    [
+     0.81,
+     "-Fi"
+    ],
+    [
+     0.81,
+     " "
+    ],
+    [
+     0.81,
+     "或"
+    ],
+    [
+     0.83,
+     "电脑"
+    ],
+    [
+     0.85,
+     "。"
+    ],
+    [
+     0.85,
+     "若"
+    ],
+    [
+     0.87,
+     "仍"
+    ],
+    [
+     0.89,
+     "连"
+    ],
+    [
+     0.91,
+     "不上"
+    ],
+    [
+     0.91,
+     "，"
+    ],
+    [
+     0.91,
+     "请"
+    ],
+    [
+     0.92,
+     "把"
+    ],
+    [
+     0.92,
+     "报"
+    ],
+    [
+     0.94,
+     "错"
+    ],
+    [
+     0.94,
+     "信息"
+    ],
+    [
+     0.96,
+     "发"
+    ],
+    [
+     0.96,
+     "给我"
+    ],
+    [
+     0.98,
+     "，"
+    ],
+    [
+     0.98,
+     "我"
+    ],
+    [
+     1.0,
+     "帮你"
+    ],
+    [
+     1.0,
+     "判断"
+    ],
+    [
+     1.01,
+     "是否需要"
+    ],
+    [
+     1.03,
+     "报"
+    ],
+    [
+     1.05,
+     "修"
+    ],
+    [
+     1.07,
+     "。"
+    ]
+   ]
+  },
+  {
+   "error": 401,
+   "body": "{\"error\":{\"message\":\"Authentication Fails, Your api key: ****rong is invalid (request_id: c6690f9f-1c6f-44ee-b4e5-0a4bf1812d8e)\",\"type\":\"authentication_error\",\"param\":null,\"code\":\"authentication_error\"}}"
+  },
+  {
+   "error": 400,
+   "body": "{\"error\":{\"message\":\"Invalid temperature value, the valid range of temperature is [0, 2] (request_id: 51e77d54-62fa-450b-b286-0472f4c0d90e)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}"
+  }
+ ]
+}

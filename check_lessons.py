@@ -20,7 +20,9 @@ for p in [Path("README.md"), Path("diagnosis.md"), *Path("src/content").glob("ch
     note = json.loads(Path("notebooks", p.stem+".ipynb").read_text(encoding="utf8"))
     cell = note["cells"][1]
     expected = ''.join(cell['outputs'][0]['text'])
-    assert expected.strip() in text, p
+    # 输出可以分几段贴在正文的不同小节里，但每一段都要原样出现
+    for part in expected.strip().split('\n\n'):
+        assert part in text, (p, part[:30])
     assert Path('examples',p.stem.replace('ch','out')+'.txt').read_text(encoding="utf8")==expected
     assert subprocess.check_output([sys.executable, '-X','utf8', 'examples/'+p.stem+'.py']).decode().replace('\r\n','\n')==expected
     log = io.StringIO()
