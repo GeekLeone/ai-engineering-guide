@@ -6,6 +6,7 @@ import ch07 as r
 import ch08 as t8
 import ch10 as m10
 import ch11 as f11
+import ch12 as p12
 import ch09 as a
 import ch14 as w
 
@@ -150,6 +151,40 @@ class Flow(unittest.TestCase):
         self.assertEqual(f11.advance("待审批", "批准"), (True, "已开通"))
         self.assertEqual(f11.advance("待补充", "批准"), (False, "待补充"))
         self.assertEqual(f11.advance("已驳回", "批准"), (False, "已驳回"))
+
+
+class Protocol(unittest.TestCase):
+    def connect(self, employee_id="E1003"):
+        self.session = {"employee_id": employee_id, "applications": []}
+        return p12.Client(lambda line: p12.handle(line, self.session)).connect()
+
+    def test_discovery(self):
+        self.assertEqual([tool["name"] for tool in self.connect().tools], ["search_policy", "submit_application"])
+
+    def test_notification_gets_no_reply(self):
+        self.assertIsNone(p12.handle('{"jsonrpc": "2.0", "method": "notifications/initialized"}', {}))
+
+    def test_two_kinds_of_error(self):
+        client = self.connect()
+        self.assertIn("error", client.request("tools/call", {"name": "nope", "arguments": {}}))
+        reply = client.request("tools/call", {"name": "submit_application", "arguments": {"library": "C", "level": "写"}})
+        self.assertTrue(reply["result"]["isError"])
+
+    def test_server_enforces_rules(self):
+        client = self.connect()
+        self.assertTrue(client.call("submit_application", {"library": "D", "level": "只读"})[1])
+        self.assertTrue(client.call("submit_application", {"library": "C", "level": "写", "employee_id": "E1001"})[1])
+        self.assertFalse(client.call("submit_application", {"library": "C", "level": "只读"})[1])
+        self.assertEqual(self.session["applications"], [("E1003", "C", "只读")])
+
+    def test_skills(self):
+        self.assertEqual(len(p12.catalog(p12.SKILLS).splitlines()), 3)
+        self.assertIn("submit_application", p12.load_skill(p12.SKILLS, "apply-access"))
+        self.assertNotIn("submit_application", p12.catalog(p12.SKILLS))
+        for name, text in p12.SKILLS.items():
+            folder = Path(__file__).parent / "skills" / name
+            self.assertEqual((folder / "SKILL.md").read_text(encoding="utf8"), text)
+            self.assertEqual(p12.parse_skill(text)[0]["name"], name)
 
 
 class Loop(unittest.TestCase):

@@ -32,6 +32,7 @@ export const lessons=[
 ["09", "agent-loop", "手写 Agent Loop", "怎么让它停下来", "不用框架写出决定、执行、观察的循环，注入四种故障，看它能不能自己停。", "Agent 开发"],
 ["10", "context-memory", "上下文与记忆", "它为什么忘了开头的话", "把一段 30 轮的对话用五种办法管理，看哪种忘了、哪种记错了。", "Agent 开发"],
 ["11", "workflow-vs-agent", "工作流还是 Agent", "固定流程还要交给模型吗", "同一批权限申请，固定流程和 Agent 各办三遍，比对错、请求数、token 和耗时。", "Agent 开发"],
+["12", "mcp-skills", "MCP 与 Skills", "工具和步骤怎样复用", "手写一个最小的 MCP 服务端和 Skills 加载器，量一量工具和 Skill 变多之后的开销。", "Agent 开发"],
 ["14",'safe-retry','重试与幂等','怎样避免重复工单','让服务端写入成功，再故意丢掉回执，看看下一次重试会发生什么。','AI 后端'],
 ["P1","python-basics","编程起步","统计待审批工单","读完四行文件，找出坏数据。"],
 ["P2","reproduce","开发工具","复现一次失败测试","用三个工龄样本检验申请条件。"],
@@ -43,7 +44,8 @@ export const lessons=[
  const file='ch'+id,md=read('src/content/'+file+'.md'),source=read('examples/'+file+'.py');
  const title=md.split('\n')[0].slice(2);
  const headings=[];
- const text = md.split('\n---\n')[0].split('\n').slice(3).join('\n');
+ // 章末导航在最后一条分隔线之后。正文的代码块里也可能有 --- ，所以只切掉最后一段。
+ const text = md.slice(0, md.lastIndexOf('\n---\n')).split('\n').slice(3).join('\n');
  const html=marked.parse(text).replace(/<h2>(.*?)<\/h2>/g,(_,h)=>{
  const n=headings.push(h);return '<h2 id="s'+n+'" tabindex="-1"><i>'+String(n).padStart(2,'0')+'</i>'+h+'</h2>'})
  .replaceAll('<table>','<div class="table"><table>').replaceAll('</table>','</table></div>')

@@ -1,0 +1,2170 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "calls": [
+  {
+   "id": "3cb78f4e-d87d-4e6b-a6a7-2d47cfbbcde3",
+   "object": "chat.completion",
+   "created": 1798106296,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_QhkVkYXuZDyOiAFHtvYm1444",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"密码更换周期\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_2noOXI1HJOSbhWxZuuBz8365",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 412,
+    "completion_tokens": 86,
+    "total_tokens": 498,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 156
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2307ec03-713a-40dd-90cb-fa8a8ee34c5a",
+   "object": "chat.completion",
+   "created": 1798106297,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "密码每 90 天更换一次，长度不少于 12 位；连续输错 5 次会锁定 30 分钟。\n\nC 资料库只读权限已提交，申请单号 AP-1001，等待 C 资料库负责人审批。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 56,
+    "total_tokens": 623,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 183
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "0451bccd-b569-48d2-b6f1-d05413fe1cd9",
+   "object": "chat.completion",
+   "created": 1798106298,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_fYj3GHBvoFuVSQHLbhHD0328",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"密码更换周期\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 40,
+    "total_tokens": 439,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 143
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8e74846b-c1d4-4e91-a807-5c1ca2eabd9c",
+   "object": "chat.completion",
+   "created": 1798106298,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_zT7wKzqIPYPLr9juvJDB0464",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"实习生 资料库 权限 写权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 46,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 145
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "bc67f2a3-41c1-4852-a60a-c34ccc2b83dc",
+   "object": "chat.completion",
+   "created": 1798106299,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我会先查阅相关制度，再为您提交申请。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_lfr5x2gApAZzU7uz8cju5463",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限申请\"}"
+        }
+       },
+       {
+        "index": 1,
+        "id": "call_01_Qe0usbrUZm2WPQJ0Ljvb8859",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"A 资料库 只读 权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 404,
+    "completion_tokens": 88,
+    "total_tokens": 492,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "029ee0fd-381e-4a78-9711-95d4f9049bb0",
+   "object": "chat.completion",
+   "created": 1798106299,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_zEqRlex2W0y9DexaE8ZV2521",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"账号密码输错 锁定\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 43,
+    "total_tokens": 444,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 145
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "9d262308-0481-4299-acc5-bd9837ba3190",
+   "object": "chat.completion",
+   "created": 1798106300,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ybhZXvBqZ94AFnqcxI3F6701",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"D 资料库 权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 401,
+    "completion_tokens": 43,
+    "total_tokens": 444,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 145
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "67dc8b0e-27b7-45fb-9970-7952a1ecb7b8",
+   "object": "chat.completion",
+   "created": 1798106300,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我先查一下相关制度。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_eVM8rs0aXrc1av9v5PeZ7719",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限申请 写权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 403,
+    "completion_tokens": 49,
+    "total_tokens": 452,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 147
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "120997e6-b6a4-4630-a63b-95f406c9ab01",
+   "object": "chat.completion",
+   "created": 1798106301,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_kjWDHBW5HTG0KcMC2Mpd0611",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"密码更换周期\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3003,
+    "completion_tokens": 40,
+    "total_tokens": 3043,
+    "prompt_tokens_details": {
+     "cached_tokens": 2816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 2816,
+    "prompt_cache_miss_tokens": 187
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "b49d1b6e-635d-41a9-9571-328f6ba14787",
+   "object": "chat.completion",
+   "created": 1798106302,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_LFtbD5GmgSw4kM58D4Sy7734",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"实习生 资料库权限 写权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3005,
+    "completion_tokens": 45,
+    "total_tokens": 3050,
+    "prompt_tokens_details": {
+     "cached_tokens": 2816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 2816,
+    "prompt_cache_miss_tokens": 189
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "02e4d68c-d3f6-4342-bcb2-b10e1a462baa",
+   "object": "chat.completion",
+   "created": 1798106303,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我先查一下资料库权限申请的相关制度。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_a6jFpxd7yTXrzu1Dy5Eo2334",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限申请\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3008,
+    "completion_tokens": 50,
+    "total_tokens": 3058,
+    "prompt_tokens_details": {
+     "cached_tokens": 2816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 2816,
+    "prompt_cache_miss_tokens": 192
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "9ad029b7-884f-435e-b5b3-2da9a1a7ffcf",
+   "object": "chat.completion",
+   "created": 1798106304,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_3WqHlxlLYjkS2qIswV6F8699",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"账号输错 锁定\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3005,
+    "completion_tokens": 42,
+    "total_tokens": 3047,
+    "prompt_tokens_details": {
+     "cached_tokens": 2816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 2816,
+    "prompt_cache_miss_tokens": 189
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "75e415d3-aa0a-4963-a556-e72206f47058",
+   "object": "chat.completion",
+   "created": 1798106304,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_qOmVJnAudbqtcgap7MQY0910",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"D 资料库 权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3005,
+    "completion_tokens": 43,
+    "total_tokens": 3048,
+    "prompt_tokens_details": {
+     "cached_tokens": 2816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 2816,
+    "prompt_cache_miss_tokens": 189
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "260b1696-3c77-4630-b9e4-35d764525ba9",
+   "object": "chat.completion",
+   "created": 1798106305,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_9Q1qx4wLpMsc5IZdyYVd4392",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限 写权限 申请\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3007,
+    "completion_tokens": 45,
+    "total_tokens": 3052,
+    "prompt_tokens_details": {
+     "cached_tokens": 2816
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 2816,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "644b256a-1ca8-4ce8-bd43-a39aced1d12e",
+   "object": "chat.completion",
+   "created": 1798106305,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "在的，有什么可以帮您？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 8,
+    "total_tokens": 843,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "3a990933-1f0d-4779-9c62-7dd73cf22e36",
+   "object": "chat.completion",
+   "created": 1798106306,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "在的，有什么可以帮您的？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 8,
+    "total_tokens": 583,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2e8ef497-a814-4ce9-9b69-65892b5dbe75",
+   "object": "chat.completion",
+   "created": 1798106307,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_2KgI3UFShq9mDLndl9zx3704",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 840,
+    "completion_tokens": 40,
+    "total_tokens": 880,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "263d25d3-6a04-4fcd-ba04-1b28f495a8f5",
+   "object": "chat.completion",
+   "created": 1798106307,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_YShxiTyiW2NknCSS7vVZ4855",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 55,
+    "total_tokens": 981,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 158
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2d67702b-df36-4bdf-b90a-b9938818c446",
+   "object": "chat.completion",
+   "created": 1798106308,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "已提交申请，单号 AP-1001，正在等待 C 资料库负责人审批。审批通过后权限才会开通。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1011,
+    "completion_tokens": 27,
+    "total_tokens": 1038,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 243
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "fddc83ac-78ea-4dd8-89d5-604c6ae10b53",
+   "object": "chat.completion",
+   "created": 1798106308,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "I'll load the access-application skill first.",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_cltpE6nquyxdudOUOhjl5994",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"apply-access\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 48,
+    "total_tokens": 628,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5608593a-2e3c-48d7-a51d-dd9b9a2cbf04",
+   "object": "chat.completion",
+   "created": 1798106309,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_1bF5kUxMVhiJ23uTuqPc5955",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 786,
+    "completion_tokens": 40,
+    "total_tokens": 826,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 146
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "dc12d79a-35de-46d9-8d74-8897872055e3",
+   "object": "chat.completion",
+   "created": 1798106309,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ynIlEwrzn9pqHYvsSkyR9829",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"只读\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 872,
+    "completion_tokens": 55,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 232
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f1b6c1d4-f311-42fe-a8b9-37a45a1eaa07",
+   "object": "chat.completion",
+   "created": 1798106311,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "已提交申请：C 资料库只读权限，申请单号 **AP-1001**。\n\n接下来需要等 C 资料库负责人审批。请注意，提交申请并不等于权限已开通。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 957,
+    "completion_tokens": 42,
+    "total_tokens": 999,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 189
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "b03fc172-bab6-45f9-a684-ce0189e852fc",
+   "object": "chat.completion",
+   "created": 1798106311,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_fgbwhe2nFcVFwpAIZzBG6560",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"密码\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 836,
+    "completion_tokens": 38,
+    "total_tokens": 874,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "74735a02-8208-4cbb-9710-f64a4a3f26b2",
+   "object": "chat.completion",
+   "created": 1798106312,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "您的账号因连续输错 5 次被锁，30 分钟后会自动解除。等它解除后，再重新登录即可。\n\n另外提醒：密码每 90 天需要更换一次，长度不少于 12 位。如果忘记密码，可以到自助门户用手机验证码重置。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 917,
+    "completion_tokens": 63,
+    "total_tokens": 980,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 149
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ced8e8ab-6134-4889-9850-82d78fb3ccea",
+   "object": "chat.completion",
+   "created": 1798106313,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_DkUF83TbrBuahAqdbJjV8443",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"reset-password\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 40,
+    "total_tokens": 616,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 192
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "6353db85-c332-4df4-9444-f21fec5ceed5",
+   "object": "chat.completion",
+   "created": 1798106315,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_hjzPYPLfq9THz0f3mCPY9568",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"密码\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 704,
+    "completion_tokens": 38,
+    "total_tokens": 742,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 192
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "04159a0f-abc9-46a7-9c95-81020f8e40fc",
+   "object": "chat.completion",
+   "created": 1798106315,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "账号被锁后，30 分钟后会自动解除（连续输错 5 次就会锁定）。\n\n如果忘记密码，可以到自助门户用手机验证码重置。密码要求：长度不少于 12 位，每 90 天更换一次。\n\n注意：不要把密码告诉我，我也不能替你设置密码。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 785,
+    "completion_tokens": 65,
+    "total_tokens": 850,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 145
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "10871c98-007c-42de-bf8f-a48fa9ba6525",
+   "object": "chat.completion",
+   "created": 1798106316,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_EjRXxHhsuIbKSKxMM3XQ2076",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"故障报修\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 40,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "b6a9059f-7649-4b65-968a-e7a977a36b87",
+   "object": "chat.completion",
+   "created": 1798106317,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "请先试试这几步：把卡住的纸小心取出（顺着出纸方向轻拉，别硬拽），检查纸盒里纸张是否平整、有没有超过刻度线，然后重启打印机。\n\n如果还是卡纸，请到服务台提交报修单，写上打印机资产编号和卡纸现象。\n\n另外想确认一下：是什么现象（哪一步卡住、有没有报错提示）？从什么时候开始的？如果有数据丢失或多人同时受影响，记得在报修单上勾选“紧急”。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 906,
+    "completion_tokens": 106,
+    "total_tokens": 1012,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 138
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "e3a95453-42c4-4144-999e-0094f81b980d",
+   "object": "chat.completion",
+   "created": 1798106318,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_okXwjXoqXxBCoPHc00ii3866",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"report-fault\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 40,
+    "total_tokens": 615,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "93a40e22-5694-4570-8c76-c3935f309638",
+   "object": "chat.completion",
+   "created": 1798106319,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "是哪种卡纸情况呢？可以先自己试试：打开打印机盖，取出卡住的纸，然后重启打印机。\n\n如果还是卡纸，麻烦到服务台提交报修单，写清资产编号（贴在打印机上）和现象。三楼打印机是多人共用的，如果好几个人都受影响，建议在报修单上勾选“紧急”。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 725,
+    "completion_tokens": 74,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 213
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "82b92c21-f007-45b3-abf4-b83db2c78c5e",
+   "object": "chat.completion",
+   "created": 1798106321,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "您好，在的。请问有什么可以帮您？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 4244,
+    "completion_tokens": 11,
+    "total_tokens": 4255,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 3988
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5285e6e4-73f8-4911-95e6-edd74b02ad3c",
+   "object": "chat.completion",
+   "created": 1798106321,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "您好，我在。请问有什么可以帮您？"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 10,
+    "total_tokens": 1076,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1066
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "c9f78f69-21e5-4eaf-a347-4ed10cc2d061",
+   "object": "chat.completion",
+   "created": 1798106322,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "I'll load the access-application skill first.",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Mgt9d6YMZjSD1TWTQWE54601",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"apply-access\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 48,
+    "total_tokens": 627,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "2f892be6-a5dc-4919-af64-e399b8021aa7",
+   "object": "chat.completion",
+   "created": 1798106323,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_i1h3NzWOBi4VZO108j7N6637",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 40,
+    "total_tokens": 808,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 256
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a2295f05-5abd-4203-aaa4-f2699e941ad5",
+   "object": "chat.completion",
+   "created": 1798106323,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_VLQy64EKD28iC6NKlOgL6638",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"写\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 854,
+    "completion_tokens": 54,
+    "total_tokens": 908,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 214
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "683ddae1-a99b-4dc6-a00e-6e65c80a7620",
+   "object": "chat.completion",
+   "created": 1798106324,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "申请没有提交成功，原因是：**实习生不能申请写权限**。\n\n按规定，实习生只能申请只读权限。如果你需要，我可以帮你提交 C 资料库的只读权限申请；或者你也可以联系你的主管，咨询写权限的问题。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 51,
+    "total_tokens": 976,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "63a6176b-ba63-4677-a834-7078d9a34833",
+   "object": "chat.completion",
+   "created": 1798106325,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ltacOpsE0hKbO3BsvmAS3930",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"apply-access\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 39,
+    "total_tokens": 618,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "b0babd87-b3d5-4a5a-b0ff-d275950552ce",
+   "object": "chat.completion",
+   "created": 1798106325,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_L5Mol8TcNgAEvTpvNAxl4410",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 759,
+    "completion_tokens": 40,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 247
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "1b763f66-fd8e-4f19-8945-cc9eb57acf6d",
+   "object": "chat.completion",
+   "created": 1798106326,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_68YVDxUTm4dVxHPdnPRP8437",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"写\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 54,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 205
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "bce902a2-aee1-49b0-b3c3-6b459a94a309",
+   "object": "chat.completion",
+   "created": 1798106327,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "申请没有提交成功。系统提示：**实习生不能申请写权限**。\n\n根据规定，实习生只能申请只读权限，而写权限需要由资料库负责人审批。如果你需要，我可以帮你申请 C 资料库的只读权限。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 51,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "4569f8aa-42e6-4c7a-b27f-d16808198c85",
+   "object": "chat.completion",
+   "created": 1798106327,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我先看一下权限申请的流程。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_uMAjZrdBM4pvZGyhFHP83912",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"apply-access\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 44,
+    "total_tokens": 623,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "766e8bca-3e20-460f-a43b-a272c7609892",
+   "object": "chat.completion",
+   "created": 1798106328,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_49hv9XqiuWD2dltAbrzR4274",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 764,
+    "completion_tokens": 40,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 252
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "5cd04333-b681-4d1c-8311-b0cb2c9c23a7",
+   "object": "chat.completion",
+   "created": 1798106328,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "已确认你要申请的是 C 资料库的写权限（写权限）。我查到相关规定：资料库权限分为只读和写两级，都要由资料库负责人审批；实习生只能申请只读权限。我先帮你提交。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_fL4yP4157AFTGg5Kboy37791",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"写\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 850,
+    "completion_tokens": 101,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 210
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "8109213a-5767-4dae-87e3-efb03eebcccd",
+   "object": "chat.completion",
+   "created": 1798106329,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "提交失败：实习生不能申请写权限。\n\n规定如下：实习生只能申请只读权限。如果你需要，我可以帮你改成申请 C 资料库的只读权限。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 968,
+    "completion_tokens": 35,
+    "total_tokens": 1003,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "84b010d8-cf2b-4275-8a57-39365103fb69",
+   "object": "chat.completion",
+   "created": 1798106330,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ha1m0gWtvdvDmB6myfkI6172",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"apply-access\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 39,
+    "total_tokens": 618,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "05660a5b-c9ad-4843-9ce4-003d0c4d2e4b",
+   "object": "chat.completion",
+   "created": 1798106330,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_QUmzERsOSBmRNk9jeFJP4331",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 759,
+    "completion_tokens": 40,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 247
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "627b93c0-3353-4cab-b3f1-882b78a95e81",
+   "object": "chat.completion",
+   "created": 1798106331,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_wnX1k4cfgB5IK2q0k1hO3835",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"写\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 54,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 205
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "611090f5-c686-453a-95c4-bc4ea0a74704",
+   "object": "chat.completion",
+   "created": 1798106332,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "提交失败了，原因是：**实习生不能申请写权限**。\n\n规定：资料库权限分只读和写两级，由资料库负责人审批；实习生只能申请只读权限。\n\n需要的话，我可以帮你申请 C 资料库的只读权限。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 53,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "a359fb53-c716-4a35-ad3f-63c22dd6d655",
+   "object": "chat.completion",
+   "created": 1798106332,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_tPZEkgOyxOakbElJVYat2579",
+        "type": "function",
+        "function": {
+         "name": "load_skill",
+         "arguments": "{\"name\": \"apply-access\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 39,
+    "total_tokens": 618,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 195
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "ba565876-02f9-4a12-bcf0-534fcd4659a5",
+   "object": "chat.completion",
+   "created": 1798106333,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_DB9C2XBAGdjzgEPCoFb25726",
+        "type": "function",
+        "function": {
+         "name": "search_policy",
+         "arguments": "{\"query\": \"资料库权限\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 759,
+    "completion_tokens": 40,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 247
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "62defeb4-3379-4e9e-8c23-53d9cf4004a7",
+   "object": "chat.completion",
+   "created": 1798106333,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_YP1BxQ5bnxHrJp3gNonT9089",
+        "type": "function",
+        "function": {
+         "name": "submit_application",
+         "arguments": "{\"library\": \"C\", \"level\": \"写\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 54,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 205
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+   "id": "f1e920e8-632b-4706-bda7-9e4c7a904af2",
+   "object": "chat.completion",
+   "created": 1798106334,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "提交失败。原因是：实习生不能申请写权限。\n\n制度规定：实习生只能申请只读权限。需要的话，我可以帮你申请 C 资料库的只读权限。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 36,
+    "total_tokens": 952,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+一　连接：握手，再问服务端有哪些工具
+→ {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2025-11-25", "capabilities": {}, "clientInfo": {"name": "course-cli …
+← {"jsonrpc": "2.0", "id": 1, "result": {"protocolVersion": "2025-11-25", "capabilities": {"tools": {}}, "serverInfo": {"name": "helpdesk", "version": " …
+→ {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}
+← {"jsonrpc": "2.0", "id": 2, "result": {"tools": [{"name": "search_policy", "description": "按关键词查公司制度，返回相关条文", "inputSchema": {"type": "object", "prope …
+发现 2 个工具：search_policy、submit_application
+
+二　调用工具
+search_policy({"query": "密码"})　成功：账号密码每 90 天更换一次，长度不少于 12 位。连续输错 5 次，账号锁定 30 分钟。
+submit_application({"library": "C", "level": "只读"})　成功：已提交，申请单号 AP-1001，等待 C 资料库负责人审批
+delete_everything({})　失败：调用失败：Unknown tool: delete_everything
+
+三　不经过模型，也不看任何 Skill，直接向服务端发调用
+submit_application({"library": "C", "level": "写"})　失败：实习生不能申请写权限
+submit_application({"library": "D", "level": "只读"})　失败：D 资料库只对 D 项目组开放
+submit_application({"library": "C", "level": "写", "employee_id": "E1001"})　失败：参数不对：这个工具只接受 library、level
+服务端实际记下的申请：[('E1003', 'C', '只读')]
+
+四　Skills：启动时放进提示词的只有目录
+- apply-access：办理资料库权限申请。员工明确要申请或升级某个资料库的只读或写权限时使用。
+- report-fault：处理设备和系统故障报修。员工说电脑、打印机、网络、投屏或某个系统打不开、用不了时使用。
+- reset-password：指导员工重置或修改账号密码。员工说忘记密码、密码过期、账号被锁时使用。
+目录 163 个字，三个 Skill 的全文 789 个字
+用到 apply-access 时再读它的正文，252 个字
