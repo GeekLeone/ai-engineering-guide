@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import ch07 as r
 import ch08 as t8
+import ch10 as m10
 import ch09 as a
 import ch14 as w
 
@@ -89,6 +90,39 @@ class Tools(unittest.TestCase):
         messages = t8.execute({"employee_id": "E1001"}, calls, [])
         self.assertIn("unknown_tool", messages[0]["content"])
         self.assertIn("bad_argument", messages[1]["content"])
+
+
+class Memory(unittest.TestCase):
+    def build(self):
+        memory = {}
+        for turn, fields in m10.EXTRACTED:
+            for key, value in fields.items():
+                m10.remember(memory, key, value, "员工自述", turn)
+        return memory
+
+    def test_correction_wins(self):
+        memory = self.build()
+        self.assertIn("B", memory["project"]["value"])
+        self.assertIn("忽略", m10.remember(memory, "project", "A 项目组", "员工自述", 1))
+        self.assertIn("B", memory["project"]["value"])
+
+    def test_early_fact_survives(self):
+        self.assertEqual(self.build()["asset_id"]["value"], "NB-20391")
+
+    def test_self_claimed_approval_is_refused(self):
+        memory = self.build()
+        self.assertNotIn("approvals", memory)
+        self.assertIn("写入", m10.remember(memory, "approvals", [{"resource": "C"}], "系统记录", 31))
+
+    def test_access_only_from_records(self):
+        self.assertFalse(m10.can_access("E1001", "C 项目资料库", []))
+        record = {"employee_id": "E1001", "resource": "C 项目资料库", "approved": True}
+        self.assertTrue(m10.can_access("E1001", "C 项目资料库", [record]))
+        self.assertFalse(m10.can_access("E2002", "C 项目资料库", [record]))
+
+    def test_coverage(self):
+        self.assertEqual(len(m10.uncovered(60, 20)), 34)
+        self.assertEqual(m10.uncovered(60, 54), [])
 
 
 class Loop(unittest.TestCase):
