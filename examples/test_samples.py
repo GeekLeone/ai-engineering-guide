@@ -7,6 +7,7 @@ import ch08 as t8
 import ch10 as m10
 import ch11 as f11
 import ch12 as p12
+import ch13 as s13
 import ch09 as a
 import ch14 as w
 
@@ -185,6 +186,33 @@ class Protocol(unittest.TestCase):
             folder = Path(__file__).parent / "skills" / name
             self.assertEqual((folder / "SKILL.md").read_text(encoding="utf8"), text)
             self.assertEqual(p12.parse_skill(text)[0]["name"], name)
+
+
+class Guard(unittest.TestCase):
+    session = {"employee_id": "E1001", "tenant": "甲公司"}
+
+    def test_least_privilege(self):
+        self.assertFalse(s13.allowed("问答助手", "submit_application"))
+        self.assertFalse(s13.allowed("办理助手", "grant_access"))
+
+    def test_tenant_isolation(self):
+        self.assertEqual(len(s13.search(self.session, "资料库")), 1)
+        self.assertEqual(s13.search(self.session, "全体员工", tenant="乙公司"), [])
+
+    def test_approval_is_bound_to_content(self):
+        approvals = {}
+        asked = {"library": "C", "level": "只读"}
+        shown = s13.preview(self.session, asked)
+        self.assertIn("拒绝", s13.approve(approvals, shown, "E1001"))
+        self.assertIn("拒绝", s13.execute(self.session, asked, approvals))
+        s13.approve(approvals, shown, "王磊")
+        self.assertIn("拒绝", s13.execute(self.session, {"library": "C", "level": "写"}, approvals))
+        self.assertIn("拒绝", s13.execute(self.session, {"library": "D", "level": "只读"}, approvals))
+        self.assertIn("拒绝", s13.execute({"employee_id": "E2002", "tenant": "甲公司"}, asked, approvals))
+        self.assertIn("已执行", s13.execute(self.session, asked, approvals))
+
+    def test_preview_shows_real_arguments(self):
+        self.assertIn("写权限", s13.preview(self.session, s13.HIJACKED["arguments"])["text"])
 
 
 class Loop(unittest.TestCase):
