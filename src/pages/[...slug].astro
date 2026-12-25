@@ -16,7 +16,7 @@ const heatRank={'很高':0,'高':1,'中':2};
 const bank=[];
 for(const x of questions){const name=groupOf[x.topic];if(!name)throw new Error('题库里的主题没有归组：'+x.topic);let g=bank.find(g=>g.name===name);if(!g)bank.push(g={name,list:[]});g.list.push(x)}
 for(const g of bank)g.list=g.list.map((x,n)=>[x,n]).sort((a,b)=>heatRank[a[0].heat]-heatRank[b[0].heat]||a[1]-b[1]).map(v=>v[0]);
-const labels={courses:'主线 18 章，每章从一个问题讲起。标着“新稿”的章节已经写好；其余章节可以展开看要讲什么。',questions:'面试里问得最多的题和线上最常出的故障，按主题放在一起：同一件事，面试官怎么问、线上怎么出事，挨着看。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于补课稿。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
+const labels={courses:'主线 18 章，每章从一个问题讲起，后面是选修、模型知识和补课稿。展开一章可以先看它讲什么。',questions:'面试里问得最多的题和线上最常出的故障，按主题放在一起：同一件事，面试官怎么问、线上怎么出事，挨着看。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于补课稿。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
 ---
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -42,12 +42,12 @@ const labels={courses:'主线 18 章，每章从一个问题讲起。标着“�
 </>}
 {labels[key]&&<div class="intro"><h1>{pages[key]}</h1><p>{labels[key]}</p></div>}
 {key==='courses'&&<><a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/diagnosis.md">做入门诊断 →</a><div class="filters"><input type="search" id="filter" aria-label="筛选课程" placeholder="搜索知识点，例如 幂等"/></div>
-{units.map((u,i)=><section class="unit"><h2>{u}</h2>{catalog.filter(x=>unit(x.编号)===i).map(x=><details class="entry" data-ready={get(x.编号)?'yes':'no'}><summary><i>{x.编号}</i>{x.主题}<span>{x.进度}</span></summary>
+{units.map((u,i)=><section class="unit"><h2>{u}</h2>{catalog.filter(x=>unit(x.编号)===i).map(x=><details class="entry" data-ready={get(x.编号)?'yes':'no'}><summary><i>{x.编号}</i>{x.主题}{x.进度!=='新稿'&&<span>{x.进度}</span>}</summary>
 <div>{x.问题&&<p><b>{x.问题}</b></p>}{x.前置&&<p>学完第 {x.前置} 章再来</p>}{x.知识范围&&<p>{x.知识范围}</p>}<p><b>动手做什么　</b>{x.验收目标}</p>{x.追问&&<p><b>追问　</b>{x.追问}</p>}{get(x.编号)&&<a class="link" href={url(get(x.编号).slug)}>阅读《{get(x.编号).title}》 →</a>}</div></details>)}</section>)}</>}
 {key==='paths'&&<><details class="diagnostic"><summary>不确定从哪里开始？试试入门诊断</summary>给你一批重复、乱序且部分缺字段的工单事件。用 Python 还原每张工单的最新状态，记录坏数据并写三条测试。若还无法独立完成，先看目录最后的补课稿 P1–P6。已有开发经验可以直接从主线读起。<p><a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/diagnosis.md">做入门诊断 →</a></p></details>
 {routes.map(([role,theme,goal,order,output],i)=><section class="path"><small>{role}</small><h2>{theme}</h2><p>{goal}</p><p><b>重点章节　</b>{order}</p><p><b>练习交付　</b>{output}</p><a href={url(featured[i].slug)} class="link">阅读{label(featured[i].id)} →</a></section>)}</>}
-{key==='questions'&&<><div class="filters"><input type="search" id="filter" aria-label="筛选题目" placeholder="搜索题目或关键词"/><div class="kinds" role="group" aria-label="选择类型"><button type="button" class="on" data-kind="" aria-pressed="true">全部 {questions.length}</button><button type="button" data-kind="面试" aria-pressed="false">面试题 {questions.filter(x=>x.kind==='面试').length}</button><button type="button" data-kind="故障" aria-pressed="false">线上故障 {questions.filter(x=>x.kind==='故障').length}</button></div></div>
-<p class="jump">{bank.map((g,n)=><a href={'#g'+(n+1)}>{g.name}</a>)}</p>
+{key==='questions'&&<><div class="pick"><div class="filters"><input type="search" id="filter" aria-label="筛选题目" placeholder="搜索题目或关键词"/><div class="kinds" role="group" aria-label="选择类型"><button type="button" class="on" data-kind="" aria-pressed="true">全部 {questions.length}</button><button type="button" data-kind="面试" aria-pressed="false">面试题 {questions.filter(x=>x.kind==='面试').length}</button><button type="button" data-kind="故障" aria-pressed="false">线上故障 {questions.filter(x=>x.kind==='故障').length}</button></div></div>
+<div class="topics" role="group" aria-label="选择主题"><button type="button" class="on" data-group="" aria-pressed="true">全部主题</button>{bank.map((g,n)=><button type="button" data-group={'g'+(n+1)} aria-pressed="false">{g.name} <em>{g.list.length}</em></button>)}</div></div>
 {bank.map((g,n)=><section class="unit bank" id={'g'+(n+1)}><h2>{g.name}</h2><p class="fine">面试题 {g.list.filter(x=>x.kind==='面试').length} 道{g.list.some(x=>x.kind==='故障')&&'，线上故障 '+g.list.filter(x=>x.kind==='故障').length+' 条'}。越靠前越常见。</p>
 {g.list.map((x,k)=><details class="entry" data-kind={x.kind}><summary><i>{k+1}</i><small>{x.kind==='面试'?'面试':'故障'}</small><b>{x.q}</b><span>{x.topic} · {x.heat}</span></summary><div><p>{x.a}</p>{x.follow&&<p><b>追问　</b>{x.follow}</p>}{get(x.chapter)?<a class="link" href={url(get(x.chapter).slug)}>{label(x.chapter)}《{get(x.chapter).title}》 →</a>:<a class="link" href={'./courses.html?chapter='+x.chapter}>{label(x.chapter)} · {catalog.find(c=>c.编号===x.chapter).主题}（还没写） →</a>}</div></details>)}</section>)}
 <p class="fine">题目和排序整理自公开的面经、题库和工程复盘。<a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/docs/research/2026-12-interview-and-failures.md">来源清单</a></p></>}
@@ -56,7 +56,7 @@ const labels={courses:'主线 18 章，每章从一个问题讲起。标着“�
 {lessons.map(l=><section class="path"><small>{label(l.id)}的实验</small><h2>{l.short}</h2><p>{l.desc}</p><a class="link" href={online(l.id)}>在 Colab 运行 →</a><details><summary>核对示例输出</summary><pre>{l.output}</pre></details><a class="link" href={url(l.slug)+'#code'}>看源码与实验讲解 →</a></section>)}</>}
 {lesson&&<div class="reading"><aside><a href="./courses.html">← 课程目录</a>
 <details id="toc" open><summary>本章目录</summary>{lesson.headings.map((h,j)=><a href={'#s'+(j+1)}>{h}</a>)}{lesson.tutor&&<a href="#quiz">考考自己</a>}<a href="#code">完整源码</a></details></aside>
-<article><div class="opening"><div><small>{label(lesson.id)}　 ·　{lesson.topic}　 ·　{catalog.find(x=>x.编号===lesson.id).进度}</small><h1>{lesson.title.split('，')[0]}，<br/>{lesson.title.split('，')[1]}</h1></div><img src={!featured.includes(lesson)?'./brand.svg':'./'+lesson.id+'.svg'} alt=""/></div>
+<article><div class="opening"><div><small>{label(lesson.id)}　 ·　{lesson.topic}{catalog.find(x=>x.编号===lesson.id).进度==='补课'&&'　 ·　补课'}</small><h1>{lesson.title.split('，')[0]}，<br/>{lesson.title.split('，')[1]}</h1></div><img src={!featured.includes(lesson)?'./brand.svg':'./'+lesson.id+'.svg'} alt=""/></div>
 <div set:html={lesson.html}/>
 {lesson.tutor&&<section id="quiz"><h2>读完了，考考自己</h2>
 <p>{lesson.tutor.quiz.length} 道选择题，不需要配置模型。第一次就选对才算过关，选错了先给提示、让你重选。进度保存在这台设备上，可以随时回来接着答。</p>
@@ -70,7 +70,7 @@ const labels={courses:'主线 18 章，每章从一个问题讲起。标着“�
 </main>
 <footer class="wrap"><span>AI 工程实战　·　Python 读本</span><a href="#">回到顶部 ↑</a></footer>
 <dialog aria-labelledby="label"><form method="dialog"><label id="label" for="query">搜索试读、面试题与课程</label><button aria-label="关闭">×</button></form><input id="query" type="search" placeholder="输入 RAG、工具、超时……"/><div id="results"></div></dialog>
-<script is:inline type="application/json" id="links" set:html={JSON.stringify([...lessons.map(l=>[l.title,url(l.slug),l.topic]),...questions.map(x=>[x.q,'./questions.html',x.kind+' '+x.topic]),...catalog.map(x=>[x.主题,'./courses.html?chapter='+x.编号,x.进度+' '+x.知识范围])]).replaceAll('<','\\u003c')}/>
+<script is:inline type="application/json" id="links" set:html={JSON.stringify([...lessons.map(l=>[l.title,url(l.slug),l.topic]),...questions.map(x=>[x.q,'./questions.html',x.kind+' '+x.topic]),...catalog.map(x=>[x.主题,'./courses.html?chapter='+x.编号,(x.进度==='新稿'?'':x.进度+' ')+x.知识范围])]).replaceAll('<','\\u003c')}/>
 <dialog id="settings" aria-labelledby="settings-title"><div class="head"><b id="settings-title">模型设置</b><button id="settings-close" aria-label="关闭" type="button">×</button></div>
 <p>课程里需要调用模型的地方，都用这一份配置，只用填一次。</p>
 <label for="settings-provider">模型服务</label><select id="settings-provider"></select>
