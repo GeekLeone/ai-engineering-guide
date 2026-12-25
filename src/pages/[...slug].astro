@@ -16,7 +16,7 @@ const heatRank={'很高':0,'高':1,'中':2};
 const bank=[];
 for(const x of questions){const name=groupOf[x.topic];if(!name)throw new Error('题库里的主题没有归组：'+x.topic);let g=bank.find(g=>g.name===name);if(!g)bank.push(g={name,list:[]});g.list.push(x)}
 for(const g of bank)g.list=g.list.map((x,n)=>[x,n]).sort((a,b)=>heatRank[a[0].heat]-heatRank[b[0].heat]||a[1]-b[1]).map(v=>v[0]);
-const labels={courses:'主线 18 章，每章从一个问题讲起，后面是 4 篇选修、5 篇模型知识，最后是 6 篇编程基础。展开一章可以先看它讲什么。',questions:'面试里问得最多的题和线上最常出的故障，按主题放在一起：同一件事，面试官怎么问、线上怎么出事，挨着看。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于编程基础。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
+const labels={courses:'主线 18 章，每章从一个问题讲起，后面是 4 篇进阶专题、5 篇模型知识，最后是 6 篇编程基础。展开一章可以先看它讲什么。',questions:'面试里问得最多的题和线上最常出的故障，按主题放在一起：同一件事，面试官怎么问、线上怎么出事，挨着看。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于编程基础。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
 ---
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>

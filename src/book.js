@@ -71,9 +71,9 @@ export const lessons=[
  return {id,slug,topic,short,desc,role,title,html:page,lab:!!lab,headings,tutor:tutorFor(file,headings),full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
 });
 function block(s,label){return '<div class="snippet"><div>'+label+'<button class="copy" type="button">复制代码</button></div><pre><code>'+hl.highlight(s,{language:'python'}).value+'</code></pre></div>'}
-export const units=["模型调用基础", "RAG：让回答有依据", "工具调用与 Agent", "上线：权限、可靠性与发布", "系统设计与面试", "选修", "模型知识", "编程基础"];
+export const units=["模型调用基础", "RAG：让回答有依据", "工具调用与 Agent", "上线：权限、可靠性与发布", "系统设计与面试", "进阶专题：框架、多 Agent、知识库、网关", "模型知识", "编程基础"];
 // 章节在页面上怎么称呼：主线叫“第 02 章”，编程基础叫“编程基础 P1”。
-export const label=id=>id[0]==='P'?'编程基础 '+id:id[0]==='M'?'模型知识 '+id:id[0]==='E'?'选修 '+id:'第 '+id+' 章';
+export const label=id=>id[0]==='P'?'编程基础 '+id:id[0]==='M'?'模型知识 '+id:id[0]==='E'?'进阶专题 '+id:'第 '+id+' 章';
 export function unit(id){return id[0]==='P'?7:id[0]==='M'?6:id[0]==='E'?5:[4,7,12,17,18].findIndex(v=>Number(id)<=v)}
 // 面试题和线上故障，按热度排好了序。来源和排序依据见 docs/research。
 export const questions=JSON.parse(read('src/content/questions.json'));

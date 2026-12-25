@@ -49,7 +49,7 @@ for item in catalog:
     if not number.startswith('P'):
         assert f"{number} · {item['主题']}" in readme, number
     if number in ready:
-        # 下一篇指向同一组里下一篇有稿子的：主线、选修、模型知识、编程基础各是一组。
+        # 下一篇指向同一组里下一篇有稿子的：主线、进阶专题、模型知识、编程基础各是一组。
         kind = lambda n: n[0] if n[0].isalpha() else '主线'
         group = [n for n in ready if kind(n) == kind(number)]
         nav = lesson.read_text(encoding='utf8').replace('\r\n', '\n').split('\n---\n')[-1]
