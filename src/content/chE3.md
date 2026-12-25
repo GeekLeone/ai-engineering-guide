@@ -1,4 +1,4 @@
-# 他已经调走了，助手为什么还答得出原项目的底价？
+# 权限已经收回，助手为什么还答得出底价？
 
 [课程首页](../../README.md) · [查看已运行的实验](../../notebooks/chE3.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/chE3.ipynb)
 

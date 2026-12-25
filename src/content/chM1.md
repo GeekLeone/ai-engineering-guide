@@ -1,4 +1,4 @@
-# 模型读一句话的时候，每个词是怎么“看到”其他词的？
+# 模型读一句话时，每个词怎么“看到”别的词？
 
 [课程首页](../../README.md) · [查看已运行的实验](../../notebooks/chM1.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/chM1.ipynb)
 

@@ -22,9 +22,9 @@ const tutorFor = (file,headings) => {
 // 顺序：主线里有稿子的章在前，编程基础在后。最后一项是岗位方向，只有三篇专题试读有。
 export const lessons=[
 ["01", "first-call", "第一次调用模型", "模型为什么不记得上一句", "聊六轮，看每一轮实际发了什么、花了多少。"],
-["02", "sampling", "模型采样", "温度越低越可靠吗", "用两项候选分数验证调低温度会发生什么。"],
-["03", "structured-output", "结构化输出", "合法 JSON 可以直接执行吗", "检查字段与权限，拦下不该由模型决定的动作。"],
-["04", "evaluation", "评测与回归", "新版本值得发布吗", "对照两版提示词，找出由对变错的工单。"],
+["02", "sampling", "模型如何生成回答", "温度越低越可靠吗", "用两项候选分数验证调低温度会发生什么。"],
+["03", "structured-output", "提示词与结构化输出", "合法 JSON 可以直接执行吗", "检查字段与权限，拦下不该由模型决定的动作。"],
+["04", "evaluation", "第一套评测", "新版本值得发布吗", "对照两版提示词，找出由对变错的工单。"],
 ["05", "indexing", "从文档到索引", "新文件进了库，为什么还答旧的", "把三份制度切块入库，更新一份，看不同日期查到哪一版。"],
 ["06", "retrieval", "检索与重排", "一字不差的编号为什么搜不到", "同一批问题用关键词、向量、混合三种办法检索，看各自漏了什么。"],
 ["07", "rag-debug", "引用、拒答与错误归因", "资料对了为什么还答错", "只换资料判断错在哪一步，把事实交给程序算，给回答挂上出处并核对。", "AI 应用"],
@@ -34,7 +34,7 @@ export const lessons=[
 ["11", "workflow-vs-agent", "工作流还是 Agent", "固定流程还要交给模型吗", "同一批权限申请，固定流程和 Agent 各办三遍，比对错、请求数、token 和耗时。", "Agent 开发"],
 ["12", "mcp-skills", "MCP 与 Skills", "工具和步骤怎样复用", "手写一个最小的 MCP 服务端和 Skills 加载器，量一量工具和 Skill 变多之后的开销。", "Agent 开发"],
 ["13", "permissions-injection", "权限、审批与提示注入", "文档里的指令它会照做吗", "在真实模型上试七种注入写法，再搭四道不靠模型自觉的防线。", "AI 后端"],
-["14",'safe-retry','重试与幂等','怎样避免重复工单','让服务端写入成功，再故意丢掉回执，看看下一次重试会发生什么。','AI 后端'],
+["14",'safe-retry','超时与重复写入','怎样避免重复工单','让服务端写入成功，再故意丢掉回执，看看下一次重试会发生什么。','AI 后端'],
 ["15", "long-tasks", "长任务与恢复", "重启之后从哪接着做", "让任务在等审批时重启、让同一条事件来两次、让两个进程抢同一个任务。", "AI 后端"],
 ["16", "tracing-cost", "追踪、延迟与成本", "40 秒用在哪了", "给每一步计时，实测流式首字时间、不同并发下的 P95 和每个成功任务的费用。", "AI 后端"],
 ["17", "regression-release", "回归与发布", "上周的结论还算数吗", "一套验收题跑三个版本：平均分更高的那个越权了 12 次，换更强的模型也要重新验收。", "AI 后端"],
@@ -71,7 +71,7 @@ export const lessons=[
  return {id,slug,topic,short,desc,role,title,html:page,lab:!!lab,headings,tutor:tutorFor(file,headings),full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
 });
 function block(s,label){return '<div class="snippet"><div>'+label+'<button class="copy" type="button">复制代码</button></div><pre><code>'+hl.highlight(s,{language:'python'}).value+'</code></pre></div>'}
-export const units=["第一单元　先把模型用明白", "第二单元　让回答有依据", "第三单元　从调用工具到 Agent", "第四单元　允许写入之后", "第五单元　把项目讲出来", "选修", "模型知识", "编程基础"];
+export const units=["模型调用基础", "RAG：让回答有依据", "工具调用与 Agent", "上线：权限、可靠性与发布", "系统设计与面试", "选修", "模型知识", "编程基础"];
 // 章节在页面上怎么称呼：主线叫“第 02 章”，编程基础叫“编程基础 P1”。
 export const label=id=>id[0]==='P'?'编程基础 '+id:id[0]==='M'?'模型知识 '+id:id[0]==='E'?'选修 '+id:'第 '+id+' 章';
 export function unit(id){return id[0]==='P'?7:id[0]==='M'?6:id[0]==='E'?5:[4,7,12,17,18].findIndex(v=>Number(id)<=v)}

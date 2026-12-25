@@ -1,4 +1,4 @@
-# 模型答得不像你要的样子，该微调，还是该改提示词和资料？
+# 回答不像你要的样子，该微调还是改提示词？
 
 [课程首页](../../README.md) · [查看已运行的实验](../../notebooks/chM2.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/chM2.ipynb)
 

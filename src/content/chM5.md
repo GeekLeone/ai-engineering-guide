@@ -1,4 +1,4 @@
-# 同一句提示词，为什么每次出的图都不一样，有时还不听话？
+# 同一句提示词，为什么每次出的图都不一样？
 
 [课程首页](../../README.md) · [查看已运行的实验](../../notebooks/chM5.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/chM5.ipynb)
 

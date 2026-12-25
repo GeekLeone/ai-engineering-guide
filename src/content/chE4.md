@@ -1,4 +1,4 @@
-# 模型服务商出故障的半小时，你的助手在做什么？
+# 模型服务商停了半小时，你的助手还能用吗？
 
 [课程首页](../../README.md) · [查看已运行的实验](../../notebooks/chE4.ipynb) · [在 Colab 改代码](https://colab.research.google.com/github/GeekLeone/ai-engineering-guide/blob/main/notebooks/chE4.ipynb)
 
