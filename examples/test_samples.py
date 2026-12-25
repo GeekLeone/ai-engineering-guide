@@ -21,6 +21,7 @@ import numpy as np
 import ch09 as a
 import ch14 as w
 import chE1 as e1
+import chE2 as e2
 
 
 class Writes(unittest.TestCase):
@@ -534,6 +535,34 @@ class Framework(unittest.TestCase):
             app.invoke({"library": "C"}, thread)
             self.assertEqual(app.invoke(e1.Command(resume="批准"), thread)["status"], "已开通")
             self.assertEqual(len(sent), times)
+
+
+class Team(unittest.TestCase):
+    def test_search_needs_several_tries_for_a_wide_question(self):
+        self.assertIn("D04", [r["id"] for r in e2.search(e2.QUESTIONS[2]["ask"])])
+        found = [r["id"] for r in e2.search(e2.QUESTIONS[4]["ask"])]
+        self.assertEqual(sum(d in found for d in ("D01", "D04", "D05")), 1)
+
+    def test_grade_counts_facts(self):
+        q = e2.QUESTIONS[0]
+        self.assertEqual(e2.grade(q, "输错 5 次会锁，找服务台解锁"), (2, 2, 0))
+        self.assertEqual(e2.grade(q, "输错三次会锁")[0], 0)
+
+    def test_stale_claim_only_when_stated_as_conclusion(self):
+        q = e2.QUESTIONS[2]
+        self.assertEqual(e2.grade(q, "审批之后 3 个工作日开通")[2], 1)
+        self.assertEqual(e2.grade(q, "1 个工作日内开通。旧版规定的 3 个工作日已被取代")[2], 0)
+
+    def test_current_drops_the_old_version_only(self):
+        self.assertEqual(e2.current(["D12", "D03", "D04"]), (["D12", "D04"], ["D03"]))
+        self.assertEqual(e2.current(["D12", "D02"]), (["D12", "D02"], []))
+
+    def test_merge_keeps_or_drops_failed_branch(self):
+        self.assertNotIn("VPN", e2.merge(e2.SAMPLE, False))
+        self.assertIn("检索服务超时", e2.merge(e2.SAMPLE, True))
+
+    def test_cost(self):
+        self.assertAlmostEqual(e2.cost({"hit": 0, "miss": 1_000_000, "output": 0}), 30)
 
 
 class Loop(unittest.TestCase):
