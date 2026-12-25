@@ -96,7 +96,7 @@
 | `examples/chNN_live.py`、`examples/recNN.json` | 调用真实模型的实验和录制 |
 | `examples/chNN.py`、`examples/outNN.txt`、`notebooks/chNN.ipynb` | 不联网的示例、输出、笔记本 |
 | `src/content/tutor/chNN.md` | 陪练材料 |
-| `src/content/quiz/chNN.json` | 17 道固定选择题 |
+| `src/content/quiz/chNN.json` | 固定选择题，一般 17 道 |
 
 ### 陪练材料
 
@@ -115,7 +115,7 @@
 
 ### 固定选择题
 
-每项能力两道，再加三道综合题（`final` 为 true），一共 17 道。综合题要把本章的方法搬到一个新情境里，不考原文。
+每项能力两道，再加三道综合题（`final` 为 true），一般是七项能力、一共 17 道；能力多一项就多两道（第 01–05 章后来各补了“线上怎么查”，是 19 或 21 道）。综合题要把本章的方法搬到一个新情境里，不考原文。
 
 - 文件里正确答案一律放在第一个，页面会打乱顺序。
 - 四个选项长度相近。错误选项来自陪练材料里的常见误解，要让没读懂的人真的会选。
