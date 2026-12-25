@@ -129,6 +129,39 @@ def search(index, question, today, department, version=None, top=3):
     return found[:top]
 
 
+# 同一份休假办法，如果拿到的是 PDF：下面是按页提取出来的文字的样子。每页带页眉和页脚，行在版面的宽度处折断，
+# 第三条的一句话正好跨了页。这是照着常见的提取结果写的示意，不是真的从 PDF 里提的。
+PAGES = [
+    "星河科技有限公司　内部资料\n员工休假管理办法\n第一条　本办法适用于公司全体正式员工，试用期员\n工参照执行。\n第二条　年假按自然年度计算，当年有效。\n第三条　入职满一年的员工，每年\n第 1 页 / 共 2 页",
+    "星河科技有限公司　内部资料\n享有 10 天带薪年假。入职不满一年的，按实际工作\n月数折算。\n第四条　当年未休完的年假，最多结转 5 天，须在\n次年 3 月 31 日前休完。\n第 2 页 / 共 2 页",
+]
+
+
+def repeated(pages):
+    """每一页都出现的行多半是页眉页脚。比较之前先把数字换成 #，这样“第 1 页”和“第 2 页”算同一行。"""
+    shape = lambda line: re.sub(r"\d+", "#", line.strip())
+    return set.intersection(*({shape(line) for line in page.split("\n")} for page in pages))
+
+
+def clean(pages):
+    """去掉页眉页脚，把被版面折断的行接回去：一行不是以句号结尾，下一行就是它的后半句。"""
+    marks = repeated(pages)
+    lines = [line.strip() for page in pages for line in page.split("\n") if re.sub(r"\d+", "#", line.strip()) not in marks]
+    title, paragraphs = lines[0], []
+    for line in lines[1:]:
+        if paragraphs and not paragraphs[-1].endswith("。") and not re.match(r"第.{1,3}条", line):
+            paragraphs[-1] += line
+        else:
+            paragraphs.append(line)
+    return [title] + paragraphs
+
+
+def inspect(chunks):
+    """入库前的抽查：不看内容也能发现的毛病。"""
+    return {"块数": len(chunks), "最短": min(map(len, chunks)), "最长": max(map(len, chunks)),
+            "没有以句号结尾": sum(not chunk.endswith("。") for chunk in chunks[1:]), "带着页眉页脚": sum("内部资料" in chunk or "共 2 页" in chunk for chunk in chunks)}
+
+
 if __name__ == "__main__":
     print("一　每 80 个字切一刀，住宿标准那张表被切成了这样：")
     for number, chunk in enumerate(fixed_chunks(TRAVEL, 80)):
@@ -162,3 +195,13 @@ if __name__ == "__main__":
         hits = search(index, "工作日加班 3 小时可以调休吗？", "2026-12-24", department, top=2)
         print(f"{department}　→ " + "；".join(hit["path"] for hit in hits))
     assert len(index) == 14 and changed == 2
+
+    print("\n六　同一份办法如果是 PDF：提取出来的文字直接按行入库，和清洗之后再入库")
+    raw = [line for page in PAGES for line in page.split("\n")]
+    tidy = clean(PAGES)
+    print("每一页都出现的行：" + "；".join(sorted(repeated(PAGES))))
+    for label, chunks in (("直接按行", raw), ("清洗之后", tidy)):
+        best = max(chunks, key=lambda chunk: score("入职满一年有几天年假", chunk))
+        print(f"{label}　{inspect(chunks)}")
+        print(f"　问“入职满一年有几天年假”，最像的一块：{best}")
+

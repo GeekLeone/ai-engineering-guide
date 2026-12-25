@@ -67,6 +67,14 @@ def hits(name, index):
     return sum(right(row[index], TESTS[index][1]) for row in ROUNDS[name])
 
 
+def interval(correct, total):
+    """答对 correct / total 道时，真实正确率大概落在哪个范围（95% 的威尔逊区间）。返回（下限，上限）。"""
+    z, rate = 1.96, correct / total
+    middle = (rate + z * z / (2 * total)) / (1 + z * z / total)
+    half = z * ((rate * (1 - rate) + z * z / (4 * total)) / total) ** 0.5 / (1 + z * z / total)
+    return middle - half, middle + half
+
+
 print(f"测试题 {len(TESTS)} 道，每版跑 3 遍")
 for name in ROUNDS:
     print(name, "三遍答对", [sum(right(got, want) for got, (_, want) in zip(row, TESTS)) for row in ROUNDS[name]])
@@ -86,3 +94,12 @@ print()
 print("发布门槛：标准答案是查询或申请的题，不许退化")
 print("结论：" + (f"不能上线，有 {len(blocked)} 道退化" if blocked else "可以上线"))
 assert len(blocked) == 4
+
+print()
+print("题量和分数的波动")
+for name, correct in (("v1", 31), ("v2", 34)):
+    low, high = interval(correct, len(TESTS))
+    print(f"{name} 答对 {correct} / {len(TESTS)}，正确率 {correct / len(TESTS):.0%}，真实正确率大概在 {low:.0%} 到 {high:.0%} 之间")
+for total in (38, 100, 400, 1000):
+    low, high = interval(round(total * 0.9), total)
+    print(f"{total:>4} 道题、正确率 90% 左右时，范围是 {low:.0%} 到 {high:.0%}")

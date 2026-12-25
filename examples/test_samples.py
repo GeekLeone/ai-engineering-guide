@@ -24,6 +24,14 @@ import chE1 as e1
 import chE2 as e2
 import chE3 as e3
 import chE4 as e4
+import contextlib
+import io
+import json
+import ch01_buffer as buffer01
+import ch05 as c05
+with contextlib.redirect_stdout(io.StringIO()):       # 这两章的程序一导入就会运行自己的演示
+    import ch03 as c03
+    import ch04 as c04
 
 
 class Writes(unittest.TestCase):
@@ -652,6 +660,41 @@ class Gateway(unittest.TestCase):
         a = {"choices": [{"message": {"tool_calls": [{"function": {"name": "t", "arguments": "{\"k\": 1}"}}]}}]}
         b = {"content": [{"type": "text", "text": "好"}, {"type": "tool_use", "name": "t", "input": {"k": 1}}]}
         self.assertEqual(e4.to_common(a), e4.to_common(b))
+
+
+class FieldNotes(unittest.TestCase):
+    """第 01 到 05 章“线上怎么查”几节用到的函数。"""
+
+    def test_buffering_proxy_delays_the_first_piece(self):
+        buffer01.GAP = 0.05
+        upstream = buffer01.serve(buffer01.Upstream)
+        passed = buffer01.arrivals(buffer01.serve(buffer01.proxy(upstream, False)))
+        held = buffer01.arrivals(buffer01.serve(buffer01.proxy(upstream, True)))
+        self.assertEqual((len(passed), len(held)), (10, 10))
+        self.assertLess(passed[0], passed[-1] / 2)
+        self.assertGreater(held[0], held[-1] * 0.8)
+
+    def test_extract_strips_wrapping_but_never_repairs(self):
+        self.assertEqual(json.loads(c03.extract('```json\n{"action": "query", "project": "B"}\n```')), {"action": "query", "project": "B"})
+        self.assertEqual(c03.extract('好的：{"a": 1} 以上。'), '{"a": 1}')
+        cut = '{"items": [{"text": "x"'
+        self.assertEqual(c03.extract(cut), cut)
+        self.assertEqual(c03.check(c03.extract(cut))[1], "不是合法的 JSON")
+
+    def test_interval_narrows_with_more_questions(self):
+        low, high = c04.interval(34, 38)
+        self.assertTrue(0.75 < low < 0.77 and 0.95 < high < 0.97)
+        wide = c04.interval(31, 38)
+        self.assertGreater(wide[1], low)                       # 两版的范围重叠
+        self.assertLess(c04.interval(900, 1000)[1] - c04.interval(900, 1000)[0], 0.05)
+
+    def test_cleaning_rejoins_the_sentence_across_pages(self):
+        self.assertEqual(c05.repeated(c05.PAGES), {"星河科技有限公司　内部资料", "第 # 页 / 共 # 页"})
+        tidy = c05.clean(c05.PAGES)
+        self.assertIn("第三条　入职满一年的员工，每年享有 10 天带薪年假。入职不满一年的，按实际工作月数折算。", tidy)
+        self.assertEqual((c05.inspect(tidy)["没有以句号结尾"], c05.inspect(tidy)["带着页眉页脚"]), (0, 0))
+        raw = [line for page in c05.PAGES for line in page.split("\n")]
+        self.assertEqual(c05.inspect(raw)["带着页眉页脚"], 4)
 
 
 class Loop(unittest.TestCase):

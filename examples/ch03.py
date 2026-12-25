@@ -24,6 +24,13 @@ def check(raw):
     return data, ""
 
 
+def extract(raw):
+    """模型的回答里有时不只是 JSON：外面包着 ```json 围栏，或者前后多了一句话。把最外层那对花括号之间的内容取出来。
+    只做这一件事。括号没配上（比如输出被截断）就原样返回，让后面的解析去报错，不替模型补括号。"""
+    start, end = raw.find("{"), raw.rfind("}")
+    return raw[start:end + 1] if 0 <= start < end else raw
+
+
 def act(data, allowed, drafts):
     """第二道关：这个人能不能做这件事。allowed 是按制度他可以查询和申请的项目，来自业务系统。"""
     action, project = data["action"], data["project"]

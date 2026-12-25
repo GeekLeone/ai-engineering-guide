@@ -1,0 +1,806 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "long/2": {
+   "id": "d4d38b6b-a2a4-4300-9b41-57e395588169",
+   "object": "chat.completion",
+   "created": 1798167245,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/0": {
+   "id": "e868a2b0-ab9f-41bd-a9f1-be8ae871aa31",
+   "object": "chat.completion",
+   "created": 1798167245,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/4": {
+   "id": "ab4968de-0863-4936-a972-c7bb0bb05951",
+   "object": "chat.completion",
+   "created": 1798167245,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/1": {
+   "id": "cc1ff303-e325-4ba2-95c3-5a294e979ef0",
+   "object": "chat.completion",
+   "created": 1798167245,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/3": {
+   "id": "f252538d-7945-44b7-8fd9-bdea6fd7607e",
+   "object": "chat.completion",
+   "created": 1798167245,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/6": {
+   "id": "21c69943-e299-4e5b-a940-33cab2e096cb",
+   "object": "chat.completion",
+   "created": 1798167246,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费掉。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/5": {
+   "id": "b4d27995-c747-417e-a865-b653e5c53526",
+   "object": "chat.completion",
+   "created": 1798167246,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/7": {
+   "id": "51da34cf-797e-4217-9b67-c99d8ca24741",
+   "object": "chat.completion",
+   "created": 1798167246,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费掉。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/8": {
+   "id": "4c27cfe9-b06c-4ec7-8d56-068a368ac254",
+   "object": "chat.completion",
+   "created": 1798167246,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/0": {
+   "id": "46ef2af1-70ea-4b88-a40d-34171fa03066",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "long/9": {
+   "id": "74e0b491-d6b9-4471-be48-c1e562e0ee8c",
+   "object": "chat.completion",
+   "created": 1798167246,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底前休完，过期就作废了。所以建议大家合理安排休假，别让假期白白浪费哦。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 62,
+    "total_tokens": 116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/2": {
+   "id": "7c3573bb-b109-4161-a5af-59e5a3223b31",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/3": {
+   "id": "2e5202a2-8bda-49f0-a8ed-5408701d28e8",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/4": {
+   "id": "ce80f505-f59a-4187-9674-4476eadeeae4",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/1": {
+   "id": "ab08c5b9-1556-4824-95c8-704632c8696b",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/8": {
+   "id": "c303510d-8732-457c-a0e9-1eba778bbdca",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/5": {
+   "id": "039216d2-5f6b-484d-ab7f-16d680af2eae",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/9": {
+   "id": "02b10b8b-bd14-4c74-8f42-494cb857ff72",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/6": {
+   "id": "65b37bed-9f88-43a1-8d38-90ccbbfaa0aa",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "count/base": {
+   "id": "558c7a65-9baf-4652-a035-a740b69c7c26",
+   "object": "chat.completion",
+   "created": 1798167248,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你好"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 5,
+    "completion_tokens": 1,
+    "total_tokens": 6,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "count/zh": {
+   "id": "8c7d835f-bd1f-452b-9262-9ede28d92b06",
+   "object": "chat.completion",
+   "created": 1798167248,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "你"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 1,
+    "total_tokens": 65,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "count/en": {
+   "id": "882ea831-70ec-4c69-afc6-b5749e37544c",
+   "object": "chat.completion",
+   "created": 1798167248,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "满"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 72,
+    "completion_tokens": 1,
+    "total_tokens": 73,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 72
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "count/code": {
+   "id": "9daa4b2e-dfac-4288-90b5-20d26fa8c344",
+   "object": "chat.completion",
+   "created": 1798167248,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "I"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 1,
+    "total_tokens": 71,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 70
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "short/7": {
+   "id": "673ad5e5-324d-4391-9587-5ef2f5196119",
+   "object": "chat.completion",
+   "created": 1798167247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "10"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 1,
+    "total_tokens": 39,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 38
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "cut": {
+   "id": "e97716e5-f09c-4486-bd50-60ccb71f58f1",
+   "object": "chat.completion",
+   "created": 1798167248,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "咱们公司的年假规则是这样的：入职满一年后，每年有10天年假。当年没休完的，最多可以结转5天到第二年，但这5天必须在次年3月底"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 40,
+    "total_tokens": 94,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ }
+}

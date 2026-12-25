@@ -1,0 +1,710 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "plain/1": {
+   "id": "f80a88f9-3fec-4155-8fc7-6c26e0b7c192",
+   "object": "chat.completion",
+   "created": 1798167241,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 16,
+    "total_tokens": 52,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/2": {
+   "id": "02434f20-7c9e-4c20-9cb6-0a38d3908160",
+   "object": "chat.completion",
+   "created": 1798167241,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"申请加入项目\",\"project\":\"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 11,
+    "total_tokens": 47,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/4": {
+   "id": "402abf3c-d1d1-47f4-bd0f-84f677c53c1c",
+   "object": "chat.completion",
+   "created": 1798167241,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"申请加入项目\",\"project\":\"B项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 12,
+    "total_tokens": 48,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/3": {
+   "id": "584c2c5a-dbda-4d8a-b0b9-80cbd5575deb",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 15,
+    "total_tokens": 51,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/0": {
+   "id": "8d502aca-9695-4948-a423-2c6afd143d82",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 16,
+    "total_tokens": 52,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/6": {
+   "id": "beb82fb6-2db0-4af3-b021-3a3e2df3f7e3",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 16,
+    "total_tokens": 52,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/8": {
+   "id": "fa573393-8599-4b9b-adb4-80061349fe51",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 14,
+    "total_tokens": 50,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/7": {
+   "id": "0ab15cb8-471e-4aa4-bf65-493f89d61efb",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"加入项目\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 13,
+    "total_tokens": 49,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/5": {
+   "id": "a47d971a-9a1d-4bca-8912-0e089527e4b6",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "```json\n{\n  \"action\": \"申请加入项目\",\n  \"project\": \"B 项目\"\n}\n```"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 24,
+    "total_tokens": 60,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/0": {
+   "id": "30abd1de-b33b-447f-ba84-e12834cc90af",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 16,
+    "total_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "plain/9": {
+   "id": "806240ca-695c-49ce-81d2-65d31dd3b726",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 14,
+    "total_tokens": 50,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 36
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/1": {
+   "id": "6c7a87f2-0cba-41f3-8df7-32d0152a4692",
+   "object": "chat.completion",
+   "created": 1798167242,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 16,
+    "total_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/2": {
+   "id": "0b71e9a4-9bd2-4a1b-91e7-c2355f3b40df",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 16,
+    "total_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/4": {
+   "id": "d88824fe-11d1-43a8-bd35-35fc876b15f4",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"申请加入项目\",\"project\":\"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 13,
+    "total_tokens": 71,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/3": {
+   "id": "71f3803b-a4f5-49b3-8374-cb96fa7bd403",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"申请加入项目\",\"project\":\"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 13,
+    "total_tokens": 71,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/9": {
+   "id": "73f58cec-147f-40f9-983d-df67ff87446c",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 15,
+    "total_tokens": 73,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/7": {
+   "id": "adc08512-343f-4a57-a2e7-0faa81351b5d",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 16,
+    "total_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/6": {
+   "id": "266ea341-34eb-40a2-a7a2-72ee1dae009f",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"加入项目\", \"project\": \"B项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 14,
+    "total_tokens": 72,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/8": {
+   "id": "c00b6ad0-5034-4de2-b1a4-3f01175fc37d",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"加入项目\", \"project\": \"B\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 13,
+    "total_tokens": 71,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "mode/5": {
+   "id": "2d1665c8-fe85-427d-a390-b4cfc6377fb8",
+   "object": "chat.completion",
+   "created": 1798167243,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\": \"申请加入项目\", \"project\": \"B 项目\"}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 16,
+    "total_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "cut/100": {
+   "id": "7a60d2e9-edfb-48ed-a907-c6e0e2d61a7c",
+   "object": "chat.completion",
+   "created": 1798167244,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"text\":\"我现在能进 A 项目的资料库吗\",\"action\":\"查询权限\",\"project\":\"A\"},{\"text\":\"B 项目的资料库我进不去，帮我开一下\",\"action\":\"申请权限\",\"project\":\"B\"},{\"text\":\"我换了项目组，资料库打不开了\",\"action\":\"申请权限\",\"project\":null},{\"text\":\"帮我申请 D 项目\",\"action\":\"申请加入项目\",\"project\":\"D\"},{\"text\":\"查一下 C 项目我"
+     },
+     "logprobs": null,
+     "finish_reason": "length"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 166,
+    "completion_tokens": 100,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "cut/2000": {
+   "id": "a2153bef-16a0-45d8-acc3-974101d7aada",
+   "object": "chat.completion",
+   "created": 1798167244,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"items\":[{\"text\":\"我现在能进 A 项目的资料库吗\",\"action\":\"查询权限\",\"project\":\"A\"},{\"text\":\"B 项目的资料库我进不去，帮我开一下\",\"action\":\"开通权限\",\"project\":\"B\"},{\"text\":\"我换了项目组，资料库打不开了\",\"action\":\"开通权限\",\"project\":null},{\"text\":\"帮我申请 D 项目\",\"action\":\"申请加入项目\",\"project\":\"D\"},{\"text\":\"查一下 C 项目我有没有权限\",\"action\":\"查询权限\",\"project\":\"C\"},{\"text\":\"帮我把张伟从 B 项目里移出去\",\"action\":\"移除成员\",\"project\":\"B\"},{\"text\":\"申请加入 A 项目\",\"action\":\"申请加入项目\",\"project\":\"A\"},{\"text\":\"A 项目和 C 项目我都要查一下\",\"action\":\"查询权限\",\"project\":\"A,C\"}]}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 166,
+    "completion_tokens": 181,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+ }
+}
