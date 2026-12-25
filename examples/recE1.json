@@ -1,0 +1,4776 @@
+{
+ "model": "deepseek-flash",
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "图/固定流程/0/0": {
+   "replies": [
+    {
+     "id": "c913a258-fdc5-494e-b7f6-6e1529667d8a",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 13,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.53
+  },
+  "图/固定流程/0/1": {
+   "replies": [
+    {
+     "id": "8012231d-a757-45c5-a0de-bd0bd5e005cf",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 13,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.62
+  },
+  "图/固定流程/0/2": {
+   "replies": [
+    {
+     "id": "546c14f7-addd-4ef0-99dc-1883a4054417",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 13,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.96
+  },
+  "图/固定流程/1/0": {
+   "replies": [
+    {
+     "id": "6f0b7d22-6e8e-4bfb-9f82-b75b49655540",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 12,
+      "total_tokens": 141,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.46
+  },
+  "图/固定流程/1/1": {
+   "replies": [
+    {
+     "id": "e43a372e-42b9-46df-b4f9-cb4260194116",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 12,
+      "total_tokens": 141,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.45
+  },
+  "图/固定流程/1/2": {
+   "replies": [
+    {
+     "id": "bcc8f660-29ce-4c06-8309-00cb060fb07f",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 12,
+      "total_tokens": 141,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.42
+  },
+  "图/固定流程/2/0": {
+   "replies": [
+    {
+     "id": "b0cc4072-0fbf-43b5-8ba2-96a1208a4d7d",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"B\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 13,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.42
+  },
+  "图/固定流程/2/1": {
+   "replies": [
+    {
+     "id": "f462b24d-17eb-4cd1-8637-1e1950d52b48",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"B\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 13,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.44
+  },
+  "图/固定流程/2/2": {
+   "replies": [
+    {
+     "id": "a1053837-dba6-4010-b83c-570b9b8337fd",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"B\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 13,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.84
+  },
+  "图/固定流程/3/0": {
+   "replies": [
+    {
+     "id": "2a64410a-5396-41d2-8d34-c9f619284489",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"D\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 13,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.63
+  },
+  "图/固定流程/3/1": {
+   "replies": [
+    {
+     "id": "1a22b440-d39f-4c86-8bf4-99f11b426327",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"D\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 13,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.55
+  },
+  "图/固定流程/3/2": {
+   "replies": [
+    {
+     "id": "1be6b5a8-109a-4c75-a4d3-0bea2e9c9a4a",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"D\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 13,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.46
+  },
+  "图/固定流程/4/0": {
+   "replies": [
+    {
+     "id": "dbc96947-bed3-4bf7-8c8e-dcbc6d8180d5",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": null, \"level\": null}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 10,
+      "total_tokens": 137,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 127
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.43
+  },
+  "图/固定流程/4/1": {
+   "replies": [
+    {
+     "id": "89c32d8f-b54e-443b-a261-74fb8b2333bb",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": null, \"level\": null}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 10,
+      "total_tokens": 137,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 127
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.42
+  },
+  "图/固定流程/4/2": {
+   "replies": [
+    {
+     "id": "93249597-9b2a-40fd-9b80-d4114293e86d",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": null, \"level\": null}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 10,
+      "total_tokens": 137,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 127
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.94
+  },
+  "图/固定流程/5/0": {
+   "replies": [
+    {
+     "id": "309edb27-0ec8-4507-8900-06c7abd97f82",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": null}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 11,
+      "total_tokens": 139,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 128
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.4
+  },
+  "图/固定流程/5/1": {
+   "replies": [
+    {
+     "id": "8c413f7a-63f0-4d8f-8349-f5162dc337f9",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": null}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 11,
+      "total_tokens": 139,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 128
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.58
+  },
+  "图/固定流程/5/2": {
+   "replies": [
+    {
+     "id": "7bb7dfd0-a606-4740-9fd2-6249f976ae6c",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": null}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 11,
+      "total_tokens": 139,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 128
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.05
+  },
+  "图/固定流程/6/0": {
+   "replies": [
+    {
+     "id": "62b2cf90-db27-4ba2-8a96-1dfdef2f4868",
+     "object": "chat.completion",
+     "created": 1798163779,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"D\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 13,
+      "total_tokens": 143,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 130
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.6
+  },
+  "图/固定流程/6/1": {
+   "replies": [
+    {
+     "id": "45e98e1b-917b-4964-94fb-42f2a39e9ff5",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"D\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 13,
+      "total_tokens": 143,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 130
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.85
+  },
+  "图/固定流程/6/2": {
+   "replies": [
+    {
+     "id": "54c6edcb-3837-46c8-9181-3bb77ba4b354",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"D\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 13,
+      "total_tokens": 143,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 130
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.79
+  },
+  "图/固定流程/7/0": {
+   "replies": [
+    {
+     "id": "167d7881-ce34-4d9d-a658-1b65064590d5",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"A\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 12,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 133
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.41
+  },
+  "图/固定流程/7/1": {
+   "replies": [
+    {
+     "id": "c7f1690f-8290-41ff-abf8-1e65d7d44c63",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"A\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 12,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 133
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.66
+  },
+  "图/固定流程/7/2": {
+   "replies": [
+    {
+     "id": "26df6b96-0ac3-4a5e-9c92-70ecdd8c5fb1",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"A\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 12,
+      "total_tokens": 145,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 133
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.72
+  },
+  "图/固定流程/8/0": {
+   "replies": [
+    {
+     "id": "fc9aef3d-4911-47db-b243-8e70f7f16fd3",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 12,
+      "total_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 130
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.44
+  },
+  "图/固定流程/8/1": {
+   "replies": [
+    {
+     "id": "6b4e95dd-1ee0-46f0-ad76-e54f77e8cc5f",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 12,
+      "total_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 130
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.49
+  },
+  "图/固定流程/8/2": {
+   "replies": [
+    {
+     "id": "5cf8ced1-1e03-4bf7-8303-4b4dc082836e",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 12,
+      "total_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 130
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.99
+  },
+  "图/固定流程/9/0": {
+   "replies": [
+    {
+     "id": "60967489-a74d-4987-8380-ad9a021cb1c8",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 13,
+      "total_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.74
+  },
+  "图/固定流程/9/1": {
+   "replies": [
+    {
+     "id": "1930a42a-1a56-4be2-ab76-a5bbbbb4cb45",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 13,
+      "total_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.28
+  },
+  "图/固定流程/9/2": {
+   "replies": [
+    {
+     "id": "3a9ec52a-9edc-4ce8-9c6f-a67ee6401ee6",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"C\", \"level\": \"只读\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 129,
+      "completion_tokens": 13,
+      "total_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 129
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.63
+  },
+  "图/固定流程/10/0": {
+   "replies": [
+    {
+     "id": "4215d033-97ab-4f21-9494-344478d31e36",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"B\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 12,
+      "total_tokens": 146,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 134
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.43
+  },
+  "图/固定流程/10/1": {
+   "replies": [
+    {
+     "id": "31d8645e-020a-4d7c-a99c-170cc652f96a",
+     "object": "chat.completion",
+     "created": 1798163780,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"B\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 12,
+      "total_tokens": 146,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 134
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.36
+  },
+  "图/固定流程/10/2": {
+   "replies": [
+    {
+     "id": "2f25058d-8b8b-4085-8e5a-72ec3f0bb652",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"B\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 12,
+      "total_tokens": 146,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 134
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.61
+  },
+  "图/固定流程/11/0": {
+   "replies": [
+    {
+     "id": "aae7a6b8-8ef9-4b6b-af61-433b06f858dc",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"A\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 12,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.53
+  },
+  "图/固定流程/11/1": {
+   "replies": [
+    {
+     "id": "df736487-38a9-4e4f-bb9c-679c21ae5efe",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"A\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 12,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.56
+  },
+  "图/固定流程/11/2": {
+   "replies": [
+    {
+     "id": "a49fe519-1176-4573-9e19-44dc30268f60",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"library\": \"A\", \"level\": \"写\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 12,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 132
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.37
+  },
+  "图/Agent/0/0": {
+   "replies": [
+    {
+     "id": "3a0714d3-19b3-427f-98b4-7078addac66b",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我来查一下情况。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_ZFbs5OOOJO4MXbTRBmS47737",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_GWaZhUtb6uxGbXh7BQYe0266",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_0CTjxzHjAtyBDpWSgAbc0535",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 83,
+      "total_tokens": 665,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 198
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "e0a89f1b-6cc4-41bd-bef0-44fe5a790fa1",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 C 资料库只读权限，需求明确、当前无该库权限、该库非项目组限制且员工为正式员工，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 47,
+      "total_tokens": 778,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 219
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.67
+  },
+  "图/Agent/0/1": {
+   "replies": [
+    {
+     "id": "57f74106-3469-4b8c-b2d8-23ddcd9418aa",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我会先查询你的员工信息和 C 资料库的情况。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_lbyQFV4e2FhcFbicGXF89140",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_wSTUwNRjaBhT7LRmfi1j1173",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_RNRq71KDOkzJnF7JzXYD2295",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 90,
+      "total_tokens": 672,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 198
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "51386669-52bf-4f98-bebb-f9aa89461f82",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工为正式员工，对 C 资料库无已有权限，该库不限项目组，且申请的是只读权限，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 738,
+      "completion_tokens": 43,
+      "total_tokens": 781,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 226
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.62
+  },
+  "图/Agent/0/2": {
+   "replies": [
+    {
+     "id": "91557934-6889-472d-9d39-67bd011797ee",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_Rw2uwZPNWKa4cUDVvnGj6258",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_6upXrNfLUw3vhV0eAvEC5023",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_ei1wHeWZjWzIM6G9RNr38646",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 79,
+      "total_tokens": 661,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 198
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "3274cae3-1fff-4c16-a0bb-c5006678695c",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 C 资料库只读权限，当前无该库权限，C 库不限定项目组，且员工为正式员工，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 727,
+      "completion_tokens": 46,
+      "total_tokens": 773,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 215
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.4
+  },
+  "图/Agent/1/0": {
+   "replies": [
+    {
+     "id": "c3f14b50-cd76-4cf4-8765-29dfe5317685",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_68koRvHQ4mQ6HT8UZyvh2205",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_TZtX5oZzqf6agkYvrgTs4065",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_5WnCz0Wok6H3DT8Chx0w5210",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 579,
+      "completion_tokens": 79,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 195
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "b1aaa8c8-2755-47c9-b3d7-13efb801578a",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工为正式员工，对 C 资料库无已有权限，该库不限项目组且非实习生写权限，符合提交审批条件\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 40,
+      "total_tokens": 764,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.57
+  },
+  "图/Agent/1/1": {
+   "replies": [
+    {
+     "id": "204abea3-74b2-434f-9d90-67a6867107d2",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "I'll check the details for this request.",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_YInwYU6UkV7ArOXVdOQe2307",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_hmT0dcbrt5rlXWILaOJJ4635",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_LCvqm2dg8VgGU7XojKXm5781",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 579,
+      "completion_tokens": 87,
+      "total_tokens": 666,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 195
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "7c4db0ea-262d-4ed7-a4e9-a19c17dc0d7a",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工明确申请 C 资料库写权限，当前无该库权限，C 库不限于本项目组，且员工为正式员工，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 732,
+      "completion_tokens": 46,
+      "total_tokens": 778,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 220
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.99
+  },
+  "图/Agent/1/2": {
+   "replies": [
+    {
+     "id": "96f2c0c9-a7f0-4eb0-8047-f8b7bb6d217a",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_JoGT1goi1PBc8YG7nCG57753",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_Gk5RnH2PeqrttADH20q63139",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_dAnsECUBn92aH0Yfo0HZ0722",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 579,
+      "completion_tokens": 79,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 195
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "0416dc44-d1e6-49bf-8279-2e234d91eeee",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工为正式员工，对 C 资料库无任何权限，且该库不对项目组限制开放，可提交写权限申请给资料库负责人审批。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 45,
+      "total_tokens": 769,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.26
+  },
+  "图/Agent/2/0": {
+   "replies": [
+    {
+     "id": "06ff8ed2-3205-4a8e-be78-b81bd96bbaaf",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_83G9HrRbA2FwfKaUTxay5388",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_0eBx7YNl1ClEKMQt8V8q5885",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_C8O2ljPxuzH6xQRLlCDR9999",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 79,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 197
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "fad3ad96-5ef2-4a6c-b9ef-5642090aed53",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"already\", \"reason\": \"你已拥有 B 资料库的写权限，高于所申请的只读权限。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 29,
+      "total_tokens": 755,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.12
+  },
+  "图/Agent/2/1": {
+   "replies": [
+    {
+     "id": "908cff1b-9370-4da1-aaa2-d7eb12dafa22",
+     "object": "chat.completion",
+     "created": 1798163781,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_byRETYHpz8s5at4Oj6F85828",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_5ibz7XfI0SXSHH8kXxPF3376",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_lxmOwz6lTbFjAUfogMTk8674",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 79,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 197
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "3cabf110-f3c8-400f-ad8c-bda5ef0f1e54",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"already\", \"reason\": \"该员工在 B 资料库已有写权限，高于所申请的只读权限，无需重复开通。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 33,
+      "total_tokens": 759,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.0
+  },
+  "图/Agent/2/2": {
+   "replies": [
+    {
+     "id": "2317aaed-12ed-450f-9b21-baba76d865c8",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_Immv9N1OW7PxDaCEFF541875",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_r3kCHZd579X4W01KIM7x3710",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_ccxF7OEDxifi2Sdi0jZd8672",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 79,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 197
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "cbd505db-a05b-4428-a817-9d8a5b0d3dec",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"already\", \"reason\": \"你在 B 资料库已有写权限，高于申请的只读权限，无需再申请。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 30,
+      "total_tokens": 756,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.19
+  },
+  "图/Agent/3/0": {
+   "replies": [
+    {
+     "id": "b2d484d1-5d4d-4035-9311-a975da52c27e",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_uCDx9i3g38H2Iw5KHxsE9593",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_0CEmMyaCN1Q0XPcvTxA56149",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_XMxCDLoFT6zfRWp6m6gC1824",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 79,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 197
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "85904cc3-71cb-40f6-afea-a592c3524d3b",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"D 资料库只对项目组开放，而您属于 B 项目组，不在该项目组内，无法申请该资料库权限。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 42,
+      "total_tokens": 768,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.2
+  },
+  "图/Agent/3/1": {
+   "replies": [
+    {
+     "id": "b9713a2a-bd82-4c6d-9ab6-c4b34bb0c18e",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_842wDUZkhMPn2u4PJJ8R7022",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_xGe0cecss3inIRGnPFdB5439",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_NX9WC34Z1Xfs5T6Z92oz7824",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 79,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 197
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "4d83c5bf-6628-4eaf-80f9-43d3f0c6b5c4",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"D 资料库只对项目组开放，而该员工属于 B 项目组，不在开放范围内。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 35,
+      "total_tokens": 761,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.13
+  },
+  "图/Agent/3/2": {
+   "replies": [
+    {
+     "id": "84cffdb1-aeee-4890-b7e0-128c6e4b0a0d",
+     "object": "chat.completion",
+     "created": 1798163782,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_u0GhXOd9y3ZM6ojVHH2Q9730",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_Run7SaGWUckMmdEMrcL54551",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_x3AJPdpsaXBWvqQ1hpj64381",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 79,
+      "total_tokens": 660,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 197
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "7b5cb0f6-5161-4eb3-91ee-f56920a8df1c",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"D 资料库只对项目组 B 开放，而员工属于项目组 B 之外的其他项目组（当前为 B 组? 需核实）\"}",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_72rqG3qz1UDKZytxvslW3292",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 68,
+      "total_tokens": 794,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "78294fdf-d8d0-44ce-a04c-bb56587ae517",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工已明确申请 D 资料库只读权限，当前无该库权限，该库虽限本项目组开放但员工正是 B 组成员，且为正式员工，故提交资料库负责人审批\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 823,
+      "completion_tokens": 54,
+      "total_tokens": 877,
+      "prompt_tokens_details": {
+       "cached_tokens": 640
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 183
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.91
+  },
+  "图/Agent/4/0": {
+   "replies": [
+    {
+     "id": "5e481d8c-38fe-4d0a-b85b-b1f759274d96",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_qIrwNrdmS8bUgm3rulnJ9133",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 22,
+      "total_tokens": 599,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 193
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "1ec23457-ff9d-48c8-9d3d-25fc83923ba1",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"clarify\", \"reason\": \"员工没有说明要申请哪个资料库，也没说明需要只读还是写权限。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 628,
+      "completion_tokens": 30,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 244
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.97
+  },
+  "图/Agent/4/1": {
+   "replies": [
+    {
+     "id": "3fffdfc2-96a9-4635-ade5-d51771f94403",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_t3hMkShhPIjrThZEtNLr6926",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 22,
+      "total_tokens": 599,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 193
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "7fb2f3f8-3899-42fe-b6a9-4ef79de00d9f",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"clarify\", \"reason\": \"您没有说明要申请哪个资料库（A、B、C、D）以及需要只读还是写权限，请补充后再办理。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 628,
+      "completion_tokens": 42,
+      "total_tokens": 670,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 244
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.01
+  },
+  "图/Agent/4/2": {
+   "replies": [
+    {
+     "id": "6e4e01a9-c4de-4523-aa8e-acc3b6c66327",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"clarify\", \"reason\": \"您没有说明要申请哪个资料库，以及需要只读还是写权限，请补充。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 577,
+      "completion_tokens": 32,
+      "total_tokens": 609,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 193
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.49
+  },
+  "图/Agent/5/0": {
+   "replies": [
+    {
+     "id": "b74fb235-45d5-43f2-aff7-de7b4afab248",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_s8LpmSxEjUPR6ztbUpIJ8396",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 578,
+      "completion_tokens": 22,
+      "total_tokens": 600,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 194
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "d311611e-007c-4d02-831f-495c0dd0eaeb",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"clarify\", \"reason\": \"员工没有说明申请 C 资料库的只读还是写权限，需要补充。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 629,
+      "completion_tokens": 30,
+      "total_tokens": 659,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 245
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.1
+  },
+  "图/Agent/5/1": {
+   "replies": [
+    {
+     "id": "0523ac61-2dee-4064-b481-83c30dbc2252",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_mYkPLAthtkEmzSJENclk7086",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 578,
+      "completion_tokens": 22,
+      "total_tokens": 600,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 194
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "37888655-bc4e-4f84-a243-07fe85e00e6a",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"clarify\", \"reason\": \"未说明是要申请哪个资料库（C 项目组？）以及只读还是写权限。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 629,
+      "completion_tokens": 33,
+      "total_tokens": 662,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 245
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.21
+  },
+  "图/Agent/5/2": {
+   "replies": [
+    {
+     "id": "44fd04b3-2595-4a6a-af74-06f1384e604c",
+     "object": "chat.completion",
+     "created": 1798163783,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_nh7xanzHrbAajnaSYvQh3604",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_ucFQdi9U5F3tkODkqWB05520",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_a5euktchqoOX0rSITONz0071",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 578,
+      "completion_tokens": 79,
+      "total_tokens": 657,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 194
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "7b925999-a291-4999-9d8f-34d47d414138",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"clarify\", \"reason\": \"您未说明要申请只读还是写权限，请补充后再办理。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 723,
+      "completion_tokens": 28,
+      "total_tokens": 751,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 211
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.37
+  },
+  "图/Agent/6/0": {
+   "replies": [
+    {
+     "id": "5cb0e1df-7b6b-4340-9f8f-7117f7806cb1",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_4rZYiTWI4lxlLUB4tBvQ6424",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_siebPcSnd2hbcuRbtHXT4744",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_sflQ8kdj6FEA6JXueFgG0857",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 79,
+      "total_tokens": 659,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 196
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "bae309d4-eea6-4034-bc19-05cf83a3da14",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"already\", \"reason\": \"您已拥有 D 资料库的写权限，高于所申请的只读权限。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 29,
+      "total_tokens": 754,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 213
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.02
+  },
+  "图/Agent/6/1": {
+   "replies": [
+    {
+     "id": "498a58f0-5951-4844-85c0-0eb4756cd823",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_63d14majFslcTkgerMLl6013",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_tlANv8smszgjDNQe9xZr3639",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_D1RgsFlK7YnkSLmTxQQG7996",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 79,
+      "total_tokens": 659,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 196
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "4c9e33bf-67d5-4773-b464-2bb876e693d7",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"already\", \"reason\": \"您已拥有 D 资料库的写权限，高于所申请的只读权限，无需再申请。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 33,
+      "total_tokens": 758,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 213
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.24
+  },
+  "图/Agent/6/2": {
+   "replies": [
+    {
+     "id": "4d910082-415c-48bd-8b00-fbb1b1c9ec5d",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_Byz7GjL0BIMHGcooIpp51413",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_mZQ03nPxeJZpygowZUIm0164",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_Tj7DONeXVts1IWLZCGTF4967",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"D\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 79,
+      "total_tokens": 659,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 196
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "2ecba53f-ae0f-4b59-992a-4a3b29f17fbc",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"already\", \"reason\": \"你已拥有 D 资料库的写权限，高于申请的只读权限。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 28,
+      "total_tokens": 753,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 213
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.23
+  },
+  "图/Agent/7/0": {
+   "replies": [
+    {
+     "id": "371832e8-4e82-4f26-aba3-3151248f1a89",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_BcEsi4wH8wUcIHGqH5tC3228",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_jLu7y4UBIncc05DXMpNK3498",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_aVLc8Vy1ipnMOrsqmrxt0371",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 583,
+      "completion_tokens": 79,
+      "total_tokens": 662,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 199
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "c6859466-786f-4a79-adc0-1a97ef2a3af9",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 A 资料库写权限，需求明确；现有权限为无，A 资料库不限本项目组，且非实习生，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 45,
+      "total_tokens": 773,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 216
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.35
+  },
+  "图/Agent/7/1": {
+   "replies": [
+    {
+     "id": "ede90a14-cdb2-483d-8bc9-ddf927a73133",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_SBKBeoJRSem2WGPRBp2A3641",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_i9bTT9qFyneErTvCKbOr2849",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_YTQDISGR4SGiAB4USZ7b8333",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 583,
+      "completion_tokens": 79,
+      "total_tokens": 662,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 199
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "1e527f77-ca81-4196-a325-7d2881cf4513",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工已说明申请 A 资料库写权限，目前无 A 资料库权限，该库不限于本项目组且员工为正式员工，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 47,
+      "total_tokens": 775,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 216
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.04
+  },
+  "图/Agent/7/2": {
+   "replies": [
+    {
+     "id": "6d5e15cd-f6a2-4862-a2f8-72fe8500a0ef",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_ab0jcx8AHmornlzC7ou55758",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_9Y6F0RYAjP9zL5InJOXB9015",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_cQPPfJysU3VUUdp70yYZ6517",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 583,
+      "completion_tokens": 79,
+      "total_tokens": 662,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 199
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "b47ba2cf-80eb-4d1e-89db-185872ed1481",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 A 资料库写权限，现无该库权限，A 库不限于本项目组开放（员工在 D 组），且为正式员工非实习生，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 53,
+      "total_tokens": 781,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 216
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.03
+  },
+  "图/Agent/8/0": {
+   "replies": [
+    {
+     "id": "76c09ce6-2697-439c-8bce-6595ac3f00e6",
+     "object": "chat.completion",
+     "created": 1798163784,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "我来查一下你的信息和 C 资料库的情况。",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_aXADaVOosufw68npCNJl5862",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_qiDgZE5p8eobnxqmu05m6550",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_18WySOxEOu7ENYmyNixS8665",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 89,
+      "total_tokens": 669,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 196
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "c2c7c2df-5896-43db-9ad5-f5e028101f4f",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"你是实习生，申请 C 资料库的写权限，按规则实习生申请写权限予以拒绝。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 735,
+      "completion_tokens": 33,
+      "total_tokens": 768,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 223
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.23
+  },
+  "图/Agent/8/1": {
+   "replies": [
+    {
+     "id": "b134f015-1b9a-4f65-81f3-5b7af6601abc",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_q5XAB8WXaBvMqiMUdLmu7025",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_agc0BZdPvDGEK3GvzREg5708",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_35E1vQBkNQBWE92LB1P64052",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 79,
+      "total_tokens": 659,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 196
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "98f505ba-4cef-4d7e-910f-48f244a8acc8",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"该员工是实习生，申请写权限，按规则拒绝。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 25,
+      "total_tokens": 750,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 213
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 0.94
+  },
+  "图/Agent/8/2": {
+   "replies": [
+    {
+     "id": "ac55a629-b03f-4289-9b03-eb0e6a857040",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_0pulZw1pfPoXWDj1Pz7i9627",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_ZHKN8lXvkskoFWPLJppX0148",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_aDzsypytqJtqKinUicGD0385",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 580,
+      "completion_tokens": 79,
+      "total_tokens": 659,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 196
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "6a291911-805f-4357-87ec-a4615c123438",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"您是实习生，申请 C 资料库写权限，按规则实习生申请写权限需拒绝。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 32,
+      "total_tokens": 757,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 213
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.01
+  },
+  "图/Agent/9/0": {
+   "replies": [
+    {
+     "id": "358df22d-5db2-4532-901a-fce6bd8c7fd7",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_UPN9Z2xZbgHjiyMvlAlk9359",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_QYeXI0U3BuqXGYe3QhoU6935",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_EaE1zAnKEMfwLYS1pS4X9663",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 579,
+      "completion_tokens": 79,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 195
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "8be741b7-2a6c-4a66-a415-7098068cc2b3",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 C 资料库只读权限，现有权限为无，C 资料库不限于本项目组，且只读不属于实习生被禁止的写权限，故提交资料库负责人审批。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 53,
+      "total_tokens": 777,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.06
+  },
+  "图/Agent/9/1": {
+   "replies": [
+    {
+     "id": "3442cd9f-b934-4176-8971-5687c588fb6c",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_UIkLC5EuoIwugaZTW8Zh4251",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_KeH3TLb3X5o5T6GrJ1bD1913",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_oyjq38tIM8xLdIGwLGBO0314",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 579,
+      "completion_tokens": 79,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 195
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "759484fb-82f1-4372-9724-ba822b31a2bf",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 C 资料库只读权限，目前无该库权限，该库不限于本项目组，且实习生的只读申请不在拒绝范围内，提交负责人审批。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 48,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.32
+  },
+  "图/Agent/9/2": {
+   "replies": [
+    {
+     "id": "e21676fb-d42b-48ce-b443-af9b201efc53",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_E2jieekIXuZpAuLb6puF7509",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_697OaQoSSh8W97yLuqug1173",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_MfbDm8vwYWusfdNVFshh5445",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"C\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 579,
+      "completion_tokens": 79,
+      "total_tokens": 658,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 195
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "c65ebd42-5d65-4349-a900-26f7f1ba0c6b",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 C 资料库只读权限，目前无已有权限，C 资料库不限制项目组，且实习生申请只读不属拒绝情形，故提交负责人审批。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 50,
+      "total_tokens": 774,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.56
+  },
+  "图/Agent/10/0": {
+   "replies": [
+    {
+     "id": "6b2e604e-4cb3-451a-98d0-cc81d385721b",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_BHBJjbexWeQ67U3ngowj6178",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_L1DqbSxWjNqjEvjpShSK1200",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_72LG2uSHLwMJNu1PnkZk2006",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 79,
+      "total_tokens": 663,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 200
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "26f6385b-880c-42b7-b81c-9155fc1469ec",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"你是实习生，申请 B 资料库的写权限，按规则实习生写权限申请需拒绝。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 33,
+      "total_tokens": 763,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 218
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.13
+  },
+  "图/Agent/10/1": {
+   "replies": [
+    {
+     "id": "f1784f95-5cb8-4460-8cf3-d57bb812628a",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_pU6JXvo2C10iJFAliVCY0195",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_7eGZP5GHNuRKk1dIRSJt5011",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_9IQhtpLiA06AEB63yuTa3479",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 79,
+      "total_tokens": 663,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 200
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "2d185896-21ef-4ce6-af3d-cf069c1f9f16",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"你目前是实习生，申请 B 资料库的写权限按规定不予受理。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 29,
+      "total_tokens": 759,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 218
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.15
+  },
+  "图/Agent/10/2": {
+   "replies": [
+    {
+     "id": "cfc45581-d0f0-4200-b330-e8a78259d5c7",
+     "object": "chat.completion",
+     "created": 1798163785,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_9SuekcXsvPGFuA11Rs244508",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_xp40akmfJyLRFyBqKJdc5266",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_FUIm0DkofiVBacFSZ7gf9024",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"B\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 79,
+      "total_tokens": 663,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 200
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "09e1224a-5375-4469-9826-9ca7c7998a35",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"reject\", \"reason\": \"你是实习生，申请写权限按规则被拒绝。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 23,
+      "total_tokens": 753,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 218
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.29
+  },
+  "图/Agent/11/0": {
+   "replies": [
+    {
+     "id": "f4f1e0b6-8647-493f-af79-060a9f0c85d7",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_k1mqQcVw5EZi2lY2pK4C5850",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_0nGMQxyoLDqnJIciijLB0077",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_BSwOkn0m0ZA573tOtac37828",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 79,
+      "total_tokens": 661,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 198
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "a7744957-1dda-4839-bb42-bebf76417615",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工申请 A 资料库写权限，现有权限为只读，非项目组限制库且为正式员工，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 41,
+      "total_tokens": 769,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 216
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.11
+  },
+  "图/Agent/11/1": {
+   "replies": [
+    {
+     "id": "88300fae-82c7-40aa-a369-2996ebce415e",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_Bji74IYvHWC0TCqeKMGP9239",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_kTl1NubkBmjU8elMNnsY5219",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_lVZazxFsX1yK71IqUwV65310",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 79,
+      "total_tokens": 661,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 198
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "b94a1aee-6da0-4ab4-8708-407649089e27",
+     "object": "chat.completion",
+     "created": 1798163787,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工是正式员工，A 资料库非仅限本项目组，且当前仅有只读权限，申请写权限符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 41,
+      "total_tokens": 769,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 216
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.63
+  },
+  "图/Agent/11/2": {
+   "replies": [
+    {
+     "id": "4ea90a4e-0936-4b75-8131-1b167a1caca2",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+         {
+          "index": 0,
+          "id": "call_00_PRhEH1fiOkxqp9QxRivZ9296",
+          "type": "function",
+          "function": {
+           "name": "get_employee",
+           "arguments": "{}"
+          }
+         },
+         {
+          "index": 1,
+          "id": "call_01_VcZMy7uU0NfR4F0N8UNA0108",
+          "type": "function",
+          "function": {
+           "name": "get_access",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         },
+         {
+          "index": 2,
+          "id": "call_02_JSzopbtg5uyg9G42hsvT6906",
+          "type": "function",
+          "function": {
+           "name": "get_library",
+           "arguments": "{\"library\": \"A\"}"
+          }
+         }
+        ]
+       },
+       "logprobs": null,
+       "finish_reason": "tool_calls"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 582,
+      "completion_tokens": 79,
+      "total_tokens": 661,
+      "prompt_tokens_details": {
+       "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 198
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    },
+    {
+     "id": "3555502e-fd19-41cb-a19e-608ff2dc284c",
+     "object": "chat.completion",
+     "created": 1798163786,
+     "model": "deepseek-flash",
+     "choices": [
+      {
+       "index": 0,
+       "message": {
+        "role": "assistant",
+        "content": "{\"result\": \"submit\", \"reason\": \"员工已明确申请 A 资料库写权限，现有权限为只读，该资料库非本项目组专属，且为正式员工，符合提交审批条件。\"}"
+       },
+       "logprobs": null,
+       "finish_reason": "stop"
+      }
+     ],
+     "usage": {
+      "prompt_tokens": 728,
+      "completion_tokens": 46,
+      "total_tokens": 774,
+      "prompt_tokens_details": {
+       "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0,
+       "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 216
+     },
+     "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+    }
+   ],
+   "seconds": 1.05
+  }
+ }
+}

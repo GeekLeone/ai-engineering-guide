@@ -20,6 +20,7 @@ import chM5 as m5
 import numpy as np
 import ch09 as a
 import ch14 as w
+import chE1 as e1
 
 
 class Writes(unittest.TestCase):
@@ -505,6 +506,34 @@ class Diffusion(unittest.TestCase):
     def test_too_much_guidance_hits_the_limit(self):
         pushed = m5.sample(self.model, self.start, 2, steps=20, guidance=20)
         self.assertGreater((np.abs(pushed).max(axis=1) > m5.LIMIT - 0.01).mean(), 0.5)
+
+
+class Framework(unittest.TestCase):
+    def test_graph_agrees_with_the_function(self):
+        app = e1.build_workflow()
+        for employee_id, _, expected, extracted in e1.CASES:
+            by_hand = e1.decide(employee_id, extracted["library"], extracted["level"])
+            self.assertEqual(app.invoke({"employee_id": employee_id, **extracted})["result"], by_hand)
+            self.assertEqual(by_hand, expected)
+
+    def test_hand_loop_stops_with_fallback(self):
+        self.assertEqual(e1.hand_loop(e1.stuck_model), (e1.FALLBACK, 8))
+
+    def test_framework_limit_raises_instead_of_answering(self):
+        answer, requests = e1.run_graph_loop(recursion_limit=16)
+        self.assertEqual(requests, 8)
+        self.assertIn("GraphRecursionError", answer)
+
+    def test_counting_in_state_reaches_fallback(self):
+        self.assertEqual(e1.run_graph_loop(max_requests=8), (e1.FALLBACK, 8))
+
+    def test_resume_reruns_the_node(self):
+        for split, times in ((False, 2), (True, 1)):
+            sent, thread = [], {"configurable": {"thread_id": "t"}}
+            app = e1.build_approval(sent, split).compile(checkpointer=e1.InMemorySaver())
+            app.invoke({"library": "C"}, thread)
+            self.assertEqual(app.invoke(e1.Command(resume="批准"), thread)["status"], "已开通")
+            self.assertEqual(len(sent), times)
 
 
 class Loop(unittest.TestCase):
