@@ -40,3 +40,4 @@ article pre{white-space:pre-wrap;overflow-wrap:anywhere}article .snippet pre{whi
 @media(max-width:560px){.bank .entry summary small{order:0}.bank .entry summary b{flex:1 1 62%}}
 @media(max-width:780px){.pick{top:66px;padding:8px 0}.pick .filters{padding-bottom:8px}.topics{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px;padding:0 4px}.topics::-webkit-scrollbar{display:none}.kinds button{padding:4px 12px;font-size:14px}}
 .entry[data-ready] summary:not(:has(span)):after{margin-left:auto}
+.reading.solo{display:block;max-width:715px;margin:auto}

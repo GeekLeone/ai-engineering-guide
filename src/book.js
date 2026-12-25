@@ -77,6 +77,8 @@ export const label=id=>id[0]==='P'?'编程基础 '+id:id[0]==='M'?'模型知识 
 export function unit(id){return id[0]==='P'?7:id[0]==='M'?6:id[0]==='E'?5:[4,7,12,17,18].findIndex(v=>Number(id)<=v)}
 // 面试题和线上故障，按热度排好了序。来源和排序依据见 docs/research。
 export const questions=JSON.parse(read('src/content/questions.json'));
+// 基础自测：仓库根目录的 diagnosis.md，站内另成一页。链接换成站内地址。
+export const selfcheck=marked.parse(read('diagnosis.md').replace(/^# .*\n/,'').replace(/\[回课程目录\]\(README\.md\)\s*/,'')).replace(/href="src\/content\/ch(\w+)\.md"/g,(_,id)=>'href="./'+lessons.find(x=>String(x.id)===id).slug+'.html"').replaceAll('<table>','<div class="table"><table>').replaceAll('</table>','</table></div>');
 export const pages={index:'首页',courses:'课程目录',paths:'岗位路线',questions:'面试与排障',labs:'实验室'};
 export const routes=[
  ['AI 应用','RAG 与知识库','拿到一条错误回答，说清它错在检索、生成还是展示，并拿出证据。','01–07、16、17','一份文档版本对照实验，附原始输入、标准答案和失败复盘。'],
