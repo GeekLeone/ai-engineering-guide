@@ -23,6 +23,7 @@ import ch14 as w
 import chE1 as e1
 import chE2 as e2
 import chE3 as e3
+import chE4 as e4
 
 
 class Writes(unittest.TestCase):
@@ -607,6 +608,50 @@ class KnowledgeBase(unittest.TestCase):
         e3.purge(stores, "报价表")
         self.assertEqual(e3.copies(stores, "报价表"), {"索引": 0, "回答缓存": 0})
         self.assertEqual(len(stores["回答缓存"]), 1)
+
+
+class Gateway(unittest.TestCase):
+    def test_shared_quota_starves_the_helpdesk(self):
+        arrivals = e4.one_minute()
+        self.assertEqual(e4.admit(arrivals), {"服务台": 8, "市场部": 110, "研发": 2})
+        fair = e4.admit(arrivals, {"服务台": (60, 10), "市场部": (40, 10), "研发": (20, 5)})
+        self.assertEqual((fair["服务台"], fair["研发"]), (60, 10))
+        self.assertLess(fair["市场部"], 30)
+
+    def test_bucket_refills(self):
+        bucket = e4.Bucket(60, 2)
+        self.assertEqual([bucket.take(0), bucket.take(0), bucket.take(0), bucket.take(1)], [True, True, False, True])
+
+    def test_routing_cost_sits_between(self):
+        cheap, routed, dear = (e4.daily_cost(choose) for choose in (lambda t: "deepseek-flash", e4.ROUTES.get, lambda t: "deepseek-v4-pro"))
+        self.assertLess(cheap, routed)
+        self.assertLess(routed, dear)
+
+    def test_budget_caps_the_wait(self):
+        self.assertEqual(e4.timeline(None, 10, 3, [1, 2])[1], 33)
+        steps, end = e4.timeline(8, 4, 3, [0.5, 1], floor=2)
+        self.assertEqual(end, 8)
+        self.assertIn("放弃", steps[-1])
+
+    def test_breaker_beats_retry(self):
+        direct, retry, breaker = (e4.drill(s) for s in ("直连", "重试", "断路器加备用"))
+        self.assertEqual((direct["失败"], retry["失败"], breaker["失败"]), (1800, 1800, 0))
+        self.assertEqual(retry["打到故障服务商"], 3 * direct["打到故障服务商"])
+        self.assertLess(breaker["打到故障服务商"], 100)
+        self.assertLess(breaker["恢复后多久切回"], 31)
+
+    def test_check_and_normalize(self):
+        self.assertEqual(e4.check('{"title": "x", "priority": "高", "quantity": 3}')[1], [])
+        loose = '{"title": "x", "priority": "urgent", "quantity": "3", "due_date": "2026/12/31"}'
+        self.assertEqual(len(e4.check(loose)[1]), 3)
+        self.assertEqual(e4.check(e4.normalize(loose))[1], [])
+        self.assertTrue(e4.check(e4.normalize('{"title": "x", "priority": "高", "quantity": "三台"}'))[1])
+        self.assertTrue(e4.check("不是 JSON")[1])
+
+    def test_two_shapes_become_one(self):
+        a = {"choices": [{"message": {"tool_calls": [{"function": {"name": "t", "arguments": "{\"k\": 1}"}}]}}]}
+        b = {"content": [{"type": "text", "text": "好"}, {"type": "tool_use", "name": "t", "input": {"k": 1}}]}
+        self.assertEqual(e4.to_common(a), e4.to_common(b))
 
 
 class Loop(unittest.TestCase):

@@ -124,7 +124,7 @@
 
 ## 写完之后
 
-把进度登记到三个地方：`src/content/catalog.json` 里这一章的“进度”改成“新稿”；`README.md` 里这一章的链接文字改成“新稿”；`docs/01-curriculum.md` 第 07 节的对照表。
+把进度登记到三个地方：`src/content/catalog.json` 里这一章的“进度”改成“新稿”；`README.md` 里给这一章加上“阅读”链接；`docs/01-curriculum.md` 第 07 节的对照表。
 
 然后按顺序检查：
 

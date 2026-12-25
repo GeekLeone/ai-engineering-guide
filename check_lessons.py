@@ -11,7 +11,7 @@ from pathlib import Path
 
 for p in [Path("README.md"), Path("diagnosis.md"), *Path("src/content").glob("ch*.md")]:
     text = p.read_text(encoding="utf8")
-    for url in re.findall(r'\]\(([^)]+)\)', text):
+    for url in re.findall(r'\]\(([^)]+)\)', re.sub(r'```.*?```', '', text, flags=re.S)):      # 代码块里的不是链接
         if not url.startswith('https://'):
             assert (p.parent/url).is_file(), (p,url)
     assert '@@' not in text, p

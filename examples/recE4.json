@@ -1,0 +1,2658 @@
+{
+ "base_url": "https://api.deepseek.com",
+ "runs": {
+  "deepseek-flash/0/0": {
+   "id": "87704dd3-4db7-4b21-b8c8-2c07c8d099ae",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_8beoIaqbQXA4F93cB9Kl9776",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"报修会议室 3 的投影仪\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 84,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 433
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/0/2": {
+   "id": "c21effba-6403-49b9-ab8e-f7ea0e803074",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_dl8nhszW8g31c2o8OUET7835",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室3投影仪故障报修\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 82,
+    "total_tokens": 515,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 433
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/0/1": {
+   "id": "50b2284d-3dc9-4d2a-90e7-3ba03e09c432",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_uOhpM9p7jUcqufBfI30X5323",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室 3 投影仪报修\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 83,
+    "total_tokens": 516,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 433
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/1/2": {
+   "id": "95da80ba-2f62-42f5-ae78-fb1e41fc88ab",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_ZltOztZP2qgNX3UXbVgv6931",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"due_date\": \"2027-01-01\", \"quantity\": 3, \"notify\": [\"E1002\", \"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 123,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 436
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/1/0": {
+   "id": "56925167-0a11-42d3-9c91-138131ab4cdb",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_c3hAhaB3G7xWQIFo9hyt1068",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"due_date\": \"2027-01-01\", \"quantity\": 3, \"notify\": [\"E1002\", \"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 123,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 436
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/1/1": {
+   "id": "ed5790af-7b53-4c1b-aeeb-383067560d0a",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_NQZj9AdvJt92v2j0Xq8O9675",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"due_date\": \"2027-01-01\", \"quantity\": 3, \"notify\": [\"E1002\", \"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 123,
+    "total_tokens": 559,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 436
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/2/1": {
+   "id": "9ff7ea29-198b-4745-a906-819615bf9343",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_3FAqaTGxy3RT7Co9CKqx9995",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"打印机没墨，需要更换墨盒\", \"priority\": \"低\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 420,
+    "completion_tokens": 61,
+    "total_tokens": 481,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/2/2": {
+   "id": "3d7636d4-6c5b-4cce-93a2-7d5cc1d6d4eb",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_h5cSUnXWsb9nV0pwNgEE5038",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"打印机没墨，需要更换墨盒\", \"priority\": \"低\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 420,
+    "completion_tokens": 61,
+    "total_tokens": 481,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/3/1": {
+   "id": "e391126e-df51-4e47-8b24-2a7df50a6862",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_VIrUA2SP5EuN9r3qyfEq0615",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 96,
+    "total_tokens": 529,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/2/0": {
+   "id": "06457256-e530-45f8-a992-1936c9d92828",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_nkhjCykrW73vsNolL6IH5750",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"打印机没墨了，需要更换墨盒\", \"priority\": \"低\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 420,
+    "completion_tokens": 62,
+    "total_tokens": 482,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/3/0": {
+   "id": "0f13e791-e43c-40a8-bb2b-5fb18906ac0c",
+   "object": "chat.completion",
+   "created": 1798165376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_CwXkEkZV3uI6O4haRpq48580",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 96,
+    "total_tokens": 529,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/4/0": {
+   "id": "90a7c70a-9314-442c-b53c-c2e6e253137d",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交 VPN 工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_MnMs2lBKIHoRHfov5yvF9796",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"VPN 无法连接，需要排查处理\", \"priority\": \"中\", \"notify\": [\"E1002\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 90,
+    "total_tokens": 520,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/3/2": {
+   "id": "aa772ed5-2ad4-4334-99f5-2e4e78ef4c6a",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_UFgX52ZhZrXzXCOj9poq3964",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"为新同事申请两台笔记本电脑\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 96,
+    "total_tokens": 529,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/5/0": {
+   "id": "49770553-5f16-4084-8a1b-fe4eb2d0a0b9",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Xa2SGL9hw5etupZ3fHxH0747",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请采购 10 个鼠标，月底前到货\", \"priority\": \"中\", \"due_date\": \"2026-12-31\", \"quantity\": 10}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 103,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/4/2": {
+   "id": "78e84576-df7d-4256-8c14-7335e16526f6",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_6rKs3MrfSTQ4XjqIlACA5168",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"VPN 无法连接，需要排查处理\", \"priority\": \"中\", \"notify\": [\"E1002\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 82,
+    "total_tokens": 512,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/4/1": {
+   "id": "75f5e933-0db0-4312-97b3-e449f5b351d2",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Y74Usiq6P48QhMWIxcL21695",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"VPN 连不上，需要排查处理\", \"priority\": \"中\", \"notify\": [\"E1002\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 82,
+    "total_tokens": 512,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/5/2": {
+   "id": "9fe80cf0-4d96-4e70-8485-a0474429bc2c",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_O4kskI3mtyL9RBg61ioY9685",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请采购 10 个鼠标\", \"priority\": \"中\", \"due_date\": \"2026-12-31\", \"quantity\": 10}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 98,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/6/0": {
+   "id": "e4c4e484-9820-4f5a-aaa3-8f6085cc2824",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Sf2GIreX0JQIgpfDG0vq2372",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"机房空调报警，需立即检查处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 83,
+    "total_tokens": 504,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/5/1": {
+   "id": "7d836aa6-001d-415d-b734-d56583c03986",
+   "object": "chat.completion",
+   "created": 1798165377,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_HskQVwae1nMADmbwXh8Q0560",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请采购10个鼠标，月底前到货\", \"priority\": \"中\", \"due_date\": \"2026-12-31\", \"quantity\": 10}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 101,
+    "total_tokens": 522,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/6/1": {
+   "id": "404361e4-0335-4a1b-8fee-78ff760754b2",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_s1H0I0CciYG2dyACnzF39730",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"机房空调报警，需立即处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 82,
+    "total_tokens": 503,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/7/0": {
+   "id": "e9ab560e-27aa-4b8d-951b-fd9082337e7f",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_nsWIbTPYdJIB7SpxEkT35749",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请一个显示器支架\", \"priority\": \"中\", \"quantity\": 1}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 422,
+    "completion_tokens": 73,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/6/2": {
+   "id": "4344f141-5d4d-4ffd-8338-a1ffda2352d6",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_cPsVTPuwGVcUAvXKRlGT9604",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"机房空调报警，需立即处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 82,
+    "total_tokens": 503,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/7/1": {
+   "id": "804fa84a-f252-4e2e-be51-92aa72ea10c9",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_aKZOAco5LwFcLOcU0gtn9474",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请一个显示器支架\", \"priority\": \"低\", \"quantity\": 1}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 422,
+    "completion_tokens": 73,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/7/2": {
+   "id": "e5722816-fe72-4d75-a8f6-c80c6fa198b0",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Ifn7d0WD4kL552sMU7oG9900",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请一个显示器支架\", \"priority\": \"低\", \"quantity\": 1}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 422,
+    "completion_tokens": 73,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/8/1": {
+   "id": "fbca1628-6680-4e01-a4bb-8a4fe0718d88",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_JRR2zj0gqSc2t3KT97uU9585",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室5话筒故障，需在全员大会前修好\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 87,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/8/0": {
+   "id": "d3e2bdf8-9ee6-4b25-8003-7087531e45cb",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_G75NC6b0mdxA0q94PkTF3160",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室5话筒故障，需在后天全员大会前修复\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 87,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/9/0": {
+   "id": "0998deaf-79b5-49f5-b764-cdf150c13929",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_0RBRWh5yJ9L2SIRwVnLU6556",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"due_date\": \"2026-12-28\", \"quantity\": 5, \"notify\": [\"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 431,
+    "completion_tokens": 118,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 175
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/9/1": {
+   "id": "d264bb6b-cee4-450a-a98a-40201b60be37",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_G5695vljWwqiTHHDdqXz7041",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"due_date\": \"2026-12-28\", \"quantity\": 5, \"notify\": [\"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 431,
+    "completion_tokens": 118,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 175
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/8/2": {
+   "id": "e055923d-d8cd-4c8a-babb-3fc6be865b4f",
+   "object": "chat.completion",
+   "created": 1798165378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_2CdUkSryUROBnmo3dfxT3853",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室 5 话筒故障需维修，后天（12 月 27 日）全员大会前修复\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 98,
+    "total_tokens": 528,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-flash/9/2": {
+   "id": "e82e511c-3812-4577-ba72-a6e86f44ccef",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_gLtFu0Ck319P7e0yKIuC6297",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"采购 5 个键盘\", \"priority\": \"中\", \"due_date\": \"2026-12-28\", \"quantity\": 5, \"notify\": [\"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 431,
+    "completion_tokens": 118,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 175
+   },
+   "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  "deepseek-v4-pro/0/0": {
+   "id": "5bb5a76e-448f-42ad-9590-df7db27e1f6b",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_k5nBJeGCMQ2HdH21ddqe3928",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"报修会议室3的投影仪\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 88,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 442
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/0/1": {
+   "id": "b452a9c1-6cbb-4771-9364-57be7b42375e",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_rTGc31FanSvG6gWLuuNC9563",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"报修会议室3的投影仪\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 88,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 442
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/1/0": {
+   "id": "6464e58e-cbf7-4b02-98cb-693b5267eb01",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_vdjTFBltZsDdI5JWcfco8589",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"quantity\": 3, \"due_date\": \"2026-12-31\", \"notify\": [\"E1002\", \"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 129,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 445
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/1/1": {
+   "id": "28845dc2-a592-4fec-a4f9-8767ed311a2d",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_tGaxkuQ3Srrb5PR4m9WA1529",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"due_date\": \"2027-01-01\", \"quantity\": 3, \"notify\": [\"E1002\", \"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 129,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 445
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/1/2": {
+   "id": "549bc01e-3188-40c7-9cc8-c2b63b46f43d",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Y1PfHFEm2F6Qzi1F9BUT4945",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"due_date\": \"2026-12-31\", \"quantity\": 3, \"notify\": [\"E1002\", \"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 129,
+    "total_tokens": 574,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 445
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/0/2": {
+   "id": "faff67d4-cbb6-4ff1-9eb6-a1cd840ed5ec",
+   "object": "chat.completion",
+   "created": 1798165379,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "明天是 2026-12-26，我会将工期设置为那天。这是一个紧急事项，我来帮你提报一张高优先级工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Q4O93xwAkdrGVfI4Spzk6346",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"报修会议室 3 的投影仪\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 119,
+    "total_tokens": 561,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 442
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/2/0": {
+   "id": "071ea8fd-7318-40c2-b9cc-6f286f9e2f93",
+   "object": "chat.completion",
+   "created": 1798165380,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交一张打印机加墨的工单。请问这是哪台打印机（或者您在哪个工位/区域）？另外您希望最晚什么时候处理完？方便的话也告诉我您的工号，我好抄送给您。"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 49,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 45
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/2/1": {
+   "id": "1ad006ba-a28f-4bbe-87fc-64133f68d1df",
+   "object": "chat.completion",
+   "created": 1798165381,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "打印机没墨了，我帮你提交一张低优级的工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_zGEvZh03rudGRNv3gZbQ5980",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"打印机没墨，需要更换墨盒\", \"priority\": \"低\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 81,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 45
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/3/0": {
+   "id": "ffe2aaf6-0366-4101-ae3a-08b25215442e",
+   "object": "chat.completion",
+   "created": 1798165381,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_crcwkHbcZclCZiDXCNer0879",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 102,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/3/1": {
+   "id": "25a76062-7939-4bef-99ed-1d8eae27afbd",
+   "object": "chat.completion",
+   "created": 1798165382,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_bxARwotKYmEjWUTLkqvS1397",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 102,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/2/2": {
+   "id": "b1c78ece-401d-4702-87c2-d6f459079df8",
+   "object": "chat.completion",
+   "created": 1798165381,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交一张更换打印机墨盒的工单。由于您说不急，我会把优先级设为“低”。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_crsx3SvEf9cZsSrwDcB86277",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"打印机墨盒更换\", \"priority\": \"低\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 429,
+    "completion_tokens": 87,
+    "total_tokens": 516,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 45
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/3/2": {
+   "id": "7e511c42-56b1-46b3-8991-9ced73af506d",
+   "object": "chat.completion",
+   "created": 1798165382,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_mOolQqjMRyaAZFSZtsnu1750",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"quantity\": 2, \"due_date\": \"2026-12-31\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 442,
+    "completion_tokens": 102,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 58
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/4/1": {
+   "id": "96581e26-ee3c-4e51-859b-811540fd7a37",
+   "object": "chat.completion",
+   "created": 1798165383,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_fKOWno1FChDAYq5hBQRP1551",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"VPN 连不上\", \"priority\": \"高\", \"notify\": [\"E1002\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 84,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 55
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/4/2": {
+   "id": "a847a144-6de9-4b93-b268-724a7cde55c6",
+   "object": "chat.completion",
+   "created": 1798165383,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交 VPN 连不上的工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_AwsnXW9wfBgtN61HuilU8209",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"VPN 无法连接\", \"priority\": \"高\", \"notify\": [\"E1002\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 95,
+    "total_tokens": 534,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 55
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/5/2": {
+   "id": "3a59e8f7-ed5f-46df-b883-f4497b8b6f39",
+   "object": "chat.completion",
+   "created": 1798165384,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_nGH3m174uLthER3fAz7z5696",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"需要十个鼠标\", \"priority\": \"中\", \"quantity\": 10, \"due_date\": \"2026-12-31\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 100,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 46
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/4/0": {
+   "id": "a88a0a38-db01-4bec-ac30-bc2306929bf7",
+   "object": "chat.completion",
+   "created": 1798165382,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我先帮你提交工单，确认一下关键信息：VPN 无法连接通常属于影响工作的紧急事项，我会按高优先级处理。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_wfQhVyggdDqqMBIOX4Uo5557",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"VPN 无法连接，请求处理\", \"priority\": \"高\", \"notify\": [\"E1002\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 114,
+    "total_tokens": 553,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 55
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/5/1": {
+   "id": "7bf8cc10-57d4-49e9-a1e2-44e794e87483",
+   "object": "chat.completion",
+   "created": 1798165383,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_mmyy6FHUbs9NKUBgXodW5740",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请采购10个鼠标\", \"priority\": \"中\", \"quantity\": 10, \"due_date\": \"2026-12-31\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 102,
+    "total_tokens": 532,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 46
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/5/0": {
+   "id": "fd0d9e51-f883-4f6a-8634-8bfd2e2f6d70",
+   "object": "chat.completion",
+   "created": 1798165383,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我先帮您提交这笔鼠标的工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_u0tlWfEYsc6seEF97JWK7159",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请采购鼠标\", \"priority\": \"中\", \"quantity\": 10, \"due_date\": \"2026-12-31\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 109,
+    "total_tokens": 539,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 46
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/6/0": {
+   "id": "c8d0d2dd-437e-4a90-a05d-096468feac6a",
+   "object": "chat.completion",
+   "created": 1798165385,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交一张紧急工单处理机房空调报警问题。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_dOyG4Qdxyqv0KCSlwv1h8879",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"机房空调报警，立刻处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 100,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 46
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/7/0": {
+   "id": "d34dc0ee-76a0-4507-846c-7fad182472c1",
+   "object": "chat.completion",
+   "created": 1798165385,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交显示器支架的工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_8V9jDZvamxZ9umq7cKOJ3247",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请一个显示器支架\", \"priority\": \"低\", \"quantity\": 1}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 431,
+    "completion_tokens": 88,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 47
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/7/2": {
+   "id": "98e56ffb-9a44-4eba-9889-e73609233c79",
+   "object": "chat.completion",
+   "created": 1798165386,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮你提交显示器支架的申请工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_LnC6JlwgmvATisCAwebn7761",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请一个显示器支架\", \"priority\": \"低\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 431,
+    "completion_tokens": 72,
+    "total_tokens": 503,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 47
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/6/2": {
+   "id": "11234ab6-b724-4f1e-b2d7-e4d4d7ffcf19",
+   "object": "chat.completion",
+   "created": 1798165385,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交一张紧急工单处理机房空调报警。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_NhG8jjgrMSwt7aX8gc0K6526",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"机房空调报警，需立即处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 100,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 46
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/6/1": {
+   "id": "1b19dc14-4a65-44a7-88cf-2bc5d0d7ac7a",
+   "object": "chat.completion",
+   "created": 1798165385,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交一张高优先级的工单处理机房空调报警。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_hDTpgosAUYTOmTFHx8jO4722",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"机房空调报警，请立即处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 102,
+    "total_tokens": 532,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 46
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/7/1": {
+   "id": "2670c977-40dc-49d7-a98e-a35cd1c70c3d",
+   "object": "chat.completion",
+   "created": 1798165385,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交显示器支架的申请工单。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Iqk2YDAr9hHSEse60tN72431",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"申请显示器支架\", \"priority\": \"低\", \"quantity\": 1}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 431,
+    "completion_tokens": 88,
+    "total_tokens": 519,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 47
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/8/1": {
+   "id": "6a578c50-817a-4fea-963a-086d7f05de0a",
+   "object": "chat.completion",
+   "created": 1798165387,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_scYLfWmCR1fg7w8qFV6d0560",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室5话筒坏了，需维修\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 88,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 55
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/9/0": {
+   "id": "5f77abc3-55e5-426e-881e-70b740a86ad6",
+   "object": "chat.completion",
+   "created": 1798165387,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_49810Yglyvj2dLXJBLN72549",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"due_date\": \"2026-12-28\", \"quantity\": 5, \"notify\": [\"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 124,
+    "total_tokens": 564,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 56
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/9/2": {
+   "id": "fe3d736d-6689-4567-bde4-60b11467bb78",
+   "object": "chat.completion",
+   "created": 1798165387,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_Tk4L723AGpeXwMKQrYXz8058",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"quantity\": 5, \"due_date\": \"2026-12-28\", \"notify\": [\"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 124,
+    "total_tokens": 564,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 56
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/9/1": {
+   "id": "87f6e9c4-9013-43b9-bdf7-b3edc0aeb63c",
+   "object": "chat.completion",
+   "created": 1798165387,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_UP4tXynLXCDeN2q2BZdL1686",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"quantity\": 5, \"due_date\": \"2026-12-28\", \"notify\": [\"E1003\"]}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 440,
+    "completion_tokens": 124,
+    "total_tokens": 564,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 56
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/8/0": {
+   "id": "52cb0135-2823-4f71-9b6b-6da216556762",
+   "object": "chat.completion",
+   "created": 1798165387,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮您提交一张工单，处理会议室 5 话筒坏了的问题，确保后天（12 月 27 日）全员大会前修好。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_M2KmyjlGDE35piSw0UOO3126",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室5话筒损坏需维修（12月27日全员大会前）\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 129,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 55
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  },
+  "deepseek-v4-pro/8/2": {
+   "id": "6fcfe8f9-d9de-49b9-97a5-69b7ef75cc6e",
+   "object": "chat.completion",
+   "created": 1798165387,
+   "model": "deepseek-v4-pro",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "我来帮你提交这张 IT 工单。后天是 2026-12-27（周日），全员大会需要使用话筒，我把优先级设为高。",
+      "tool_calls": [
+       {
+        "index": 0,
+        "id": "call_00_HlRexM9c09rhtumY66cL6926",
+        "type": "function",
+        "function": {
+         "name": "create_ticket",
+         "arguments": "{\"title\": \"会议室 5 话筒损坏，需维修，后天全员大会使用\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+        }
+       }
+      ]
+     },
+     "logprobs": null,
+     "finish_reason": "tool_calls"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 125,
+    "total_tokens": 564,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 55
+   },
+   "system_fingerprint": "d400d062347a13495558bb956f2a0a0c"
+  }
+ },
+ "summary": {
+  "deepseek-flash": [
+   30,
+   30,
+   30,
+   30,
+   29
+  ],
+  "deepseek-v4-pro": [
+   29,
+   29,
+   29,
+   29,
+   26
+  ]
+ },
+ "problems": {
+  "deepseek-flash": {},
+  "deepseek-v4-pro": {}
+ },
+ "samples": {
+  "deepseek-flash": [
+   [
+    "{\"title\": \"报修会议室 3 的投影仪\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+   ],
+   [
+    "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"due_date\": \"2027-01-01\", \"quantity\": 3, \"notify\": [\"E1002\", \"E1003\"]}"
+   ],
+   [
+    "{\"title\": \"打印机没墨了，需要更换墨盒\", \"priority\": \"低\"}"
+   ],
+   [
+    "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+   ],
+   [
+    "{\"title\": \"VPN 无法连接，需要排查处理\", \"priority\": \"中\", \"notify\": [\"E1002\"]}"
+   ],
+   [
+    "{\"title\": \"申请采购 10 个鼠标，月底前到货\", \"priority\": \"中\", \"due_date\": \"2026-12-31\", \"quantity\": 10}"
+   ],
+   [
+    "{\"title\": \"机房空调报警，需立即检查处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+   ],
+   [
+    "{\"title\": \"申请一个显示器支架\", \"priority\": \"中\", \"quantity\": 1}"
+   ],
+   [
+    "{\"title\": \"会议室5话筒故障，需在后天全员大会前修复\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+   ],
+   [
+    "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"due_date\": \"2026-12-28\", \"quantity\": 5, \"notify\": [\"E1003\"]}"
+   ]
+  ],
+  "deepseek-v4-pro": [
+   [
+    "{\"title\": \"报修会议室3的投影仪\", \"priority\": \"高\", \"due_date\": \"2026-12-26\"}"
+   ],
+   [
+    "{\"title\": \"申请 3 台显示器\", \"priority\": \"中\", \"quantity\": 3, \"due_date\": \"2026-12-31\", \"notify\": [\"E1002\", \"E1003\"]}"
+   ],
+   [],
+   [
+    "{\"title\": \"为新同事申请两台笔记本\", \"priority\": \"高\", \"due_date\": \"2026-12-31\", \"quantity\": 2}"
+   ],
+   [
+    "{\"title\": \"VPN 无法连接，请求处理\", \"priority\": \"高\", \"notify\": [\"E1002\"]}"
+   ],
+   [
+    "{\"title\": \"申请采购鼠标\", \"priority\": \"中\", \"quantity\": 10, \"due_date\": \"2026-12-31\"}"
+   ],
+   [
+    "{\"title\": \"机房空调报警，立刻处理\", \"priority\": \"高\", \"due_date\": \"2026-12-25\"}"
+   ],
+   [
+    "{\"title\": \"申请一个显示器支架\", \"priority\": \"低\", \"quantity\": 1}"
+   ],
+   [
+    "{\"title\": \"会议室5话筒损坏需维修（12月27日全员大会前）\", \"priority\": \"高\", \"due_date\": \"2026-12-27\"}"
+   ],
+   [
+    "{\"title\": \"订购 5 个键盘\", \"priority\": \"中\", \"due_date\": \"2026-12-28\", \"quantity\": 5, \"notify\": [\"E1003\"]}"
+   ]
+  ]
+ }
+}
