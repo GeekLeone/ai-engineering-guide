@@ -22,6 +22,7 @@ import ch09 as a
 import ch14 as w
 import chE1 as e1
 import chE2 as e2
+import chE3 as e3
 
 
 class Writes(unittest.TestCase):
@@ -563,6 +564,49 @@ class Team(unittest.TestCase):
 
     def test_cost(self):
         self.assertAlmostEqual(e2.cost({"hit": 0, "miss": 1_000_000, "output": 0}), 30)
+
+
+class KnowledgeBase(unittest.TestCase):
+    def test_char_split_cuts_a_row(self):
+        chunks = e3.by_chars()
+        self.assertFalse(any("A200 15600 14000 12500 50 4" in chunk for chunk in chunks))
+        self.assertTrue(all("底价 " in chunk and e3.TITLE in chunk for chunk in e3.by_rows()))
+
+    def test_row_chunk_is_found_for_a_cell_question(self):
+        self.assertIn("B330", e3.retrieve(e3.by_rows(), "B330 的底价是多少元？")[0])
+
+    def test_sync_only_touches_what_changed(self):
+        index = {}
+        self.assertEqual(e3.sync(index, "报价表", e3.by_rows(e3.ROWS)), (12, 0, 0))
+        self.assertEqual(e3.sync(index, "报价表", e3.by_rows(e3.ROWS_V2)), (3, 3, 9))
+        self.assertEqual(e3.sync(index, "报价表", e3.by_rows(e3.ROWS_V2)), (0, 0, 12))
+        self.assertFalse(any("C150" in text for _, text in index.values()))
+
+    def test_sync_without_removal_leaves_two_prices(self):
+        index = {}
+        e3.sync(index, "报价表", e3.by_rows(e3.ROWS))
+        e3.sync(index, "报价表", e3.by_rows(e3.ROWS_V2), remove_old=False)
+        self.assertEqual(sum("型号 A200" in text for _, text in index.values()), 2)
+
+    def test_cache_designs(self):
+        outcomes = []
+        for per_user, check in ((False, False), (True, False), (True, True)):
+            e3.TEAMS["陈默"] = {"D"}
+            cache = e3.Cache(per_user, check)
+            cache.ask("陈默", "A200 的底价是多少？")
+            other = cache.ask("林晓", "A200 的底价是多少？")[0]
+            e3.TEAMS["陈默"] = {"B"}
+            outcomes.append(("12500" in other, "12500" in cache.ask("陈默", "A200 的底价是多少？")[0]))
+        e3.TEAMS["陈默"] = {"D"}
+        self.assertEqual(outcomes, [(True, True), (False, True), (False, False)])
+
+    def test_purge_everywhere(self):
+        stores = {"索引": [("a", ["报价表"])], "回答缓存": [("b", ["报价表"]), ("c", ["设备规定"])]}
+        e3.purge(stores, "报价表", ["索引"])
+        self.assertEqual(e3.copies(stores, "报价表"), {"索引": 0, "回答缓存": 1})
+        e3.purge(stores, "报价表")
+        self.assertEqual(e3.copies(stores, "报价表"), {"索引": 0, "回答缓存": 0})
+        self.assertEqual(len(stores["回答缓存"]), 1)
 
 
 class Loop(unittest.TestCase):
