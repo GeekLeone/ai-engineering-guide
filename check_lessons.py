@@ -9,13 +9,13 @@ import subprocess
 import sys
 from pathlib import Path
 
-for p in [Path("README.md"), Path("diagnosis.md"), *Path("src/content").glob("ch*.md")]:
+for p in [Path("README.md"), *Path("src/content").glob("ch*.md")]:
     text = p.read_text(encoding="utf8")
     for url in re.findall(r'\]\(([^)]+)\)', re.sub(r'```.*?```', '', text, flags=re.S)):      # 代码块里的不是链接
         if not url.startswith('https://'):
             assert (p.parent/url).is_file(), (p,url)
     assert '@@' not in text, p
-    if p.name in ('README.md', 'diagnosis.md'):
+    if p.name == 'README.md':
         continue
     note = json.loads(Path("notebooks", p.stem+".ipynb").read_text(encoding="utf8"))
     cell = note["cells"][1]
@@ -37,7 +37,6 @@ for p in [Path("README.md"), Path("diagnosis.md"), *Path("src/content").glob("ch
 # 台账、课程首页和章末导航要对得上。进度：新稿、旧稿、基础这三种有文件，未写的没有。
 catalog = json.loads(Path('src/content/catalog.json').read_text(encoding='utf8'))
 readme = Path('README.md').read_text(encoding='utf8')
-assert '(diagnosis.md)' in readme
 ready = [item['编号'] for item in catalog if item['进度'] != '未写']
 for item in catalog:
     number = item['编号']

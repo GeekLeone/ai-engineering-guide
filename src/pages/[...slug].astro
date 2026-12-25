@@ -1,7 +1,7 @@
 ---
-import {lessons, catalog, pages, questions, units, unit, routes, label, selfcheck} from '../book.js';
+import {lessons, catalog, pages, questions, units, unit, routes, label} from '../book.js';
 export function getStaticPaths(){
- return [...Object.keys(pages),'selfcheck',...lessons.map(x=>x.slug)].map(key=>({params:{slug:key==='index'?undefined:key}}))
+ return [...Object.keys(pages),...lessons.map(x=>x.slug)].map(key=>({params:{slug:key==='index'?undefined:key}}))
 }
 const key=Astro.params.slug||'index',lesson=lessons.find(x=>x.slug===key);
 const url=(s)=>'./'+s+'.html', get=(id)=>lessons.find(x=>String(x.id)===String(id));
@@ -20,7 +20,7 @@ const labels={courses:'主线 18 章，每章从一个问题讲起，后面是 4
 ---
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>{lesson?.title||pages[key]||'基础自测'} · AI 工程实战</title>
+<title>{lesson?.title||pages[key]} · AI 工程实战</title>
 <link rel="icon" href="./brand.svg"/><link rel="stylesheet" href="./book.css"/></head>
 <body><header><div class="wrap bar">
 <a href="./index.html" class="brand"><img width="35" height="35" src="./brand.svg" alt=""/>AI 工程实战</a>
@@ -41,12 +41,10 @@ const labels={courses:'主线 18 章，每章从一个问题讲起，后面是 4
 <div class="row more"><a href="./paths.html">按目标岗位安排学习顺序 →</a><a href="./labs.html">查看实验结果 →</a></div>
 </>}
 {labels[key]&&<div class="intro"><h1>{pages[key]}</h1><p>{labels[key]}</p></div>}
-{key==='selfcheck'&&<div class="reading solo"><article><div class="opening"><div><small>开始之前　 ·　约 60 分钟</small><h1>基础自测：<br/>这一单到底批了没有？</h1></div></div><div set:html={selfcheck}/><div class="row more"><a href="./courses.html">← 回课程目录</a></div></article></div>}
-{key==='courses'&&<><a class="link" href="./selfcheck.html">不确定基础够不够？做一道 60 分钟的自测题 →</a><div class="filters"><input type="search" id="filter" aria-label="筛选课程" placeholder="搜索知识点，例如 幂等"/></div>
+{key==='courses'&&<><div class="filters"><input type="search" id="filter" aria-label="筛选课程" placeholder="搜索知识点，例如 幂等"/></div>
 {units.map((u,i)=><section class="unit"><h2>{u}</h2>{catalog.filter(x=>unit(x.编号)===i).map(x=><details class="entry" data-ready={get(x.编号)?'yes':'no'}><summary><i>{x.编号}</i>{x.主题}{x.进度==='未写'&&<span>未写</span>}</summary>
 <div>{x.问题&&<p><b>{x.问题}</b></p>}{x.前置&&<p>学完第 {x.前置} 章再来</p>}{x.知识范围&&<p>{x.知识范围}</p>}<p><b>动手做什么　</b>{x.验收目标}</p>{x.追问&&<p><b>追问　</b>{x.追问}</p>}{get(x.编号)&&<a class="link" href={url(get(x.编号).slug)}>阅读《{get(x.编号).title}》 →</a>}</div></details>)}</section>)}</>}
-{key==='paths'&&<><details class="diagnostic"><summary>不确定基础够不够？先做一道自测题</summary>给你一批重复、乱序且部分缺字段的工单事件。用 Python 还原每张工单的最新状态，记录坏数据并写三条测试。若还无法独立完成，先看目录最后的编程基础 P1–P6。已有开发经验可以直接从主线读起。<p><a class="link" href="./selfcheck.html">去做自测题 →</a></p></details>
-{routes.map(([role,theme,goal,order,output],i)=><section class="path"><small>{role}</small><h2>{theme}</h2><p>{goal}</p><p><b>重点章节　</b>{order}</p><p><b>练习交付　</b>{output}</p><a href={url(featured[i].slug)} class="link">阅读{label(featured[i].id)} →</a></section>)}</>}
+{key==='paths'&&<>{routes.map(([role,theme,goal,order,output],i)=><section class="path"><small>{role}</small><h2>{theme}</h2><p>{goal}</p><p><b>重点章节　</b>{order}</p><p><b>练习交付　</b>{output}</p><a href={url(featured[i].slug)} class="link">阅读{label(featured[i].id)} →</a></section>)}</>}
 {key==='questions'&&<><div class="pick"><div class="filters"><input type="search" id="filter" aria-label="筛选题目" placeholder="搜索题目或关键词"/><div class="kinds" role="group" aria-label="选择类型"><button type="button" class="on" data-kind="" aria-pressed="true">全部 {questions.length}</button><button type="button" data-kind="面试" aria-pressed="false">面试题 {questions.filter(x=>x.kind==='面试').length}</button><button type="button" data-kind="故障" aria-pressed="false">线上故障 {questions.filter(x=>x.kind==='故障').length}</button></div></div>
 <div class="topics" role="group" aria-label="选择主题"><button type="button" class="on" data-group="" aria-pressed="true">全部主题</button>{bank.map((g,n)=><button type="button" data-group={'g'+(n+1)} aria-pressed="false">{g.name} <em>{g.list.length}</em></button>)}</div></div>
 {bank.map((g,n)=><section class="unit bank" id={'g'+(n+1)}><h2>{g.name}</h2><p class="fine">面试题 {g.list.filter(x=>x.kind==='面试').length} 道{g.list.some(x=>x.kind==='故障')&&'，线上故障 '+g.list.filter(x=>x.kind==='故障').length+' 条'}。越靠前越常见。</p>
