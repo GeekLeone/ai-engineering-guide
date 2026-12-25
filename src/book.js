@@ -19,7 +19,7 @@ const tutorFor = (file,headings) => {
  quiz.forEach((q,i)=>{if(!skills[q.skill]||q.options.length!==4||q.why.length!==4||!q.options[q.answer])throw new Error(file+' 第 '+(i+1)+' 道固定题格式不对')});
  return {skills,quiz,system:read('src/content/tutor/skill.md').replace(/<!--[\s\S]*?-->\s*/,'')+'\n\n'+material};
 };
-// 顺序：主线里有稿子的章在前，补课稿在后。最后一项是岗位方向，只有三篇专题试读有。
+// 顺序：主线里有稿子的章在前，编程基础在后。最后一项是岗位方向，只有三篇专题试读有。
 export const lessons=[
 ["01", "first-call", "第一次调用模型", "模型为什么不记得上一句", "聊六轮，看每一轮实际发了什么、花了多少。"],
 ["02", "sampling", "模型采样", "温度越低越可靠吗", "用两项候选分数验证调低温度会发生什么。"],
@@ -71,9 +71,9 @@ export const lessons=[
  return {id,slug,topic,short,desc,role,title,html:page,lab:!!lab,headings,tutor:tutorFor(file,headings),full:block(source,file+'.py'),output:read('examples/out'+id+'.txt')};
 });
 function block(s,label){return '<div class="snippet"><div>'+label+'<button class="copy" type="button">复制代码</button></div><pre><code>'+hl.highlight(s,{language:'python'}).value+'</code></pre></div>'}
-export const units=["第一单元　先把模型用明白", "第二单元　让回答有依据", "第三单元　从调用工具到 Agent", "第四单元　允许写入之后", "第五单元　把项目讲出来", "选修", "模型知识", "补课稿"];
-// 章节在页面上怎么称呼：主线叫“第 02 章”，补课稿叫“补课 P1”。
-export const label=id=>id[0]==='P'?'补课 '+id:id[0]==='M'?'模型知识 '+id:id[0]==='E'?'选修 '+id:'第 '+id+' 章';
+export const units=["第一单元　先把模型用明白", "第二单元　让回答有依据", "第三单元　从调用工具到 Agent", "第四单元　允许写入之后", "第五单元　把项目讲出来", "选修", "模型知识", "编程基础"];
+// 章节在页面上怎么称呼：主线叫“第 02 章”，编程基础叫“编程基础 P1”。
+export const label=id=>id[0]==='P'?'编程基础 '+id:id[0]==='M'?'模型知识 '+id:id[0]==='E'?'选修 '+id:'第 '+id+' 章';
 export function unit(id){return id[0]==='P'?7:id[0]==='M'?6:id[0]==='E'?5:[4,7,12,17,18].findIndex(v=>Number(id)<=v)}
 // 面试题和线上故障，按热度排好了序。来源和排序依据见 docs/research。
 export const questions=JSON.parse(read('src/content/questions.json'));

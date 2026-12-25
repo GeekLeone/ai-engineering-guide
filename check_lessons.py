@@ -34,7 +34,7 @@ for p in [Path("README.md"), Path("diagnosis.md"), *Path("src/content").glob("ch
     assert log.getvalue()==expected, p
     print(p.stem, 'OK')
 
-# 台账、课程首页和章末导航要对得上。进度：新稿、旧稿、补课这三种有文件，未写的没有。
+# 台账、课程首页和章末导航要对得上。进度：新稿、旧稿、基础这三种有文件，未写的没有。
 catalog = json.loads(Path('src/content/catalog.json').read_text(encoding='utf8'))
 readme = Path('README.md').read_text(encoding='utf8')
 assert '(diagnosis.md)' in readme
@@ -42,14 +42,14 @@ ready = [item['编号'] for item in catalog if item['进度'] != '未写']
 for item in catalog:
     number = item['编号']
     lesson = Path('src/content/ch' + number + '.md')
-    assert item['进度'] in ('新稿', '旧稿', '补课', '未写'), number
-    assert (item['进度'] == '补课') == number.startswith('P'), number
+    assert item['进度'] in ('新稿', '旧稿', '基础', '未写'), number
+    assert (item['进度'] == '基础') == number.startswith('P'), number
     link = '(' + lesson.as_posix() + ')'
     assert lesson.exists() == (number in ready) == (link in readme), number
     if not number.startswith('P'):
         assert f"{number} · {item['主题']}" in readme, number
     if number in ready:
-        # 下一篇指向同一组里下一篇有稿子的：主线、选修、模型知识、补课稿各是一组。
+        # 下一篇指向同一组里下一篇有稿子的：主线、选修、模型知识、编程基础各是一组。
         kind = lambda n: n[0] if n[0].isalpha() else '主线'
         group = [n for n in ready if kind(n) == kind(number)]
         nav = lesson.read_text(encoding='utf8').replace('\r\n', '\n').split('\n---\n')[-1]
