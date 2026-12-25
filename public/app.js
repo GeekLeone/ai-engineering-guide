@@ -25,11 +25,13 @@ document.addEventListener('keydown',e=>{
 if($('#filter')){
  const apply=()=>{
  const term=$('#filter').value.trim().toLowerCase();
- for(const item of all('.entry'))item.hidden=!item.textContent.toLowerCase().includes(term)||!!($('#kind')?.value&&item.dataset.kind!==$('#kind').value);
+ const kind=$('.kinds .on')?.dataset.kind||'';
+ for(const item of all('.entry'))item.hidden=!item.textContent.toLowerCase().includes(term)||!!(kind&&item.dataset.kind!==kind);
  for(const group of all('.unit'))group.hidden=!group.querySelector('.entry:not([hidden])');
  $('#empty').hidden=!!$('.entry:not([hidden])')
  };
  all('.filters input,.filters select').forEach(el=>el.oninput=apply);
+ all('.kinds button').forEach(b=>b.onclick=()=>{all('.kinds button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});apply()});
  const id=new URLSearchParams(location.search).get('chapter');
  const entry=all('.entry').find(el=>el.querySelector('i')?.textContent===id);
  if(entry){entry.open=true;requestAnimationFrame(()=>entry.scrollIntoView())}

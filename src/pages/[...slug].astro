@@ -10,7 +10,13 @@ const online=(id)=>'https://colab.research.google.com/github/GeekLeone/ai-engine
 // 下一篇只在同一组里找：主线接主线，补课稿接补课稿。
 const after=lesson&&lessons[lessons.indexOf(lesson)+1];
 const next=after&&(after.id[0]==='P')===(lesson.id[0]==='P')?after:null;
-const labels={courses:'主线 18 章，每章从一个问题讲起。标着“新稿”的章节已经写好；其余章节可以展开看要讲什么。',questions:'面试里问得最多的题，和线上最常出的故障。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于补课稿。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
+const groupOf={'RAG':'RAG 与检索','幻觉':'RAG 与检索','Agent':'Agent 与工具','多 Agent':'Agent 与工具','工具调用':'Agent 与工具','Agent 工程':'Agent 与工具','框架':'Agent 与工具','长任务':'Agent 与工具','上下文':'上下文与提示词','提示词':'上下文与提示词','结构化输出':'上下文与提示词','安全':'安全与权限','权限':'安全与权限','评估':'评估与发布','回归':'评估与发布','成本':'延迟、成本与稳定性','可观测':'延迟、成本与稳定性','流式':'延迟、成本与稳定性','延迟':'延迟、成本与稳定性','重试':'延迟、成本与稳定性','系统设计':'延迟、成本与稳定性','部署':'延迟、成本与稳定性','推理':'延迟、成本与稳定性','模型原理':'模型原理与训练','模型基础':'模型原理与训练','微调':'模型原理与训练','训练对齐':'模型原理与训练','推理模型':'模型原理与训练','VLM':'看图与文生图','文生图':'看图与文生图'};
+const heatRank={'很高':0,'高':1,'中':2};
+// 题库按主题归组：同一个主题的面试题和线上故障挨在一起，组内按热度排（同一档保持原来的先后）。
+const bank=[];
+for(const x of questions){const name=groupOf[x.topic];if(!name)throw new Error('题库里的主题没有归组：'+x.topic);let g=bank.find(g=>g.name===name);if(!g)bank.push(g={name,list:[]});g.list.push(x)}
+for(const g of bank)g.list=g.list.map((x,n)=>[x,n]).sort((a,b)=>heatRank[a[0].heat]-heatRank[b[0].heat]||a[1]-b[1]).map(v=>v[0]);
+const labels={courses:'主线 18 章，每章从一个问题讲起。标着“新稿”的章节已经写好；其余章节可以展开看要讲什么。',questions:'面试里问得最多的题和线上最常出的故障，按主题放在一起：同一件事，面试官怎么问、线上怎么出事，挨着看。每条有一段参考答案，讲透它的章节链在后面。',paths:'从目标岗位倒推练习。章节编号对应课程目录，可从任意一篇专题开始。',labs:'十二个实验都附有运行结果，前六个属于主线，后六个属于补课稿。想修改代码，可以在 Google Colab 打开笔记本，运行可能需要登录。'};
 ---
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -40,9 +46,10 @@ const labels={courses:'主线 18 章，每章从一个问题讲起。标着“�
 <div>{x.问题&&<p><b>{x.问题}</b></p>}{x.前置&&<p>学完第 {x.前置} 章再来</p>}{x.知识范围&&<p>{x.知识范围}</p>}<p><b>动手做什么　</b>{x.验收目标}</p>{x.追问&&<p><b>追问　</b>{x.追问}</p>}{get(x.编号)&&<a class="link" href={url(get(x.编号).slug)}>阅读《{get(x.编号).title}》 →</a>}</div></details>)}</section>)}</>}
 {key==='paths'&&<><details class="diagnostic"><summary>不确定从哪里开始？试试入门诊断</summary>给你一批重复、乱序且部分缺字段的工单事件。用 Python 还原每张工单的最新状态，记录坏数据并写三条测试。若还无法独立完成，先看目录最后的补课稿 P1–P6。已有开发经验可以直接从主线读起。<p><a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/diagnosis.md">做入门诊断 →</a></p></details>
 {routes.map(([role,theme,goal,order,output],i)=><section class="path"><small>{role}</small><h2>{theme}</h2><p>{goal}</p><p><b>重点章节　</b>{order}</p><p><b>练习交付　</b>{output}</p><a href={url(featured[i].slug)} class="link">阅读{label(featured[i].id)} →</a></section>)}</>}
-{key==='questions'&&<><div class="filters"><input type="search" id="filter" aria-label="筛选题目" placeholder="搜索题目或关键词"/><select id="kind" aria-label="选择类型"><option value="">全部类型</option><option>面试</option><option>故障</option></select></div>
-{['面试','故障'].map(kind=><section class="unit bank"><h2>{kind==='面试'?'面试题':'线上故障'}</h2><p class="fine">{kind==='面试'?'按被问到的次数排，越靠前越常见。先自己答一遍，再展开看参考答案。':'按被报告的次数排。每条写的是现象，展开看常见的原因和先查什么。'}</p>
-{questions.filter(x=>x.kind===kind).map((x,n)=><details class="entry" data-kind={kind}><summary><i>{n+1}</i><b>{x.q}</b><span>{x.topic} · {x.heat}</span></summary><div><p>{x.a}</p>{x.follow&&<p><b>追问　</b>{x.follow}</p>}{get(x.chapter)?<a class="link" href={url(get(x.chapter).slug)}>{label(x.chapter)}《{get(x.chapter).title}》 →</a>:<a class="link" href={'./courses.html?chapter='+x.chapter}>{label(x.chapter)} · {catalog.find(c=>c.编号===x.chapter).主题}（还没写） →</a>}</div></details>)}</section>)}
+{key==='questions'&&<><div class="filters"><input type="search" id="filter" aria-label="筛选题目" placeholder="搜索题目或关键词"/><div class="kinds" role="group" aria-label="选择类型"><button type="button" class="on" data-kind="" aria-pressed="true">全部 {questions.length}</button><button type="button" data-kind="面试" aria-pressed="false">面试题 {questions.filter(x=>x.kind==='面试').length}</button><button type="button" data-kind="故障" aria-pressed="false">线上故障 {questions.filter(x=>x.kind==='故障').length}</button></div></div>
+<p class="jump">{bank.map((g,n)=><a href={'#g'+(n+1)}>{g.name}</a>)}</p>
+{bank.map((g,n)=><section class="unit bank" id={'g'+(n+1)}><h2>{g.name}</h2><p class="fine">面试题 {g.list.filter(x=>x.kind==='面试').length} 道{g.list.some(x=>x.kind==='故障')&&'，线上故障 '+g.list.filter(x=>x.kind==='故障').length+' 条'}。越靠前越常见。</p>
+{g.list.map((x,k)=><details class="entry" data-kind={x.kind}><summary><i>{k+1}</i><small>{x.kind==='面试'?'面试':'故障'}</small><b>{x.q}</b><span>{x.topic} · {x.heat}</span></summary><div><p>{x.a}</p>{x.follow&&<p><b>追问　</b>{x.follow}</p>}{get(x.chapter)?<a class="link" href={url(get(x.chapter).slug)}>{label(x.chapter)}《{get(x.chapter).title}》 →</a>:<a class="link" href={'./courses.html?chapter='+x.chapter}>{label(x.chapter)} · {catalog.find(c=>c.编号===x.chapter).主题}（还没写） →</a>}</div></details>)}</section>)}
 <p class="fine">题目和排序整理自公开的面经、题库和工程复盘。<a class="link" href="https://github.com/GeekLeone/ai-engineering-guide/blob/main/docs/research/2026-12-interview-and-failures.md">来源清单</a></p></>}
 <p id="empty" hidden>没有匹配的内容，试试更短的关键词。</p>
 {key==='labs'&&<>
